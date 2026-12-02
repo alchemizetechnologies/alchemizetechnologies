@@ -34,19 +34,19 @@ function SalesHub() {
       icon: "♧",
       title: "Buying Groups",
       description: "Map every decision maker, champion, and influencer automatically, so reps are never single-threaded on a high-stakes deal.",
-      url: sales
+      url: "/buying-groups"
     },
     {
       icon: "☎",
       title: "Call Tracking",
       description: "Make calls efficiently with a power dialer, voicemail drops, and CRM logging for your most important conversations.",
-      url: sales
+      url: "/call-tracking"
     },
     {
       icon: "▣",
       title: "Alchemize Technologies Sales Extensions",
       description: "Work where reps already live. Access Alchemize Technologies directly in Gmail or Outlook, and research prospects or take action from any webpage without switching tabs.",
-      url: sales
+      url: "/sales-extensions"
     }
   ];
 
@@ -60,37 +60,37 @@ function SalesHub() {
       icon: "◎",
       title: "Deal Scoring",
       description: "Use AI to automatically score, rank and prioritize which deals are most likely to close.",
-      url: sales
+      url: "/deal-scoring"
     },
     {
       icon: "▥",
       title: "Deal Pipelines",
       description: "Easily add, score, and track deals so nothing falls through the cracks.",
-      url: sales
+      url: "/deal-pipeline"
     },
     {
       icon: "✦",
       title: "AI Guided Selling",
       description: "Guide sellers in a workspace that surfaces leads, deals, tasks, and next best actions with smart queues and daily action summaries.",
-      url: sales
+      url: "/ai-guided-selling"
     },
     {
       icon: "▤",
       title: "Alchemize Technologies Notetaker",
-      description: "Capture every meeting automatically, prep with full customer context, and send follow-up recordings instantly.",
-      url: sales
+      description: "Capture conversations, prepare with customer context, and move follow-up forward.",
+      url: "/notetaker"
     },
     {
       icon: "☷",
       title: "Playbooks",
       description: "Build a library of sales content for your team to share and tracking which documents close deals.",
-      url: sales
+      url: "/playbooks"
     },
     {
       icon: "↗",
       title: "Deal Progression",
       description: "AI analyzes conversation transcripts, emails, and deal history to suggest CRM updates, draft follow-up emails, and next steps to keep deals moving forward.",
-      url: sales
+      url: "/deal-progression"
     }
   ];
 
@@ -104,37 +104,37 @@ function SalesHub() {
       icon: "✓",
       title: "Deal Plans",
       description: "Give every deal a shared path to close with milestones, owners, and dates your buyers can see and act on directly.",
-      url: sales
+      url: "/deal-plans"
     },
     {
       icon: "$",
       title: "CPQ in Revenue Hub",
       description: "AI-powered CPQ — configure, price, quote — accelerates the quoting process from one unified platform.",
-      url: "/"
+      url: "/cpq-revenue-hub"
     },
     {
       icon: "◎",
       title: "Sales Methodology Scoring",
       description: "Standardize how your team sells by automatically extracting conversation context and mapping it to your sales framework.",
-      url: sales
+      url: "/sales-methodology-scoring"
     },
     {
       icon: "▥",
       title: "Sales Analytics & Reporting",
       description: "Get full visibility into your process to measure performance and deliver results.",
-      url: sales
+      url: "/sales-analytics-report"
     },
     {
       icon: "◉",
       title: "Conversation Intelligence",
       description: "Bring the voice of the customer into your CRM and provide better coaching.",
-      url: sales
+      url: "/conversation-intelligence"
     },
     {
       icon: "↗",
-      title: "Forecasting",
+      title: "Forecasting Software",
       description: "Get a comprehensive view of your pipeline with AI-powered projections.",
-      url: sales
+      url: "/forecasting-software"
     }
   ];
 
@@ -424,7 +424,7 @@ function SalesHub() {
           className="feature-card"
           key={feature.title}
           href={feature.url}
-          target={feature.url === "/prospecting-agent" ? undefined : "_blank"}
+          target={["/prospecting-agent", "/forecasting-software"].includes(feature.url) ? undefined : "_blank"}
           rel="noopener noreferrer"
         >
 

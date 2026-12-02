@@ -28,24 +28,24 @@ const resources = [
     title: "Make the most of every meeting.",
     description:
       "Explore ways to organize preparation and follow-up around your sales conversations.",
-    href: "#automation",
-    action: "Explore meeting workflows"
+    href: "/meeting-prep",
+    action: "Read the meeting prep guide"
   },
   {
     label: "TEAM BOOKING LINKS",
     title: "Coordinate meetings with more than one rep.",
     description:
       "See how team scheduling options can help prospects find a time that works.",
-    href: "#booking-options",
-    action: "Explore team scheduling"
+    href: "/team-booking-links",
+    action: "Understand team booking availability"
   },
   {
     label: "CALENDAR CONNECTION",
     title: "Keep availability in sync.",
     description:
       "Review calendar connection and availability settings before sharing a booking link.",
-    href: "#calendar-sync",
-    action: "Review calendar setup"
+    href: "/calendar-connection",
+    action: "Connect your calendar"
   }
 ];
 

@@ -1,47 +1,38 @@
+import BestSalesForecasting from "./Component/bestsalesforecasting.jsx";
+import AutoResponseEmails from "./Component/autoresponseemails.jsx";
+import ManualLeadScoring from "./Component/manaulleadscoring.jsx";
+import UserPermissions from "./Component/userpermissions.jsx";
+import SalesForecastingCrm from "./Component/salesforecastingcrm.jsx";
 import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+/* ================= MAIN COMPONENTS ================= */
 
 import MarketingHub from "./Component/MarketingHub";
 import SalesHub from "./Component/SalesHub";
 import ServiceHub from "./Component/ServiceHub";
+import ServiceAnalytics from "./Component/serviceanalytics.jsx";
+import AutomatedCustomerService from "./Component/automatedcustomerservice.jsx";
+import WorkflowAutomation from "./Component/workflowautomation.jsx";
+import CustomerExperienceAnalytics from "./Component/customerexperienceanalytics.jsx";
+import ServiceReports from "./Component/servicereports.jsx";
+import MetricsSaas from "./Component/metricssaas.jsx";
+import SlaManagement from "./Component/slamanagement.jsx";
+import DeskWorkspace from "./Component/deskworkspace.jsx";
+import HelpDesk from "./Component/helpdesk.jsx";
+import KeysHelpDesk from "./Component/keyshelpdesk.jsx";
+import OmnichannelCom from "./Component/omnichannelcom.jsx";
+import Omnichannel from "./Component/omnichannel.jsx";
+import DiscoverMessaging from "./Component/discovermessaging.jsx";
+import ConnectChannels from "./Component/connectchannels.jsx";
+import HelpDeskTool from "./Component/helpdesktool.jsx";
 import ContentHub from "./Component/ContentHub";
+
 import ContentAgent from "./Component/contentagent";
 import Ads from "./Component/ads";
 import FormShortening from "./Component/formshortening";
 import SocialMediaManagement from "./Component/socialmediamanagement";
-const AudienceSegments = lazy(() => import("./Component/audiencesegment"));
-const ProspectingAgent = lazy(() => import("./Component/prospectingagent"));
-const LeadManagement = lazy(() => import("./Component/leadmanagement"));
-const FreeMeetingScheduler = lazy(() => import("./Component/freemeetingscheduler"));
-const FreeEmailTracking = lazy(() => import("./Component/freeemailtracking"));
-const SalesAutomation = lazy(() => import("./Component/salesautomation"));
-const BuyingIntent = lazy(() => import("./Component/buyingintent"));
-const PersonalOutreach = lazy(() => import("./Component/personaloutreach"));
-const DataAgent = lazy(() => import("./Component/DataAgent"));
-const EnrichContact = lazy(() => import("./Component/enrichcontact"));
-const CaptureQualifyLeads = lazy(() => import("./Component/capturequalityleads"));
-const CustomerAgent = lazy(() => import("./Component/customeragent"));
-const BreezeAssistant = lazy(() => import("./Component/breezeassistant"));
-const NurtureAgent = lazy(() => import("./Component/nurtureagent"));
-const AIPoweredEmails = lazy(() => import("./Component/aipoweredemails"));
-const MobileMessaging = lazy(() => import("./Component/mobilemessaging"));
-const MobileMarketingGuide = lazy(() => import("./Component/mobilemarketingguide"));
-const LookalikeLists = lazy(() => import("./Component/lookalike"));
-const CustomerSegmentation = lazy(() => import("./Component/customersegmentation"));
-const CreateAndUseList = lazy(() => import("./Component/createanduselist"));
-const TipsFindingAudience = lazy(() => import("./Component/tipsfindingaudience"));
-const Personalization = lazy(() => import("./Component/personalization"));
-const GuidePersonalizationApp = lazy(() => import("./Component/guidepersonalizationapp"));
-const ContentVariants = lazy(() => import("./Component/contentvariants"));
-const LoopMarketing = lazy(() => import("./Component/loopmarketing"));
-const MarketingStudio = lazy(() => import("./Component/marketingstudio"));
-const MarketingAnalytics = lazy(() => import("./Component/marketinganalytics"));
-const WebAnalytics = lazy(() => import("./Component/webanalytics"));
-const CampaignReports = lazy(() => import("./Component/campaighnreports"));
-const DashboardReporting = lazy(() => import("./Component/dashboardreporting"));
-const MarketingReports = lazy(() => import("./Component/marketingreports"));
-const AdvancedMarketingReport = lazy(() => import("./Component/advancedmarketingreport"));
-const Pathfinder = lazy(() => import("./Component/pathfinder"));
+
 import DataHub from "./Component/DataHub";
 import RevenueHub from "./Component/RevenueHub";
 import SmartCrm from "./Component/SmartCrm";
@@ -50,300 +41,855 @@ import SmallBuisness from "./Component/Small Buisness";
 import AlchemizeCustomerPlatform from "./Component/AlchemizeCustomerPlatform";
 import AEO from "./Component/AEO";
 
+/* ================= SALES REPORTING ================= */
+
+import SalesMethodologyScoring from "./Component/sales methodology scoring.jsx";
+import SalesAnalyticsReport from "./Component/sales analytics report.jsx";
+import ReportingCertification from "./Component/reporting certification.jsx";
+import CreateSalesReports from "./Component/CreateSalesReports.jsx";
+import SalesReportingResources from "./Component/sales reporting resources.jsx";
+
+/* ================= CONVERSATION INTELLIGENCE ================= */
+
+import ConversationIntelligence from "./Component/ConversationIntelligence.jsx";
+import AppMarketplace from "./Component/appmarketplace.jsx";
+import AcademyCourse from "./Component/academycourse.jsx";
+import CustomerServiceMetrics from "./Component/customerservicemetrics.jsx";
+
+/* ================= FORECASTING SOFTWARE ================= */
+
+import ForecastingSoftware from "./Component/forecastingsoftware.jsx";
+import UltimateGuideSalesForecasting from "./Component/ultimateguidesalesforecasting.jsx";
+import SalesReportingDashboard from "./Component/salesreportingdashboard.jsx";
+import SalesPipelineVisibility from "./Component/salespipelinevisibility.jsx";
+/* ================= LAZY LOADED COMPONENTS ================= */
+
+const AudienceSegments = lazy(() =>
+  import("./Component/audiencesegment")
+);
+
+const ProspectingAgent = lazy(() =>
+  import("./Component/prospectingagent")
+);
+
+const LeadManagement = lazy(() =>
+  import("./Component/leadmanagement")
+);
+
+const FreeMeetingScheduler = lazy(() =>
+  import("./Component/freemeetingscheduler")
+);
+
+const FreeEmailTracking = lazy(() =>
+  import("./Component/freeemailtracking")
+);
+
+const SalesAutomation = lazy(() =>
+  import("./Component/salesautomation")
+);
+
+const BuyingIntent = lazy(() =>
+  import("./Component/buyingintent")
+);
+
+const BuyingGroups = lazy(() =>
+  import("./Component/buyinggroups")
+);
+
+const CallTracking = lazy(() =>
+  import("./Component/calltracking")
+);
+
+const CallIntegrations = lazy(() =>
+  import("./Component/callintegrations")
+);
+
+const CallPreparations = lazy(() =>
+  import("./Component/callpreparations")
+);
+
+const SalesProspecting = lazy(() =>
+  import("./Component/salesprospecting")
+);
+
+const MeetingPrep = lazy(() =>
+  import("./Component/meetingprep")
+);
+
+const TeamBookingLinks = lazy(() =>
+  import("./Component/bokkinglinks")
+);
+
+const CalendarConnection = lazy(() =>
+  import("./Component/calendarconection")
+);
+
+const SalesExtensions = lazy(() =>
+  import("./Component/salesextensions")
+);
+
+const DealScoring = lazy(() =>
+  import("./Component/dealscoring")
+);
+
+const DealPipeline = lazy(() =>
+  import("./Component/dealpipeline")
+);
+
+const AIGuidedSelling = lazy(() =>
+  import("./Component/aiguidedselling")
+);
+
+const SalesTrendReport = lazy(() =>
+  import("./Component/salestrendreport")
+);
+
+const SalesHubAcademy = lazy(() =>
+  import("./Component/saleshubacademy")
+);
+
+const ProspectingCourse = lazy(() =>
+  import("./Component/prospectingcourse")
+);
+
+const Notetaker = lazy(() =>
+  import("./Component/notetaker")
+);
+
+const DealProgression = lazy(() =>
+  import("./Component/dealprogression")
+);
+
+const Playbooks = lazy(() =>
+  import("./Component/playbooks")
+);
+
+const DocumentLibrary = lazy(() =>
+  import("./Component/documentlibrary")
+);
+
+const SalesDocumentArticle = lazy(() =>
+  import("./Component/salesdocumentarticle")
+);
+
+const SalesHubContentTools = lazy(() =>
+  import("./Component/saleshubcontenttools")
+);
+
+const DealPlans = lazy(() =>
+  import("./Component/dealplans")
+);
+
+const ClosePlanWorkflow = lazy(() =>
+  import("./Component/closeplanworkflow")
+);
+
+const CpqRevenueHub = lazy(() =>
+  import("./Component/cpqrevenuehub")
+);
+
+const CpqSetupGuide = lazy(() =>
+  import("./Component/cpqsetupguide")
+);
+
+const PricingProduct = lazy(() =>
+  import("./Component/pricingproduct")
+);
+
+const QuoteTracking = lazy(() =>
+  import("./Component/quotetracking")
+);
+
+const Invoices = lazy(() =>
+  import("./Component/invoices")
+);
+
+const ProductLibrary = lazy(() =>
+  import("./Component/productlibrary")
+);
+
+const CreateShareQuotes = lazy(() =>
+  import("./Component/cretae and share quote")
+);
+
+const QuoteApprovals = lazy(() =>
+  import("./Component/approvals")
+);
+
+const PaymentLinks = lazy(() =>
+  import("./Component/paymentlinks")
+);
+
+const QuoteSoftware = lazy(() =>
+  import("./Component/quotesoftware")
+);
+
+const SetupPaymentLinks = lazy(() =>
+  import("./Component/setup payment links")
+);
+
+const SmootherPaymentExperience = lazy(() =>
+  import("./Component/smoother payment experience")
+);
+
+const PaymentGuide = lazy(() =>
+  import("./Component/paymentguide")
+);
+
+const InvoicingProcess = lazy(() =>
+  import("./Component/invoicingprocess")
+);
+
+const SetupInvoices = lazy(() =>
+  import("./Component/setupinvoices")
+);
+
+const PersonalOutreach = lazy(() =>
+  import("./Component/personaloutreach")
+);
+
+const DataAgent = lazy(() =>
+  import("./Component/DataAgent")
+);
+
+const EnrichContact = lazy(() =>
+  import("./Component/enrichcontact")
+);
+
+const CaptureQualifyLeads = lazy(() =>
+  import("./Component/capturequalityleads")
+);
+
+const CustomerAgent = lazy(() =>
+  import("./Component/customeragent")
+);
+
+const BreezeAssistant = lazy(() =>
+  import("./Component/breezeassistant")
+);
+
+const NurtureAgent = lazy(() =>
+  import("./Component/nurtureagent")
+);
+
+const AIPoweredEmails = lazy(() =>
+  import("./Component/aipoweredemails")
+);
+
+const MobileMessaging = lazy(() =>
+  import("./Component/mobilemessaging")
+);
+
+const MobileMarketingGuide = lazy(() =>
+  import("./Component/mobilemarketingguide")
+);
+
+const LookalikeLists = lazy(() =>
+  import("./Component/lookalike")
+);
+
+const CustomerSegmentation = lazy(() =>
+  import("./Component/customersegmentation")
+);
+
+const CreateAndUseList = lazy(() =>
+  import("./Component/createanduselist")
+);
+
+const TipsFindingAudience = lazy(() =>
+  import("./Component/tipsfindingaudience")
+);
+
+const Personalization = lazy(() =>
+  import("./Component/personalization")
+);
+
+const GuidePersonalizationApp = lazy(() =>
+  import("./Component/guidepersonalizationapp")
+);
+
+const ContentVariants = lazy(() =>
+  import("./Component/contentvariants")
+);
+
+const LoopMarketing = lazy(() =>
+  import("./Component/loopmarketing")
+);
+
+const MarketingStudio = lazy(() =>
+  import("./Component/marketingstudio")
+);
+
+const MarketingAnalytics = lazy(() =>
+  import("./Component/marketinganalytics")
+);
+
+const WebAnalytics = lazy(() =>
+  import("./Component/webanalytics")
+);
+
+const CampaignReports = lazy(() =>
+  import("./Component/campaighnreports")
+);
+
+const DashboardReporting = lazy(() =>
+  import("./Component/dashboardreporting")
+);
+
+const MarketingReports = lazy(() =>
+  import("./Component/marketingreports")
+);
+
+const AdvancedMarketingReport = lazy(() =>
+  import("./Component/advancedmarketingreport")
+);
+
+const Pathfinder = lazy(() =>
+  import("./Component/pathfinder")
+);
+
+/* ================= MAIN APP ================= */
+
 function App() {
   return (
     <BrowserRouter>
-      <Routes>
 
-        <Route path="/" element={<MarketingHub />} />
+      <Suspense
+        fallback={
+          <div
+            style={{
+              minHeight: "100vh",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              fontSize: "18px",
+              color: "#213343"
+            }}
+          >
+            Loading page...
+          </div>
+        }
+      >
 
-        <Route path="/marketing" element={<MarketingHub />} />
+        <Routes>
 
-        <Route path="/sales" element={<SalesHub />} />
+          {/* ================= MAIN HUBS ================= */}
 
-        <Route path="/service" element={<ServiceHub />} />
+          <Route path="/" element={<MarketingHub />} />
 
-        <Route path="/content" element={<ContentHub />} />
-        <Route path="/content-agent" element={<ContentAgent />} />
-        <Route
-          path="/nurture-agent"
-          element={
-            <Suspense fallback={null}>
-              <NurtureAgent />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/ai-powered-emails"
-          element={
-            <Suspense fallback={<div className="na-loading">Loading AI-Powered Email...</div>}>
-              <AIPoweredEmails />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/mobile-messaging"
-          element={
-            <Suspense fallback={null}>
-              <MobileMessaging />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/mobile-marketing-guide"
-          element={
-            <Suspense fallback={null}>
-              <MobileMarketingGuide />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/lookalike-lists"
-          element={
-            <Suspense fallback={null}>
-              <LookalikeLists />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/customer-segmentation"
-          element={
-            <Suspense fallback={null}>
-              <CustomerSegmentation />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/create-and-use-lists"
-          element={
-            <Suspense fallback={null}>
-              <CreateAndUseList />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/tips-finding-audience"
-          element={
-            <Suspense fallback={null}>
-              <TipsFindingAudience />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/personalization"
-          element={
-            <Suspense fallback={null}>
-              <Personalization />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/personalization-app-guide"
-          element={
-            <Suspense fallback={null}>
-              <GuidePersonalizationApp />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/content-personalization-variants"
-          element={
-            <Suspense fallback={null}>
-              <ContentVariants />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/loop-marketing"
-          element={
-            <Suspense fallback={null}>
-              <LoopMarketing />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/marketing-studio"
-          element={
-            <Suspense fallback={null}>
-              <MarketingStudio />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/marketing-analytics"
-          element={
-            <Suspense fallback={null}>
-              <MarketingAnalytics />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/web-analytics"
-          element={
-            <Suspense fallback={null}>
-              <WebAnalytics />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/campaign-reports"
-          element={
-            <Suspense fallback={null}>
-              <CampaignReports />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/dashboard-reporting"
-          element={
-            <Suspense fallback={null}>
-              <DashboardReporting />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/marketing-reports"
-          element={
-            <Suspense fallback={null}>
-              <MarketingReports />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/advanced-marketing-reporting"
-          element={
-            <Suspense fallback={null}>
-              <AdvancedMarketingReport />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/pathfinder"
-          element={
-            <Suspense fallback={null}>
-              <Pathfinder />
-            </Suspense>
-          }
-        />
-        <Route path="/ads" element={<Ads />} />
-        <Route path="/form-shortening" element={<FormShortening />} />
-        <Route path="/social-media-management" element={<SocialMediaManagement />} />
-        <Route
-          path="/audience-segments"
-          element={
-            <Suspense fallback={<div className="aud-loading">Loading audience segments...</div>}>
-              <AudienceSegments />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/prospecting-agent"
-          element={
-            <Suspense fallback={<div className="pa-loading">Loading Prospecting Agent...</div>}>
-              <ProspectingAgent />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/lead-management"
-          element={
-            <Suspense fallback={null}>
-              <LeadManagement />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/free-meeting-scheduler"
-          element={
-            <Suspense fallback={null}>
-              <FreeMeetingScheduler />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/free-email-tracking"
-          element={
-            <Suspense fallback={null}>
-              <FreeEmailTracking />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/sales-automation"
-          element={
-            <Suspense fallback={null}>
-              <SalesAutomation />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/buying-intent"
-          element={
-            <Suspense fallback={<div className="bi-loading">Loading Buyer Intent...</div>}>
-              <BuyingIntent />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/personal-outreach"
-          element={
-            <Suspense fallback={<div className="po-loading">Loading Personal Outreach...</div>}>
-              <PersonalOutreach />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/data-agent"
-          element={
-            <Suspense fallback={<div className="da-loading">Loading Data Agent...</div>}>
-              <DataAgent />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/enrich-contact"
-          element={
-            <Suspense fallback={<div className="ec-loading">Loading Data Enrichment...</div>}>
-              <EnrichContact />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/capture-qualify-leads"
-          element={
-            <Suspense fallback={<div className="cq-loading">Loading lead qualification...</div>}>
-              <CaptureQualifyLeads />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/customer-agent"
-          element={
-            <Suspense fallback={<div className="ca-loading">Loading Customer Agent...</div>}>
-              <CustomerAgent />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/alchemize-assistant"
-          element={
-            <Suspense fallback={<div className="ba-loading">Loading Alchemize Assistant...</div>}>
-              <BreezeAssistant />
-            </Suspense>
-          }
-        />
+          <Route path="/marketing" element={<MarketingHub />} />
 
-        <Route path="/data" element={<DataHub />} />
+          <Route path="/sales" element={<SalesHub />} />
 
-        <Route path="/revenue" element={<RevenueHub />} />
+          <Route path="/service" element={<ServiceHub />} />
+          <Route path="/slamanagement" element={<SlaManagement />} />
+          <Route path="/serviceanalytics" element={<ServiceAnalytics />} />
+          <Route path="/automatedcustomerservice" element={<AutomatedCustomerService />} />
+          <Route path="/workflowautomation" element={<WorkflowAutomation />} />
+          <Route path="/customerexperienceanalytics" element={<CustomerExperienceAnalytics />} />
+          <Route path="/servicereports" element={<ServiceReports />} />
+          <Route path="/metricssaas" element={<MetricsSaas />} />
+          <Route path="/omnichannelcom" element={<OmnichannelCom />} />
+          <Route path="/omnichannel" element={<Omnichannel />} />
+          <Route path="/discovermessaging" element={<DiscoverMessaging />} />
+          <Route path="/connectchannels" element={<ConnectChannels />} />
 
-        <Route path="/smartcrm" element={<SmartCrm />} />
-        <Route path="/agent" element={<AgentHub />} />
-        <Route path="/smallbuisness" element={<SmallBuisness />} />
-        <Route path="/customerplatform" element={<AlchemizeCustomerPlatform />} />
-        <Route path="/aeo" element={<AEO />} />
+          <Route path="/deskworkspace" element={<DeskWorkspace />} />
+          <Route path="/helpdesk" element={<HelpDesk />} />
+          <Route path="/keyshelpdesk" element={<KeysHelpDesk />} />
+          <Route path="/helpdesktool" element={<HelpDeskTool />} />
 
-      </Routes>
+          <Route path="/content" element={<ContentHub />} />
+
+          <Route path="/data" element={<DataHub />} />
+
+          <Route path="/revenue" element={<RevenueHub />} />
+
+          <Route path="/smartcrm" element={<SmartCrm />} />
+
+          <Route path="/agent" element={<AgentHub />} />
+
+          <Route
+            path="/smallbuisness"
+            element={<SmallBuisness />}
+          />
+
+          <Route
+            path="/customerplatform"
+            element={<AlchemizeCustomerPlatform />}
+          />
+
+          <Route path="/aeo" element={<AEO />} />
+
+          {/* ================= MARKETING HUB ================= */}
+
+          <Route
+            path="/content-agent"
+            element={<ContentAgent />}
+          />
+
+          <Route path="/ads" element={<Ads />} />
+
+          <Route
+            path="/form-shortening"
+            element={<FormShortening />}
+          />
+
+          <Route
+            path="/social-media-management"
+            element={<SocialMediaManagement />}
+          />
+
+          <Route
+            path="/nurture-agent"
+            element={<NurtureAgent />}
+          />
+
+          <Route
+            path="/ai-powered-emails"
+            element={<AIPoweredEmails />}
+          />
+
+          <Route
+            path="/mobile-messaging"
+            element={<MobileMessaging />}
+          />
+
+          <Route
+            path="/mobile-marketing-guide"
+            element={<MobileMarketingGuide />}
+          />
+
+          <Route
+            path="/lookalike-lists"
+            element={<LookalikeLists />}
+          />
+
+          <Route
+            path="/customer-segmentation"
+            element={<CustomerSegmentation />}
+          />
+
+          <Route
+            path="/create-and-use-lists"
+            element={<CreateAndUseList />}
+          />
+
+          <Route
+            path="/tips-finding-audience"
+            element={<TipsFindingAudience />}
+          />
+
+          <Route
+            path="/personalization"
+            element={<Personalization />}
+          />
+
+          <Route
+            path="/personalization-app-guide"
+            element={<GuidePersonalizationApp />}
+          />
+
+          <Route
+            path="/content-personalization-variants"
+            element={<ContentVariants />}
+          />
+
+          <Route
+            path="/loop-marketing"
+            element={<LoopMarketing />}
+          />
+
+          <Route
+            path="/marketing-studio"
+            element={<MarketingStudio />}
+          />
+
+          <Route
+            path="/marketing-analytics"
+            element={<MarketingAnalytics />}
+          />
+
+          <Route
+            path="/web-analytics"
+            element={<WebAnalytics />}
+          />
+
+          <Route
+            path="/campaign-reports"
+            element={<CampaignReports />}
+          />
+
+          <Route
+            path="/dashboard-reporting"
+            element={<DashboardReporting />}
+          />
+
+          <Route
+            path="/marketing-reports"
+            element={<MarketingReports />}
+          />
+
+          <Route
+            path="/advanced-marketing-reporting"
+            element={<AdvancedMarketingReport />}
+          />
+
+          <Route
+            path="/pathfinder"
+            element={<Pathfinder />}
+          />
+
+          <Route
+            path="/audience-segments"
+            element={<AudienceSegments />}
+          />
+
+          {/* ================= SALES HUB ================= */}
+
+          <Route
+            path="/prospecting-agent"
+            element={<ProspectingAgent />}
+          />
+
+          <Route
+            path="/lead-management"
+            element={<LeadManagement />}
+          />
+
+          <Route
+            path="/free-meeting-scheduler"
+            element={<FreeMeetingScheduler />}
+          />
+
+          <Route
+            path="/free-email-tracking"
+            element={<FreeEmailTracking />}
+          />
+
+          <Route
+            path="/sales-automation"
+            element={<SalesAutomation />}
+          />
+
+          <Route
+            path="/buying-intent"
+            element={<BuyingIntent />}
+          />
+
+          <Route
+            path="/buying-groups"
+            element={<BuyingGroups />}
+          />
+
+          <Route
+            path="/call-tracking"
+            element={<CallTracking />}
+          />
+
+          <Route
+            path="/calling-app-integrations"
+            element={<CallIntegrations />}
+          />
+
+          <Route
+            path="/call-preparations"
+            element={<CallPreparations />}
+          />
+
+          <Route
+            path="/sales-prospecting"
+            element={<SalesProspecting />}
+          />
+
+          <Route
+            path="/meeting-prep"
+            element={<MeetingPrep />}
+          />
+
+          <Route
+            path="/team-booking-links"
+            element={<TeamBookingLinks />}
+          />
+
+          <Route
+            path="/calendar-connection"
+            element={<CalendarConnection />}
+          />
+
+          <Route
+            path="/sales-extensions"
+            element={<SalesExtensions />}
+          />
+
+          {/* ================= DEAL MANAGEMENT ================= */}
+
+          <Route
+            path="/deal-scoring"
+            element={<DealScoring />}
+          />
+
+          <Route
+            path="/deal-pipeline"
+            element={<DealPipeline />}
+          />
+
+          <Route
+            path="/ai-guided-selling"
+            element={<AIGuidedSelling />}
+          />
+
+          <Route
+            path="/sales-trend-report"
+            element={<SalesTrendReport />}
+          />
+
+          <Route
+            path="/sales-hub-academy"
+            element={<SalesHubAcademy />}
+          />
+
+          <Route
+            path="/sales-prospecting-course"
+            element={<ProspectingCourse />}
+          />
+
+          <Route
+            path="/notetaker"
+            element={<Notetaker />}
+          />
+
+          <Route
+            path="/deal-progression"
+            element={<DealProgression />}
+          />
+
+          <Route
+            path="/deal-plans"
+            element={<DealPlans />}
+          />
+
+          <Route
+            path="/close-plan-workflow"
+            element={<ClosePlanWorkflow />}
+          />
+
+          {/* ================= REVENUE AND CPQ ================= */}
+
+          <Route
+            path="/cpq-revenue-hub"
+            element={<CpqRevenueHub />}
+          />
+
+          <Route
+            path="/cpq-setup-guide"
+            element={<CpqSetupGuide />}
+          />
+
+          <Route
+            path="/pricing-product"
+            element={<PricingProduct />}
+          />
+
+          <Route
+            path="/quote-tracking"
+            element={<QuoteTracking />}
+          />
+
+          <Route
+            path="/product-library"
+            element={<ProductLibrary />}
+          />
+
+          <Route
+            path="/create-share-quotes"
+            element={<CreateShareQuotes />}
+          />
+
+          <Route
+            path="/quote-approvals"
+            element={<QuoteApprovals />}
+          />
+
+          <Route
+            path="/invoices"
+            element={<Invoices />}
+          />
+
+          <Route
+            path="/payment-links"
+            element={<PaymentLinks />}
+          />
+
+          <Route
+            path="/quote-software"
+            element={<QuoteSoftware />}
+          />
+
+          <Route
+            path="/setup-payment-links"
+            element={<SetupPaymentLinks />}
+          />
+
+          <Route
+            path="/smoother-payment-experience"
+            element={<SmootherPaymentExperience />}
+          />
+
+          <Route
+            path="/payment-guide"
+            element={<PaymentGuide />}
+          />
+
+          <Route
+            path="/invoicing-process"
+            element={<InvoicingProcess />}
+          />
+
+          <Route
+            path="/setup-invoices"
+            element={<SetupInvoices />}
+          />
+
+          {/* ================= SALES CONTENT ================= */}
+
+          <Route
+            path="/playbooks"
+            element={<Playbooks />}
+          />
+
+          <Route
+            path="/document-library"
+            element={<DocumentLibrary />}
+          />
+
+          <Route
+            path="/sales-document-article"
+            element={<SalesDocumentArticle />}
+          />
+
+          <Route
+            path="/sales-content-tools"
+            element={<SalesHubContentTools />}
+          />
+
+          {/* ================= AI AGENTS ================= */}
+
+          <Route
+            path="/personal-outreach"
+            element={<PersonalOutreach />}
+          />
+
+          <Route
+            path="/data-agent"
+            element={<DataAgent />}
+          />
+
+          <Route
+            path="/enrich-contact"
+            element={<EnrichContact />}
+          />
+
+          <Route
+            path="/capture-qualify-leads"
+            element={<CaptureQualifyLeads />}
+          />
+
+          <Route
+            path="/customer-agent"
+            element={<CustomerAgent />}
+          />
+
+          <Route
+            path="/alchemize-assistant"
+            element={<BreezeAssistant />}
+          />
+
+          {/* ================= SALES REPORTING ================= */}
+
+          <Route
+            path="/sales-methodology-scoring"
+            element={<SalesMethodologyScoring />}
+          />
+
+          <Route
+            path="/sales-analytics-report"
+            element={<SalesAnalyticsReport />}
+          />
+
+          <Route
+            path="/reporting-certification"
+            element={<ReportingCertification />}
+          />
+
+          <Route
+            path="/create-sales-reports"
+            element={<CreateSalesReports />}
+          />
+
+          <Route
+            path="/sales-reporting-resources"
+            element={<SalesReportingResources />}
+          />
+
+          {/* ================= CONVERSATION INTELLIGENCE ================= */}
+
+          <Route
+            path="/conversation-intelligence"
+            element={<ConversationIntelligence />}
+          />
+
+          {/* ================= APP MARKETPLACE ================= */}
+
+          <Route
+            path="/app-marketplace"
+            element={<AppMarketplace />}
+          />
+
+          {/* ================= ACADEMY COURSE ================= */}
+
+          <Route
+            path="/academy-course"
+            element={<AcademyCourse />}
+          />
+
+          {/* ================= CUSTOMER SERVICE METRICS ================= */}
+
+          <Route
+            path="/customer-service-metrics"
+            element={<CustomerServiceMetrics />}
+          />
+
+          {/* ================= FORECASTING SOFTWARE ================= */}
+
+          <Route
+            path="/forecasting-software"
+            element={<ForecastingSoftware />}
+          />
+
+          <Route
+            path="/ultimate-guide-sales-forecasting"
+            element={<UltimateGuideSalesForecasting />}
+          />
+
+          <Route
+            path="/sales-reporting-dashboard"
+            element={<SalesReportingDashboard />}
+          />
+
+          <Route path="/sales-pipeline-visibility" element={<SalesPipelineVisibility />} />
+
+          <Route path="/sales-forecasting-crm" element={<SalesForecastingCrm />} />
+
+          {/* ================= CUSTOMER BLOG ARTICLES ================= */}
+          <Route path="/auto-response-emails" element={<AutoResponseEmails />} />
+          <Route path="/manual-lead-scoring" element={<ManualLeadScoring />} />
+          <Route path="/user-permissions" element={<UserPermissions />} />
+          <Route path="/best-sales-forecasting" element={<BestSalesForecasting />} />
+        </Routes>
+
+      </Suspense>
+
     </BrowserRouter>
   );
 }

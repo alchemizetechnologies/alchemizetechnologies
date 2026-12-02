@@ -20,37 +20,37 @@ function ServiceHub() {
       icon: "▤",
       title: "Help Desk Workspace",
       description: "Deliver personalized and omni-channel customer support at scale with an AI-powered help desk and ticketing workspace.",
-      url: service
+      url: "/deskworkspace"
     },
     {
       icon: "☏",
       title: "Omnichannel Communication",
       description: "Meet your customers wherever they are by providing personalized support across every channel.",
-      url: service
+      url: "/omnichannelcom"
     },
     {
       icon: "☎",
       title: "Call Tracking",
       description: "Create sophisticated call flows with interactive voice response phone trees, enable team routing and transfers, and deliver seamless phone support at scale.",
-      url: sales
+      url: "/call-tracking"
     },
     {
       icon: "◷",
       title: "SLA Management",
       description: "Keep response times low and customers happy with automated ticket routing.",
-      url: service
+      url: "/slamanagement"
     },
     {
       icon: "▥",
       title: "Service Analytics",
       description: "Uncover key insights with out-of-the-box reports that help you measure team performance and customer satisfaction in real time.",
-      url: service
+      url: "/serviceanalytics"
     },
     {
       icon: "⚙",
       title: "Automated Customer Service",
       description: "Help your team solve customer issues faster with AI-powered automation that handles routine tasks and support requests.",
-      url: service
+      url: "/automatedcustomerservice"
     }
   ];
 
@@ -407,7 +407,15 @@ function ServiceHub() {
 
     <div className="feature-grid">
 
-      {features.map((feature) => (
+      {features.map((feature) => ["/deskworkspace", "/omnichannelcom", "/call-tracking", "/slamanagement", "/serviceanalytics", "/automatedcustomerservice"].includes(feature.url) ? (
+        <Link className="feature-card" key={feature.title} to={feature.url}>
+          <span className="feature-icon">{feature.icon}</span>
+          <div>
+            <h3>{feature.title}</h3>
+            <p>{feature.description}</p>
+          </div>
+        </Link>
+      ) : (
 
         <a
           className="feature-card"
