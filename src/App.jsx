@@ -11,6 +11,17 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import MarketingHub from "./Component/MarketingHub";
 import SalesHub from "./Component/SalesHub";
 import ServiceHub from "./Component/ServiceHub";
+import FullyIntegratedSmartCrm from "./Component/fullyintegratedsmartcrm.jsx";
+import CrmImport from "./Component/crmimport.jsx";
+import ContactManagement from "./Component/contactmanagement.jsx";
+import CustomerSuccessWorkspace from "./Component/customersuccessworkspace.jsx";
+import FeedbackManagement from "./Component/feedbackmanagement.jsx";
+import FeedbackStrategy from "./Component/feedbackstrategy.jsx";
+import CustomerFeedback from "./Component/customerfeedback.jsx";
+import CustomerSatisfactionSurvey from "./Component/customersatisfactionsurvey.jsx";
+import CustomerSuccess from "./Component/customersuccess.jsx";
+import CustomerSuccessMetrics from "./Component/customersuccessmetrics.jsx";
+import ScailingCustomerSuccess from "./Component/scailingcustomersuccess.jsx";
 import ServiceAnalytics from "./Component/serviceanalytics.jsx";
 import AutomatedCustomerService from "./Component/automatedcustomerservice.jsx";
 import WorkflowAutomation from "./Component/workflowautomation.jsx";
@@ -382,6 +393,17 @@ function App() {
           <Route path="/sales" element={<SalesHub />} />
 
           <Route path="/service" element={<ServiceHub />} />
+          <Route path="/fullyintegratedsmartcrm" element={<FullyIntegratedSmartCrm />} />
+          <Route path="/crmimport" element={<CrmImport />} />
+          <Route path="/contactmanagement" element={<ContactManagement />} />
+          <Route path="/customersuccessworkspace" element={<CustomerSuccessWorkspace />} />
+          <Route path="/feedbackmanagement" element={<FeedbackManagement />} />
+          <Route path="/feedbackstrategy" element={<FeedbackStrategy />} />
+          <Route path="/customerfeedback" element={<CustomerFeedback />} />
+          <Route path="/customersatisfactionsurvey" element={<CustomerSatisfactionSurvey />} />
+          <Route path="/customersuccess" element={<CustomerSuccess />} />
+          <Route path="/customersuccessmetrics" element={<CustomerSuccessMetrics />} />
+          <Route path="/scailingcustomersuccess" element={<ScailingCustomerSuccess />} />
           <Route path="/slamanagement" element={<SlaManagement />} />
           <Route path="/serviceanalytics" element={<ServiceAnalytics />} />
           <Route path="/automatedcustomerservice" element={<AutomatedCustomerService />} />

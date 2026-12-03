@@ -64,25 +64,25 @@ function ServiceHub() {
       icon: "♙",
       title: "Customer Success Workspace",
       description: "Manage your book of business, build unique customer health scores, and help your reps prioritize their activities.",
-      url: service
+      url: "/customersuccessworkspace"
     },
     {
       icon: "♡",
       title: "Feedback Management",
       description: "Understand what your customers really think with customizable NPS, CSAT, and customer feedback surveys.",
-      url: service
+      url: "/feedbackmanagement"
     },
     {
       icon: "◉",
       title: "Conversation Intelligence",
       description: "Learn from every customer interaction with AI-powered call analytics.",
-      url: sales
+      url: "/conversation-intelligence"
     },
     {
       icon: "♧",
       title: "Fully Integrated Smart CRM",
       description: "Give your success team instant access to every support interaction, deal stage, and marketing touchpoint in one connected system.",
-      url: "/"
+      url: "/fullyintegratedsmartcrm"
     },
     {
       icon: "↗",
@@ -407,7 +407,7 @@ function ServiceHub() {
 
     <div className="feature-grid">
 
-      {features.map((feature) => ["/deskworkspace", "/omnichannelcom", "/call-tracking", "/slamanagement", "/serviceanalytics", "/automatedcustomerservice"].includes(feature.url) ? (
+      {features.map((feature) => feature.url.startsWith("/") && !feature.url.startsWith("//") ? (
         <Link className="feature-card" key={feature.title} to={feature.url}>
           <span className="feature-icon">{feature.icon}</span>
           <div>
