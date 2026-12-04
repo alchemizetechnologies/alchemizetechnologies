@@ -5,8 +5,8 @@ const groups = [
   { title: "Make Sense of Customer Data", intro: "With a unified view of every customer and powerful reporting, you’ll have the insights you need to build better customer relationships at every step.", items: [
     ["Contact management", "Create contacts, keep records up to date, log sales activities, and view communication history, all in one place.", "/contactmanagement"],
     ["CRM import", "Easily import your CRM data from another tool.", "/crmimport"],
-    ["Deals", "Store, track, manage, and report on the opportunities your team is working on."],
-    ["Task & activities", "Keep track of the tasks and activities that help you build customer relationships."],
+    ["Deals", "Store, track, manage, and report on the opportunities your team is working on.", "/deals"],
+    ["Task & activities", "Keep track of the tasks and activities that help you build customer relationships.", "/task-activities"],
     ["Pipeline management", "Visualize your sales cycle, assign tasks, and predict future revenue."],
     ["Reporting dashboard", "Create a single source of truth for marketing, sales, and customer service data.", "/dashboard-reporting"]
   ]},

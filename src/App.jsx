@@ -12,8 +12,18 @@ import MarketingHub from "./Component/MarketingHub";
 import SalesHub from "./Component/SalesHub";
 import ServiceHub from "./Component/ServiceHub";
 import FullyIntegratedSmartCrm from "./Component/fullyintegratedsmartcrm.jsx";
+import TaskActivities from "./Component/task&activities.jsx";
+import Deals from "./Component/deals.jsx";
+import GuideSalesPipeline from "./Component/guidesalespipeline.jsx";
+import PipelineFull from "./Component/pipelinefull.jsx";
 import CrmImport from "./Component/crmimport.jsx";
+import ThirdPartyIntegration from "./Component/thirdpartyintegration.jsx";
+import TechnicalConsultant from "./Component/technicalconsultant.jsx";
+import ApiEndpoints from "./Component/apiendpoints.jsx";
 import ContactManagement from "./Component/contactmanagement.jsx";
+import CreateContacts from "./Component/createcontacts.jsx";
+import ContactDatabase from "./Component/contactdatabase.jsx";
+import GuideContactManagement from "./Component/guidecontactmanagement.jsx";
 import CustomerSuccessWorkspace from "./Component/customersuccessworkspace.jsx";
 import FeedbackManagement from "./Component/feedbackmanagement.jsx";
 import FeedbackStrategy from "./Component/feedbackstrategy.jsx";
@@ -394,8 +404,18 @@ function App() {
 
           <Route path="/service" element={<ServiceHub />} />
           <Route path="/fullyintegratedsmartcrm" element={<FullyIntegratedSmartCrm />} />
+          <Route path="/task-activities" element={<TaskActivities />} />
+          <Route path="/deals" element={<Deals />} />
+          <Route path="/guidesalespipeline" element={<GuideSalesPipeline />} />
+          <Route path="/pipelinefull" element={<PipelineFull />} />
           <Route path="/crmimport" element={<CrmImport />} />
+          <Route path="/thirdpartyintegration" element={<ThirdPartyIntegration />} />
+          <Route path="/technicalconsultant" element={<TechnicalConsultant />} />
+          <Route path="/apiendpoints" element={<ApiEndpoints />} />
           <Route path="/contactmanagement" element={<ContactManagement />} />
+           <Route path="/createcontacts" element={<CreateContacts />} />
+           <Route path="/contactdatabase" element={<ContactDatabase />} />
+           <Route path="/guidecontactmanagement" element={<GuideContactManagement />} />
           <Route path="/customersuccessworkspace" element={<CustomerSuccessWorkspace />} />
           <Route path="/feedbackmanagement" element={<FeedbackManagement />} />
           <Route path="/feedbackstrategy" element={<FeedbackStrategy />} />
