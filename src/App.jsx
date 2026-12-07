@@ -12,6 +12,7 @@ import MarketingHub from "./Component/MarketingHub";
 import SalesHub from "./Component/SalesHub";
 import ServiceHub from "./Component/ServiceHub";
 import FullyIntegratedSmartCrm from "./Component/fullyintegratedsmartcrm.jsx";
+import MobileApp from "./Component/mobileapp.jsx";
 import TaskActivities from "./Component/task&activities.jsx";
 import IncreaseProductivity from "./Component/increaseproductivity.jsx";
 import TaskManagementGuide from "./Component/taskmanagementguide.jsx";
@@ -411,6 +412,7 @@ function App() {
 
           <Route path="/service" element={<ServiceHub />} />
           <Route path="/fullyintegratedsmartcrm" element={<FullyIntegratedSmartCrm />} />
+          <Route path="/mobileapp" element={<MobileApp />} />
           <Route path="/task-activities" element={<TaskActivities />} />
           <Route path="/increaseproductivity" element={<IncreaseProductivity />} />
           <Route path="/taskmanagementguide" element={<TaskManagementGuide />} />

@@ -16,7 +16,7 @@ const groups = [
     ["User management", "Control permissions for CRM records, content, and tools.", "/usermanagement"],
     ["Ticketing", "Log, assign, prioritize, and track customer issues in one shared inbox.", "/deskworkspace"],
     ["Payment links", "Create and share payment links to get paid faster.", "/payment-links"],
-    ["HubSpot mobile app", "Access CRM tasks, reminders, and notifications on the go."]
+    ["HubSpot mobile app", "Access CRM tasks, reminders, and notifications on the go.", "/mobileapp"]
   ]},
   { title: "Get More Done With AI", intro: "Automate routine tasks, surface customer insights, and accelerate growth with AI tools woven throughout your CRM.", items: [
     ["Breeze Assistant", "Research companies, prepare for sales calls, and summarize CRM records.", "/alchemize-assistant"],
