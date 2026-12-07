@@ -1,3 +1,9 @@
+import Crm from "./Component/crm.jsx";
+import CrmDatabase from "./Component/crmdatabase.jsx";
+import CrmIntegration from "./Component/crmintegration.jsx";
+import EmailMarketingGuide from "./Component/emailmarketingguide.jsx";
+import EmailTemplateGuide from "./Component/emailtemplateguide.jsx";
+import SalesEmailTemplate from "./Component/salesemailtemplate.jsx";
 import BestSalesForecasting from "./Component/bestsalesforecasting.jsx";
 import AutoResponseEmails from "./Component/autoresponseemails.jsx";
 import ManualLeadScoring from "./Component/manaulleadscoring.jsx";
@@ -12,7 +18,17 @@ import MarketingHub from "./Component/MarketingHub";
 import SalesHub from "./Component/SalesHub";
 import ServiceHub from "./Component/ServiceHub";
 import FullyIntegratedSmartCrm from "./Component/fullyintegratedsmartcrm.jsx";
+import AIContentWriter from "./Component/aicontentwriter.jsx";
+import ChatbotBuilder from "./Component/chatbotbuilder.jsx";
+import EmailTemplates from "./Component/emailtemplates.jsx";
+import LiveChat from "./Component/livechat.jsx";
+import ChatbotMarketers from "./Component/chatbotmarketers.jsx";
+import CreateBot from "./Component/createbot.jsx";
+import BlogIdeaGenerator from "./Component/blogideagenerator.jsx";
+import ContentMarketingCourse from "./Component/contentmarketingcourse.jsx";
+import FreeContentResources from "./Component/freecontentresources.jsx";
 import MobileApp from "./Component/mobileapp.jsx";
+import ConversationCalling from "./Component/conversationcalling.jsx";
 import TaskActivities from "./Component/task&activities.jsx";
 import IncreaseProductivity from "./Component/increaseproductivity.jsx";
 import TaskManagementGuide from "./Component/taskmanagementguide.jsx";
@@ -186,7 +202,7 @@ const Notetaker = lazy(() =>
 );
 
 const DealProgression = lazy(() =>
-  import("./Component/dealprogression")
+  import("./Component/dealprogression.jsx")
 );
 
 const Playbooks = lazy(() =>
@@ -412,7 +428,17 @@ function App() {
 
           <Route path="/service" element={<ServiceHub />} />
           <Route path="/fullyintegratedsmartcrm" element={<FullyIntegratedSmartCrm />} />
+          <Route path="/aicontentwriter" element={<AIContentWriter />} />
+          <Route path="/chatbotbuilder" element={<ChatbotBuilder />} />
+          <Route path="/emailtemplates" element={<EmailTemplates />} />
+          <Route path="/livechat" element={<LiveChat />} />
+          <Route path="/chatbotmarketers" element={<ChatbotMarketers />} />
+          <Route path="/createbot" element={<CreateBot />} />
+          <Route path="/blogideagenerator" element={<BlogIdeaGenerator />} />
+          <Route path="/contentmarketingcourse" element={<ContentMarketingCourse />} />
+          <Route path="/freecontentresources" element={<FreeContentResources />} />
           <Route path="/mobileapp" element={<MobileApp />} />
+          <Route path="/conversationcalling" element={<ConversationCalling />} />
           <Route path="/task-activities" element={<TaskActivities />} />
           <Route path="/increaseproductivity" element={<IncreaseProductivity />} />
           <Route path="/taskmanagementguide" element={<TaskManagementGuide />} />
@@ -944,7 +970,13 @@ function App() {
           <Route path="/manual-lead-scoring" element={<ManualLeadScoring />} />
           <Route path="/user-permissions" element={<UserPermissions />} />
           <Route path="/best-sales-forecasting" element={<BestSalesForecasting />} />
-        </Routes>
+          <Route path="/emailmarketingguide" element={<EmailMarketingGuide />} />
+          <Route path="/emailtemplateguide" element={<EmailTemplateGuide />} />
+          <Route path="/salesemailtemplate" element={<SalesEmailTemplate />} />
+                <Route path="/crm" element={<Crm />} />
+        <Route path="/crmdatabase" element={<CrmDatabase />} />
+        <Route path="/crmintegration" element={<CrmIntegration />} />
+      </Routes>
 
       </Suspense>
 

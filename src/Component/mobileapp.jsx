@@ -47,7 +47,7 @@ const resources = [
     description:
       "Learn how to connect your phone to your HubSpot CRM and make calls from a contact record.",
     linkText: "Watch the sales calling lesson",
-    path: "",
+    path: "/conversationcalling",
   },
   {
     title: "HubSpot Calling App Integrations",
