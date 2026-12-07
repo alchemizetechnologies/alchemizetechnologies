@@ -35,7 +35,7 @@ function DataHub() {
       icon: "⟳",
       title: "Data Sync Software",
       description: "Unify your tech stack with 100+ integrations that sync in real-time.",
-      url: data
+      url: "/datasync"
     }
   ];
 
@@ -343,7 +343,7 @@ function DataHub() {
           className="feature-card"
           key={feature.title}
           href={feature.url}
-          target="_blank"
+          target={feature.url === "/datasync" ? "_self" : "_blank"}
           rel="noopener noreferrer"
         >
 

@@ -7,13 +7,13 @@ const groups = [
     ["CRM import", "Easily import your CRM data from another tool.", "/crmimport"],
     ["Deals", "Store, track, manage, and report on the opportunities your team is working on.", "/deals"],
     ["Task & activities", "Keep track of the tasks and activities that help you build customer relationships.", "/task-activities"],
-    ["Pipeline management", "Visualize your sales cycle, assign tasks, and predict future revenue."],
+    ["Pipeline management", "Visualize your sales cycle, assign tasks, and predict future revenue.", "/deals"],
     ["Reporting dashboard", "Create a single source of truth for marketing, sales, and customer service data.", "/dashboard-reporting"]
   ]},
   { title: "Bring All Your Tools Together", intro: "Scattered tools lead to scattered insights. Connect your essential business tools in one unified platform, creating a flexible foundation that adapts as your business grows.", items: [
     ["HubSpot Marketplace", "Connect your free CRM to popular business apps through integrations.", "/app-marketplace"],
-    ["Data sync", "Automatically sync data two ways between your CRM and supported third-party apps."],
-    ["User management", "Control permissions for CRM records, content, and tools."],
+    ["Data sync", "Automatically sync data two ways between your CRM and supported third-party apps.", "/datasync"],
+    ["User management", "Control permissions for CRM records, content, and tools.", "/usermanagement"],
     ["Ticketing", "Log, assign, prioritize, and track customer issues in one shared inbox.", "/deskworkspace"],
     ["Payment links", "Create and share payment links to get paid faster.", "/payment-links"],
     ["HubSpot mobile app", "Access CRM tasks, reminders, and notifications on the go."]

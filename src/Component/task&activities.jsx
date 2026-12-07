@@ -54,19 +54,19 @@ const resources = [
     "10+ Ways to Increase Your Productivity At Work and At Home",
     "Discover low-effort ways to boost your productivity – whether you’re working from home or heading to the office.",
     "Read 10+ ways to be productive",
-    null
+    "/increaseproductivity"
   ],
   [
     "Task Management: The Ultimate Guide",
     "Read the guide that can help you handle one-off and recurring tasks with minimal time and effort.",
     "Read the task management guide",
-    null
+    "/taskmanagementguide"
   ],
   [
     "Get More Done in Less Time With These 11 Task Management Tools",
     "We’ve curated a list for you that separates the solid ones from the rest.",
     "See 11 best to-do list tools",
-    null
+    "/taskmanagementtools"
   ]
 ];
 

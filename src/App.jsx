@@ -13,7 +13,14 @@ import SalesHub from "./Component/SalesHub";
 import ServiceHub from "./Component/ServiceHub";
 import FullyIntegratedSmartCrm from "./Component/fullyintegratedsmartcrm.jsx";
 import TaskActivities from "./Component/task&activities.jsx";
+import IncreaseProductivity from "./Component/increaseproductivity.jsx";
+import TaskManagementGuide from "./Component/taskmanagementguide.jsx";
+import TaskManagementTools from "./Component/taskmanagementtools.jsx";
 import Deals from "./Component/deals.jsx";
+import DataSync from "./Component/datasync.jsx";
+import WhatDataSync from "./Component/whatdatasync.jsx";
+import DataTraining from "./Component/datatraining.jsx";
+import UserManagement from "./Component/usermanagement.jsx";
 import GuideSalesPipeline from "./Component/guidesalespipeline.jsx";
 import PipelineFull from "./Component/pipelinefull.jsx";
 import CrmImport from "./Component/crmimport.jsx";
@@ -405,7 +412,14 @@ function App() {
           <Route path="/service" element={<ServiceHub />} />
           <Route path="/fullyintegratedsmartcrm" element={<FullyIntegratedSmartCrm />} />
           <Route path="/task-activities" element={<TaskActivities />} />
+          <Route path="/increaseproductivity" element={<IncreaseProductivity />} />
+          <Route path="/taskmanagementguide" element={<TaskManagementGuide />} />
+          <Route path="/taskmanagementtools" element={<TaskManagementTools />} />
           <Route path="/deals" element={<Deals />} />
+          <Route path="/datasync" element={<DataSync />} />
+          <Route path="/whatdatasync" element={<WhatDataSync />} />
+          <Route path="/datatraining" element={<DataTraining />} />
+          <Route path="/usermanagement" element={<UserManagement />} />
           <Route path="/guidesalespipeline" element={<GuideSalesPipeline />} />
           <Route path="/pipelinefull" element={<PipelineFull />} />
           <Route path="/crmimport" element={<CrmImport />} />
