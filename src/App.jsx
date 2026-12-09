@@ -17,7 +17,16 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import MarketingHub from "./Component/MarketingHub";
 import SalesHub from "./Component/SalesHub";
 import ServiceHub from "./Component/ServiceHub";
+import KnowledgeBaseBeta from "./Component/knowledgebasebeta.jsx";
+import CustomerPortal from "./Component/customerportal.jsx";
+import SetupCustomerPortal from "./Component/setupcustomerportal.jsx";
+import AccessCustomerPortal from "./Component/accesscustomerportal.jsx";
+import KnowledgeBaseSoftware from "./Component/knowledgebasesoftware.jsx";
+import KnowledgeBaseArticles from "./Component/knowledgebasearticles.jsx";
+import KnowledgeBaseTutorials from "./Component/knowledgebasetutorials.jsx";
+import CreateManageKnowledgeBase from "./Component/create&manageknowledgebase.jsx";
 import FullyIntegratedSmartCrm from "./Component/fullyintegratedsmartcrm.jsx";
+import DealProgression from "./Component/dealprogression.jsx";
 import AIContentWriter from "./Component/aicontentwriter.jsx";
 import ChatbotBuilder from "./Component/chatbotbuilder.jsx";
 import EmailTemplates from "./Component/emailtemplates.jsx";
@@ -72,6 +81,12 @@ import DiscoverMessaging from "./Component/discovermessaging.jsx";
 import ConnectChannels from "./Component/connectchannels.jsx";
 import HelpDeskTool from "./Component/helpdesktool.jsx";
 import ContentHub from "./Component/ContentHub";
+import LandingPages from "./Component/landingpages.jsx";
+import AIBlogWriter from "./Component/aiblogwriter.jsx";
+import WriteBlogGuide from "./Component/writeblogguide.jsx";
+import IncreaseOrganicTraffic from "./Component/increaseorganictraffic.jsx";
+import UltimateGuideLP from "./Component/ultimateguidelp.jsx";
+import BestELPEx from "./Component/bestelpex.jsx";
 
 import ContentAgent from "./Component/contentagent";
 import Ads from "./Component/ads";
@@ -199,10 +214,6 @@ const ProspectingCourse = lazy(() =>
 
 const Notetaker = lazy(() =>
   import("./Component/notetaker")
-);
-
-const DealProgression = lazy(() =>
-  import("./Component/dealprogression.jsx")
 );
 
 const Playbooks = lazy(() =>
@@ -427,6 +438,14 @@ function App() {
           <Route path="/sales" element={<SalesHub />} />
 
           <Route path="/service" element={<ServiceHub />} />
+          <Route path="/knowledgebasebeta" element={<KnowledgeBaseBeta />} />
+          <Route path="/customerportal" element={<CustomerPortal />} />
+          <Route path="/setupcustomerportal" element={<SetupCustomerPortal />} />
+          <Route path="/accesscustomerportal" element={<AccessCustomerPortal />} />
+          <Route path="/knowledgebasesoftware" element={<KnowledgeBaseSoftware />} />
+          <Route path="/knowledgebasearticles" element={<KnowledgeBaseArticles />} />
+          <Route path="/knowledgebasetutorials" element={<KnowledgeBaseTutorials />} />
+          <Route path="/create-manage-knowledge-base" element={<CreateManageKnowledgeBase />} />
           <Route path="/fullyintegratedsmartcrm" element={<FullyIntegratedSmartCrm />} />
           <Route path="/aicontentwriter" element={<AIContentWriter />} />
           <Route path="/chatbotbuilder" element={<ChatbotBuilder />} />
@@ -484,6 +503,12 @@ function App() {
           <Route path="/helpdesktool" element={<HelpDeskTool />} />
 
           <Route path="/content" element={<ContentHub />} />
+          <Route path="/landingpages" element={<LandingPages />} />
+          <Route path="/aiblogwriter" element={<AIBlogWriter />} />
+          <Route path="/writeblogguide" element={<WriteBlogGuide />} />
+          <Route path="/increaseorganictraffic" element={<IncreaseOrganicTraffic />} />
+          <Route path="/ultimateguidelp" element={<UltimateGuideLP />} />
+          <Route path="/bestelpex" element={<BestELPEx />} />
 
           <Route path="/data" element={<DataHub />} />
 

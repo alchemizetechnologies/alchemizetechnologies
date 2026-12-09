@@ -25,7 +25,7 @@ const groups = [
     ["Shared inbox", "Connect messaging tools in one shared inbox.", "/omnichannelcom"],
     ["Email tracking", "Get notified when prospects open emails to help time your follow-ups.", "/free-email-tracking"],
     ["Email templates", "Turn successful emails into reusable templates for your team.", "/emailtemplates"],
-    ["Deal progression (Beta)", "Turn buyer conversations into suggested next actions, follow-ups, and CRM updates.", "/deal-progression"]
+    ["Deal Progression (Beta)", "Turn buyer conversations into suggested next actions, follow-ups, and CRM updates.", "/deal-progression"]
   ]}
 ];
 const plans = [

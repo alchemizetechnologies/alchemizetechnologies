@@ -21,19 +21,19 @@ function ContentHub() {
       icon: "▤",
       title: "Landing Pages",
       description: "Create and test beautiful landing pages that generate leads and look great on any device.",
-      url: content
+      url: "/landingpages"
     },
     {
       icon: "✳",
       title: "Customer Agent",
       description: "Drive marketing engagement 24/7 with customer agent.",
-      url: service
+      url: "/customer-agent"
     },
     {
       icon: "✎",
       title: "AI Blog Writer",
       description: "Write blog posts instantly.",
-      url: content
+      url: "/aiblogwriter"
     }
   ];
 
@@ -208,7 +208,7 @@ function ContentHub() {
     ["Lead Management Software", sales],
     ["AI Prospecting Agent", sales],
     ["Free Website Builder", content],
-    ["Free Landing Page Builder", marketing],
+    ["Free Landing Page Builder", "/landingpages"],
     ["Free Online Form Builder", marketing],
     ["Free Chatbot Builder", service],
     ["Free Live Chat Software", service],
@@ -329,8 +329,12 @@ function ContentHub() {
 
     <div className="feature-grid">
 
-      {features.map((feature) => (
-
+      {features.map((feature) => ["/landingpages", "/customer-agent", "/aiblogwriter"].includes(feature.url) ? (
+        <Link className="feature-card" key={feature.title} to={feature.url}>
+          <span className="feature-icon">{feature.icon}</span>
+          <div><h3>{feature.title}</h3><p>{feature.description}</p></div>
+        </Link>
+      ) : (
         <a
           className="feature-card"
           key={feature.title}

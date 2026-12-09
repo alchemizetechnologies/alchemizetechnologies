@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import MarketingFooter from "./MarketingFooter";
 
@@ -71,6 +72,10 @@ const resources = [
 ];
 
 function DealProgression() {
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, []);
+
   return (
     <>
       <main className="deal-progression-page">
@@ -78,11 +83,9 @@ function DealProgression() {
           <div className="pa-container">
             <Link to="/">Home</Link>
             <span aria-hidden="true">›</span>
-            <Link to="/sales">Sales Hub</Link>
+            <Link to="/fullyintegratedsmartcrm">Fully Integrated Smart CRM</Link>
             <span aria-hidden="true">›</span>
-            <Link to="/notetaker">Notetaker</Link>
-            <span aria-hidden="true">›</span>
-            <span>Deal Progression</span>
+            <span>Deal Progression (Beta)</span>
           </div>
         </div>
 

@@ -88,7 +88,7 @@ function ServiceHub() {
       icon: "↗",
       title: "Deal Progression (Beta)",
       description: "Identify upsell opportunities and strengthen retention with AI-generated follow-ups from every service interaction.",
-      url: sales
+      url: "/deal-progression"
     }
   ];
 
@@ -100,33 +100,33 @@ function ServiceHub() {
   const selfServiceFeatures = [
     {
       icon: "▤",
-      title: "Knowledge Base",
+      title: "Knowledge Base Software",
       description: "Enable customer self-service and reduce incoming tickets while maintaining 24/7 support availability.",
-      url: service
+      url: "/knowledgebasesoftware"
     },
     {
       icon: "▣",
       title: "Customer Portal",
       description: "Empower customers to get the help they need through a secure customer portal.",
-      url: service
+      url: "/customerportal"
     },
     {
       icon: "✳",
       title: "Customer Agent",
       description: "Resolve customer inquiries across email and live chat 24/7 with customizable AI automation.",
-      url: service
+      url: "/customer-agent"
     },
     {
       icon: "✦",
       title: "Knowledge Base Agent (Beta)",
       description: "Automatically convert successful support interactions into self-service resources that help customers find answers faster.",
-      url: service
+      url: "/knowledgebasebeta"
     },
     {
       icon: "◎",
       title: "Prospecting Agent",
       description: "Surface signals, pull customer context, and guide outreach next steps with an AI agent for customer growth.",
-      url: sales
+      url: "/prospecting-agent"
     }
   ];
 
