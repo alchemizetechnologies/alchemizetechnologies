@@ -23,13 +23,13 @@ function DataHub() {
       icon: "▤",
       title: "Data Studio",
       description: "Blend first and third-party data in an approachable interface.",
-      url: data
+      url: "/datastudio"
     },
     {
       icon: "⇄",
       title: "Cloud Data Storage Integrations",
       description: "Bidirectionally sync data across cloud data storage platforms.",
-      url: data
+      url: "/cloudstoragedata"
     },
     {
       icon: "⟳",
@@ -49,7 +49,7 @@ function DataHub() {
       icon: "✓",
       title: "Data Quality Overview",
       description: "Monitor and improve data health automatically.",
-      url: data
+      url: "/dataqualityoverview"
     },
     {
       icon: "⚙",
@@ -334,37 +334,29 @@ function DataHub() {
   // =====================================
 
   const renderFeatures = (features) => (
-
     <div className="feature-grid">
-
-      {features.map((feature) => (
-
-        <a
-          className="feature-card"
-          key={feature.title}
-          href={feature.url}
-          target={feature.url === "/datasync" ? "_self" : "_blank"}
-          rel="noopener noreferrer"
-        >
-
-          <span className="feature-icon">
-            {feature.icon}
-          </span>
-
-          <div>
-
-            <h3>{feature.title}</h3>
-
-            <p>{feature.description}</p>
-
-          </div>
-
-        </a>
-
-      ))}
-
+      {features.map((feature) => {
+        const cardContent = (
+          <>
+            <span className="feature-icon">{feature.icon}</span>
+            <div>
+              <h3>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </div>
+          </>
+        );
+        return ["/datastudio", "/cloudstoragedata", "/datasync", "/dataqualityoverview"].includes(feature.url) ? (
+          <Link className="feature-card" key={feature.title} to={feature.url}>
+            {cardContent}
+          </Link>
+        ) : (
+          <a className="feature-card" key={feature.title} href={feature.url}
+             target="_blank" rel="noopener noreferrer">
+            {cardContent}
+          </a>
+        );
+      })}
     </div>
-
   );
 
 

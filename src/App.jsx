@@ -81,6 +81,13 @@ import DiscoverMessaging from "./Component/discovermessaging.jsx";
 import ConnectChannels from "./Component/connectchannels.jsx";
 import HelpDeskTool from "./Component/helpdesktool.jsx";
 import ContentHub from "./Component/ContentHub";
+import ScalableCMS from "./Component/scalablecms.jsx";
+import VideoMarketing from "./Component/videomarketing.jsx";
+import VideoTipsData from "./Component/videotipsdata.jsx";
+import OptimizeVideos from "./Component/optimizevideos.jsx";
+import LeadGenerationResources from "./Component/leadgenerationresources.jsx";
+import CMSTraining from "./Component/cmstraining.jsx";
+import DeveloperQuickStartGuide from "./Component/developerquickstartguide.jsx";
 import LandingPages from "./Component/landingpages.jsx";
 import AIBlogWriter from "./Component/aiblogwriter.jsx";
 import WriteBlogGuide from "./Component/writeblogguide.jsx";
@@ -94,6 +101,13 @@ import FormShortening from "./Component/formshortening";
 import SocialMediaManagement from "./Component/socialmediamanagement";
 
 import DataHub from "./Component/DataHub";
+import DataStudio from "./Component/datastudio.jsx";
+import CloudStorageData from "./Component/cloudstoragedata.jsx";
+import DataSharing from "./Component/datasharing.jsx";
+import WhyIntegrate from "./Component/whyintegrate.jsx";
+import DataQualityOverview from "./Component/dataqualityoverview.jsx";
+import DataClean from "./Component/dataclean.jsx";
+import FormattingData from "./Component/formattingdata.jsx";
 import RevenueHub from "./Component/RevenueHub";
 import SmartCrm from "./Component/SmartCrm";
 import AgentHub from "./Component/AgentHub";
@@ -389,7 +403,7 @@ const CampaignReports = lazy(() =>
 );
 
 const DashboardReporting = lazy(() =>
-  import("./Component/dashboardreporting")
+  import("./Component/dashboardreporting.jsx")
 );
 
 const MarketingReports = lazy(() =>
@@ -503,6 +517,13 @@ function App() {
           <Route path="/helpdesktool" element={<HelpDeskTool />} />
 
           <Route path="/content" element={<ContentHub />} />
+          <Route path="/scalablecms" element={<ScalableCMS />} />
+          <Route path="/videomarketing" element={<VideoMarketing />} />
+          <Route path="/videotips-data" element={<VideoTipsData />} />
+          <Route path="/optimizevideos" element={<OptimizeVideos />} />
+          <Route path="/leadgenerationresources" element={<LeadGenerationResources />} />
+          <Route path="/cmstraining" element={<CMSTraining />} />
+          <Route path="/developerquickstartguide" element={<DeveloperQuickStartGuide />} />
           <Route path="/landingpages" element={<LandingPages />} />
           <Route path="/aiblogwriter" element={<AIBlogWriter />} />
           <Route path="/writeblogguide" element={<WriteBlogGuide />} />
@@ -511,6 +532,13 @@ function App() {
           <Route path="/bestelpex" element={<BestELPEx />} />
 
           <Route path="/data" element={<DataHub />} />
+          <Route path="/datastudio" element={<DataStudio />} />
+          <Route path="/cloudstoragedata" element={<CloudStorageData />} />
+          <Route path="/datasharing" element={<DataSharing />} />
+          <Route path="/whyintegrate" element={<WhyIntegrate />} />
+          <Route path="/dataqualityoverview" element={<DataQualityOverview />} />
+          <Route path="/dataclean" element={<DataClean />} />
+          <Route path="/formattingdata" element={<FormattingData />} />
 
           <Route path="/revenue" element={<RevenueHub />} />
 

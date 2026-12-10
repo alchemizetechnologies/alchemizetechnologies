@@ -47,19 +47,19 @@ function ContentHub() {
       icon: "▣",
       title: "Scalable CMS",
       description: "Build and manage your website with a scalable CMS.",
-      url: content
+      url: "/scalablecms"
     },
     {
       icon: "▶",
       title: "Video Marketing",
       description: "Clip and optimize videos across all your channels.",
-      url: content
+      url: "/videomarketing"
     },
     {
       icon: "▥",
       title: "Reporting Dashboards",
       description: "See what content works best with reporting dashboards.",
-      url: content
+      url: "/dashboard-reporting"
     }
   ];
 
@@ -326,41 +326,44 @@ function ContentHub() {
   // =====================================
 
   const renderFeatures = (features) => (
-
     <div className="feature-grid">
+      {features.map((feature) => {
+        const cardContent = (
+          <>
+            <span className="feature-icon">{feature.icon}</span>
+            <div>
+              <h3>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </div>
+          </>
+        );
 
-      {features.map((feature) => ["/landingpages", "/customer-agent", "/aiblogwriter"].includes(feature.url) ? (
-        <Link className="feature-card" key={feature.title} to={feature.url}>
-          <span className="feature-icon">{feature.icon}</span>
-          <div><h3>{feature.title}</h3><p>{feature.description}</p></div>
-        </Link>
-      ) : (
-        <a
-          className="feature-card"
-          key={feature.title}
-          href={feature.url}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        // All internal application routes open in the same tab.
+        if (feature.url.startsWith("/") && !feature.url.startsWith("//")) {
+          return (
+            <Link
+              className="feature-card"
+              key={feature.title}
+              to={feature.url}
+            >
+              {cardContent}
+            </Link>
+          );
+        }
 
-          <span className="feature-icon">
-            {feature.icon}
-          </span>
-
-          <div>
-
-            <h3>{feature.title}</h3>
-
-            <p>{feature.description}</p>
-
-          </div>
-
-        </a>
-
-      ))}
-
+        return (
+          <a
+            className="feature-card"
+            key={feature.title}
+            href={feature.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {cardContent}
+          </a>
+        );
+      })}
     </div>
-
   );
 
 
