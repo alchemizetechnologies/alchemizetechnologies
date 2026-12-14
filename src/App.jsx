@@ -95,12 +95,15 @@ import IncreaseOrganicTraffic from "./Component/increaseorganictraffic.jsx";
 import UltimateGuideLP from "./Component/ultimateguidelp.jsx";
 import BestELPEx from "./Component/bestelpex.jsx";
 
-import ContentAgent from "./Component/contentagent";
+import ContentAgent from "./Component/contentagent.jsx";
 import Ads from "./Component/ads";
 import FormShortening from "./Component/formshortening";
 import SocialMediaManagement from "./Component/socialmediamanagement";
 
 import DataHub from "./Component/DataHub";
+import Automation from "./Component/automation.jsx";
+import ProgrammableAutomation from "./Component/programmableautomation.jsx";
+import SetupProgrammableAutomation from "./Component/setupprogrammableautomation.jsx";
 import DataStudio from "./Component/datastudio.jsx";
 import CloudStorageData from "./Component/cloudstoragedata.jsx";
 import DataSharing from "./Component/datasharing.jsx";
@@ -111,9 +114,16 @@ import FormattingData from "./Component/formattingdata.jsx";
 import RevenueHub from "./Component/RevenueHub";
 import SmartCrm from "./Component/SmartCrm";
 import AgentHub from "./Component/AgentHub";
+const AgentBuilder = lazy(() => import("./Component/agentbuider.jsx"));
+const CampaignAgent = lazy(() => import("./Component/campaignagent.jsx"));
 import SmallBuisness from "./Component/Small Buisness";
 import AlchemizeCustomerPlatform from "./Component/AlchemizeCustomerPlatform";
 import AEO from "./Component/AEO";
+const AeoGuide = lazy(() => import("./Component/aeoguide.jsx"));
+const AiSearchGrader = lazy(() => import("./Component/aisearchgrader.jsx"));
+const StateOfAeo = lazy(() => import("./Component/stateofaeo.jsx"));
+const RankOnAnswerEngines = lazy(() => import("./Component/rankonanswerengines.jsx"));
+const ContextEngineering = lazy(() => import("./Component/contextengineering.jsx"));
 
 /* ================= SALES REPORTING ================= */
 
@@ -143,7 +153,7 @@ const AudienceSegments = lazy(() =>
 );
 
 const ProspectingAgent = lazy(() =>
-  import("./Component/prospectingagent")
+  import("./Component/prospectingagent.jsx")
 );
 
 const LeadManagement = lazy(() =>
@@ -271,7 +281,7 @@ const QuoteTracking = lazy(() =>
 );
 
 const Invoices = lazy(() =>
-  import("./Component/invoices")
+  import("./Component/invoices.jsx")
 );
 
 const ProductLibrary = lazy(() =>
@@ -286,12 +296,27 @@ const QuoteApprovals = lazy(() =>
   import("./Component/approvals")
 );
 
+const Payments = lazy(() => import("./Component/payments.jsx"));
+const RevenueReporting = lazy(() => import("./Component/revenuereporting.jsx"));
+const ExternalRevenue = lazy(() => import("./Component/externalrevenue.jsx"));
+const RevenueAgent = lazy(() => import("./Component/revenueagent.jsx"));
+const McpConnectors = lazy(() => import("./Component/mcpconnectors.jsx"));
+import PaymentsHallOfFame from "./Component/paymentshalloffame.jsx";
+import PaymentProcessingPricing from "./Component/paymentprocessingpricing.jsx";
+import SetupPayments from "./Component/setuppayments.jsx";
+
 const PaymentLinks = lazy(() =>
   import("./Component/paymentlinks")
 );
 
+const CpqSoftware = lazy(() => import("./Component/cpqsoftware.jsx"));
+const Contracts = lazy(() => import("./Component/contracts.jsx"));
+const SubscriptionBilling = lazy(() => import("./Component/subscriptionbilling.jsx"));
+const BillingModel = lazy(() => import("./Component/billingmodel.jsx"));
+const BillingSoftware = lazy(() => import("./Component/billingsoftware.jsx"));
+
 const QuoteSoftware = lazy(() =>
-  import("./Component/quotesoftware")
+  import("./Component/quotesoftware.jsx")
 );
 
 const SetupPaymentLinks = lazy(() =>
@@ -319,7 +344,7 @@ const PersonalOutreach = lazy(() =>
 );
 
 const DataAgent = lazy(() =>
-  import("./Component/DataAgent")
+  import("./Component/DataAgent.jsx")
 );
 
 const EnrichContact = lazy(() =>
@@ -331,15 +356,15 @@ const CaptureQualifyLeads = lazy(() =>
 );
 
 const CustomerAgent = lazy(() =>
-  import("./Component/customeragent")
+  import("./Component/customeragent.jsx")
 );
 
 const BreezeAssistant = lazy(() =>
-  import("./Component/breezeassistant")
+  import("./Component/breezeassistant.jsx")
 );
 
 const NurtureAgent = lazy(() =>
-  import("./Component/nurtureagent")
+  import("./Component/nurtureagent.jsx")
 );
 
 const AIPoweredEmails = lazy(() =>
@@ -532,6 +557,9 @@ function App() {
           <Route path="/bestelpex" element={<BestELPEx />} />
 
           <Route path="/data" element={<DataHub />} />
+          <Route path="/automation" element={<Automation />} />
+           <Route path="/programmableautomation" element={<ProgrammableAutomation />} />
+           <Route path="/setupprogrammableautomation" element={<SetupProgrammableAutomation />} />
           <Route path="/datastudio" element={<DataStudio />} />
           <Route path="/cloudstoragedata" element={<CloudStorageData />} />
           <Route path="/datasharing" element={<DataSharing />} />
@@ -541,10 +569,26 @@ function App() {
           <Route path="/formattingdata" element={<FormattingData />} />
 
           <Route path="/revenue" element={<RevenueHub />} />
+          <Route path="/revenuereporting" element={<RevenueReporting />} />
+          <Route path="/externalrevenue" element={<ExternalRevenue />} />
+          <Route path="/revenueagent" element={<RevenueAgent />} />
+          <Route path="/mcpconnectors" element={<McpConnectors />} />
+          <Route path="/payments" element={<Payments />} />
+          <Route path="/payments-hall-of-fame" element={<PaymentsHallOfFame />} />
+          <Route path="/payment-processing-pricing" element={<PaymentProcessingPricing />} />
+          <Route path="/setup-payments" element={<SetupPayments />} />
+          <Route path="/quote-software" element={<QuoteSoftware />} />
+          <Route path="/cpqsoftware" element={<CpqSoftware />} />
+          <Route path="/contracts" element={<Contracts />} />
+          <Route path="/subscriptionbilling" element={<SubscriptionBilling />} />
+          <Route path="/billingmodel" element={<BillingModel />} />
+          <Route path="/billingsoftware" element={<BillingSoftware />} />
 
           <Route path="/smartcrm" element={<SmartCrm />} />
 
           <Route path="/agent" element={<AgentHub />} />
+          <Route path="/agent-builder" element={<AgentBuilder />} />
+          <Route path="/campaign-agent" element={<CampaignAgent />} />
 
           <Route
             path="/smallbuisness"
@@ -557,6 +601,11 @@ function App() {
           />
 
           <Route path="/aeo" element={<AEO />} />
+          <Route path="/aeo-guide" element={<AeoGuide />} />
+          <Route path="/ai-search-grader" element={<AiSearchGrader />} />
+          <Route path="/state-of-aeo" element={<StateOfAeo />} />
+          <Route path="/rank-on-answer-engines" element={<RankOnAnswerEngines />} />
+          <Route path="/context-engineering" element={<ContextEngineering />} />
 
           {/* ================= MARKETING HUB ================= */}
 
@@ -859,11 +908,6 @@ function App() {
           />
 
           <Route
-            path="/quote-software"
-            element={<QuoteSoftware />}
-          />
-
-          <Route
             path="/setup-payment-links"
             element={<SetupPaymentLinks />}
           />
@@ -941,6 +985,7 @@ function App() {
             path="/alchemize-assistant"
             element={<BreezeAssistant />}
           />
+          <Route path="/breezeassistant" element={<BreezeAssistant />} />
 
           {/* ================= SALES REPORTING ================= */}
 

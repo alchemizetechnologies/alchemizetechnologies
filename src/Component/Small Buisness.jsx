@@ -91,10 +91,13 @@ function FeatureGrid({ items }) {
   return (
     <div className="sb-feature-grid">
       {items.map(([icon, title, copy]) => (
-        <a href={"/"} target="_blank" rel="noopener noreferrer" className="sb-feature-card" key={title}>
+        <article className="sb-feature-card" key={title} style={{ cursor: "default" }}>
           <span aria-hidden="true">{icon}</span>
-          <div><h3>{title}</h3><p>{copy}</p></div>
-        </a>
+          <div>
+            <h3>{title}</h3>
+            <p>{copy}</p>
+          </div>
+        </article>
       ))}
     </div>
   );

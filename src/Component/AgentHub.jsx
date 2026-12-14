@@ -55,6 +55,18 @@ const useCases = [
   },
 ];
 
+const agentRoutes = {
+  "Agent Builder": "/agent-builder",
+  "Smart Deal Progression": "/deal-progression",
+  "Campaign Agent": "/campaign-agent",
+  "Content Agent": "/content-agent",
+  "Prospecting Agent": "/prospecting-agent",
+  "Customer Agent": "/customer-agent",
+  "Data Agent": "/data-agent",
+  "Nurture Agent": "/nurture-agent",
+  "Revenue Agent": "/revenueagent",
+};
+
 const features = [
   ["◇", "Content Agent", "Build blog posts, social content, and landing pages in your brand voice."],
   ["◎", "Prospecting Agent", "Monitor buying signals and launch personalized outreach automatically."],
@@ -202,7 +214,31 @@ function AgentHub() {
       <section className="ah-features ah-section" id="features">
         <div className="ah-container">
           <div className="ah-section-heading"><span className="ah-eyebrow">FEATURES</span><h2>All the tools to build, manage, and run your AI team.</h2><CTAButtons /></div>
-          <div className="ah-feature-grid">{features.map(([icon, title, copy]) => <a href={alchemizeHome} target="_blank" rel="noopener noreferrer" key={title}><span className="ah-feature-icon">{icon}</span><h3>{title}</h3><p>{copy}</p></a>)}</div>
+          <div className="ah-feature-grid">
+            {features.map(([icon, title, copy]) => {
+              const cardContent = (
+                <>
+                  <span className="ah-feature-icon">{icon}</span>
+                  <h3>{title}</h3>
+                  <p>{copy}</p>
+                </>
+              );
+
+              if (agentRoutes[title]) {
+                return (
+                  <Link to={agentRoutes[title]} key={title}>
+                    {cardContent}
+                  </Link>
+                );
+              }
+
+              return (
+                <a href={alchemizeHome} target="_blank" rel="noopener noreferrer" key={title}>
+                  {cardContent}
+                </a>
+              );
+            })}
+          </div>
         </div>
       </section>
 

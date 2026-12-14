@@ -78,7 +78,7 @@ function NurtureAgent() {
               <h1>Campaigns built to convert, not just publish.</h1>
               <p className="ca-hero-intro">
                 Campaign agent plans it. Content agent builds it. Nurture agent
-                converts it. All in HubSpot.
+                converts it. All in Alchemize Technologies.
               </p>
               <div className="ca-actions">
                 <a className="ca-button ca-button-primary" href="#get-started">

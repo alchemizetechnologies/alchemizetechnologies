@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import "../App.css";
 
 const basePath = "/Revenue hub/";
@@ -148,84 +149,84 @@ const features = [
   {
     title: "Quotes",
     icon: "quotes",
-    url: "/revenue",
+    url: "/quote-software",
     description:
       "Create personalized proposals in minutes using drag-and-drop or your favorite AI tool.",
   },
   {
     title: "Configure, price, quote (CPQ)",
     icon: "cpq",
-    url: "/revenue",
+    url: "/cpqsoftware",
     description:
       "Build quotes, apply pricing rules, and add discount guardrails from the deal record.",
   },
   {
     title: "Contracts",
     icon: "contracts",
-    url: "/",
+    url: "/contracts",
     description:
       "Turn signed quotes into structured contract records automatically — no manual setup, no handoff gaps.",
   },
   {
     title: "Subscription billing",
     icon: "subscription",
-    url: "/revenue",
+    url: "/subscriptionbilling",
     description:
       "Send accurate, recurring billing, even when customers make changes mid-contract.",
   },
   {
     title: "Invoices",
     icon: "invoices",
-    url: "/revenue",
+    url: "/invoices",
     description:
       "Send branded invoices that reflect the real contract and connect to every customer record.",
   },
   {
     title: "Payments",
     icon: "payments",
-    url: "/revenue",
+    url: "/payments",
     description:
       "Collect credit card, ACH, recurring payments, and payment links — with status updates in real time.",
   },
   {
     title: "Breeze assistant",
     icon: "breeze",
-    url: "/",
+    url: "/breezeassistant",
     description:
       "Get AI help inside Alchemize Technologies — drafting, summarizing, and answering questions on the fly.",
   },
   {
     title: "Customer agent",
     icon: "customer",
-    url: "/",
+    url: "/customer-agent",
     description:
       "Customers can check invoice status, ask billing questions, and pay through customer agent.",
   },
   {
     title: "Revenue reporting",
     icon: "reporting",
-    url: "/",
+    url: "/revenuereporting",
     description:
       "Give every team one shared view of what's been quoted, billed, and collected.",
   },
   {
     title: "External revenue integrations",
     icon: "integrations",
-    url: "/",
+    url: "/externalrevenue",
     description:
       "Bring revenue data from your existing finance tools into Alchemize Technologies, for one full picture.",
   },
   {
     title: "Revenue agent",
     icon: "revenue",
-    url: "/",
+    url: "/revenueagent",
     description:
       "The revenue agent (beta) chases overdue invoices on your team's behalf.",
   },
   {
     title: "Alchemize Technologies MCP connectors",
     icon: "mcp",
-    url: "/",
+    url: "/mcpconnectors",
     description:
       "Bring Alchemize Technologies data into your favorite AI tools through native MCP connectors.",
   },
@@ -1154,22 +1155,29 @@ function RevenueHub() {
 
           <div className="rh-feature-grid">
 
-            {features.map((feature) => (
+            {features.map((feature) => {
+              const cardContent = (
+                <>
+                  <FeatureIcon name={feature.icon} />
+                  <h3>{feature.title}</h3>
+                  <p>{feature.description}</p>
+                </>
+              );
 
-              <article
-                className="rh-feature-card"
-                key={feature.title}
-              >
+              if (["quotes", "cpq", "contracts", "subscription", "invoices", "payments", "breeze", "customer", "reporting", "integrations", "revenue", "mcp"].includes(feature.icon)) {
+                return (
+                  <Link to={feature.url} className="rh-feature-card rh-clickable-card" key={feature.title}>
+                    {cardContent}
+                  </Link>
+                );
+              }
 
-                <FeatureIcon name={feature.icon} />
-
-                <h3>{feature.title}</h3>
-
-                <p>{feature.description}</p>
-
-              </article>
-
-            ))}
+              return (
+                <article className="rh-feature-card" key={feature.title}>
+                  {cardContent}
+                </article>
+              );
+            })}
 
           </div>
 

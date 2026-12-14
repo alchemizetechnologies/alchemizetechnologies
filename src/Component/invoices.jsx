@@ -4,10 +4,10 @@ import MarketingFooter from "./MarketingFooter";
 const invoiceFaq = [
   ["What is invoice software?", "Invoice software helps businesses create, send, track, and manage professional invoices, payment status, and billing records."],
   ["How do I get access to invoices?", "Invoice availability may depend on your Revenue Hub subscription and account settings."],
-  ["What makes HubSpot invoices different from basic invoicing tools?", "Invoices can stay connected to CRM customer data, deals, quotes, contracts, payments, and revenue reporting."],
-  ["Does HubSpot invoicing work with QuickBooks and my accounting team?", "Supported accounting integrations can help accounting teams sync invoice and payment information with HubSpot."],
-  ["What makes invoices in HubSpot popular?", "Teams can create branded invoices, collect embedded payments, and keep invoice activity visible alongside customer records."],
-  ["How much do invoices in HubSpot cost?", "Pricing depends on your selected Revenue Hub subscription and available product features."],
+  ["What makes Alchemize Technologies invoices different from basic invoicing tools?", "Invoices can stay connected to CRM customer data, deals, quotes, contracts, payments, and revenue reporting."],
+  ["Does Alchemize Technologies invoicing work with QuickBooks and my accounting team?", "Supported accounting integrations can help accounting teams sync invoice and payment information with Alchemize Technologies."],
+  ["What makes invoices in Alchemize Technologies popular?", "Teams can create branded invoices, collect embedded payments, and keep invoice activity visible alongside customer records."],
+  ["How much do invoices in Alchemize Technologies cost?", "Pricing depends on your selected Revenue Hub subscription and available product features."],
   ["Can I edit an invoice after it's been paid?", "Use the account's invoice controls and accounting workflows to manage paid invoice corrections or follow-up adjustments."],
   ["What reporting is available for my invoices?", "Invoice data can be combined with deals, contracts, payments, and revenue activity for a more complete reporting view."]
 ];
@@ -26,7 +26,7 @@ function Invoices() {
           <div className="pa-container invoices-hero-layout">
             <div className="invoices-hero-copy">
               <p className="pa-eyebrow">FREE INVOICES</p>
-              <h1>Free invoices with HubSpot's customer platform</h1>
+              <h1>Free invoices with Alchemize Technologies' customer platform</h1>
               <p>Create, send, and track professional invoices while keeping customer, deal, payment, and revenue information in one place.</p>
               <div className="pa-actions">
                 <Link className="pa-button pa-button-primary" to="/revenue">Get started free</Link>
