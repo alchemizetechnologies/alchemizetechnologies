@@ -1,449 +1,469 @@
-import Crm from "./Component/crm.jsx";
-import CrmDatabase from "./Component/crmdatabase.jsx";
-import CrmIntegration from "./Component/crmintegration.jsx";
-import EmailMarketingGuide from "./Component/emailmarketingguide.jsx";
-import EmailTemplateGuide from "./Component/emailtemplateguide.jsx";
-import SalesEmailTemplate from "./Component/salesemailtemplate.jsx";
-import BestSalesForecasting from "./Component/bestsalesforecasting.jsx";
-import AutoResponseEmails from "./Component/autoresponseemails.jsx";
-import ManualLeadScoring from "./Component/manaulleadscoring.jsx";
-import UserPermissions from "./Component/userpermissions.jsx";
-import SalesForecastingCrm from "./Component/salesforecastingcrm.jsx";
+import Crm from "./Component/crm/crm.jsx";
+import CrmDatabase from "./Component/crm/crmdatabase.jsx";
+import CrmIntegration from "./Component/integrations/crmintegration.jsx";
+import EmailMarketingGuide from "./Component/marketing/emailmarketingguide.jsx";
+import EmailTemplateGuide from "./Component/marketing/emailtemplateguide.jsx";
+import SalesEmailTemplate from "./Component/sales/salesemailtemplate.jsx";
+import BestSalesForecasting from "./Component/sales/bestsalesforecasting.jsx";
+import AutoResponseEmails from "./Component/marketing/autoresponseemails.jsx";
+import ManualLeadScoring from "./Component/sales/manaulleadscoring.jsx";
+import UserPermissions from "./Component/crm/userpermissions.jsx";
+import SalesForecastingCrm from "./Component/crm/salesforecastingcrm.jsx";
 import { lazy, Suspense } from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
+import Navbar from "./shared/Navbar.jsx";
 
 /* ================= MAIN COMPONENTS ================= */
 
-import MarketingHub from "./Component/MarketingHub";
-import SalesHub from "./Component/SalesHub";
-import ServiceHub from "./Component/ServiceHub";
-import KnowledgeBaseBeta from "./Component/knowledgebasebeta.jsx";
-import CustomerPortal from "./Component/customerportal.jsx";
-import SetupCustomerPortal from "./Component/setupcustomerportal.jsx";
-import AccessCustomerPortal from "./Component/accesscustomerportal.jsx";
-import KnowledgeBaseSoftware from "./Component/knowledgebasesoftware.jsx";
-import KnowledgeBaseArticles from "./Component/knowledgebasearticles.jsx";
-import KnowledgeBaseTutorials from "./Component/knowledgebasetutorials.jsx";
-import CreateManageKnowledgeBase from "./Component/create&manageknowledgebase.jsx";
-import FullyIntegratedSmartCrm from "./Component/fullyintegratedsmartcrm.jsx";
-import DealProgression from "./Component/dealprogression.jsx";
-import AIContentWriter from "./Component/aicontentwriter.jsx";
-import ChatbotBuilder from "./Component/chatbotbuilder.jsx";
-import EmailTemplates from "./Component/emailtemplates.jsx";
-import LiveChat from "./Component/livechat.jsx";
-import ChatbotMarketers from "./Component/chatbotmarketers.jsx";
-import CreateBot from "./Component/createbot.jsx";
-import BlogIdeaGenerator from "./Component/blogideagenerator.jsx";
-import ContentMarketingCourse from "./Component/contentmarketingcourse.jsx";
-import FreeContentResources from "./Component/freecontentresources.jsx";
-import MobileApp from "./Component/mobileapp.jsx";
-import ConversationCalling from "./Component/conversationcalling.jsx";
-import TaskActivities from "./Component/task&activities.jsx";
-import IncreaseProductivity from "./Component/increaseproductivity.jsx";
-import TaskManagementGuide from "./Component/taskmanagementguide.jsx";
-import TaskManagementTools from "./Component/taskmanagementtools.jsx";
-import Deals from "./Component/deals.jsx";
-import DataSync from "./Component/datasync.jsx";
-import WhatDataSync from "./Component/whatdatasync.jsx";
-import DataTraining from "./Component/datatraining.jsx";
-import UserManagement from "./Component/usermanagement.jsx";
-import GuideSalesPipeline from "./Component/guidesalespipeline.jsx";
-import PipelineFull from "./Component/pipelinefull.jsx";
-import CrmImport from "./Component/crmimport.jsx";
-import ThirdPartyIntegration from "./Component/thirdpartyintegration.jsx";
-import TechnicalConsultant from "./Component/technicalconsultant.jsx";
-import ApiEndpoints from "./Component/apiendpoints.jsx";
-import ContactManagement from "./Component/contactmanagement.jsx";
-import CreateContacts from "./Component/createcontacts.jsx";
-import ContactDatabase from "./Component/contactdatabase.jsx";
-import GuideContactManagement from "./Component/guidecontactmanagement.jsx";
-import CustomerSuccessWorkspace from "./Component/customersuccessworkspace.jsx";
-import FeedbackManagement from "./Component/feedbackmanagement.jsx";
-import FeedbackStrategy from "./Component/feedbackstrategy.jsx";
-import CustomerFeedback from "./Component/customerfeedback.jsx";
-import CustomerSatisfactionSurvey from "./Component/customersatisfactionsurvey.jsx";
-import CustomerSuccess from "./Component/customersuccess.jsx";
-import CustomerSuccessMetrics from "./Component/customersuccessmetrics.jsx";
-import ScailingCustomerSuccess from "./Component/scailingcustomersuccess.jsx";
-import ServiceAnalytics from "./Component/serviceanalytics.jsx";
-import AutomatedCustomerService from "./Component/automatedcustomerservice.jsx";
-import WorkflowAutomation from "./Component/workflowautomation.jsx";
-import CustomerExperienceAnalytics from "./Component/customerexperienceanalytics.jsx";
-import ServiceReports from "./Component/servicereports.jsx";
-import MetricsSaas from "./Component/metricssaas.jsx";
-import SlaManagement from "./Component/slamanagement.jsx";
-import DeskWorkspace from "./Component/deskworkspace.jsx";
-import HelpDesk from "./Component/helpdesk.jsx";
-import KeysHelpDesk from "./Component/keyshelpdesk.jsx";
-import OmnichannelCom from "./Component/omnichannelcom.jsx";
-import Omnichannel from "./Component/omnichannel.jsx";
-import DiscoverMessaging from "./Component/discovermessaging.jsx";
-import ConnectChannels from "./Component/connectchannels.jsx";
-import HelpDeskTool from "./Component/helpdesktool.jsx";
-import ContentHub from "./Component/ContentHub";
-import ScalableCMS from "./Component/scalablecms.jsx";
-import VideoMarketing from "./Component/videomarketing.jsx";
-import VideoTipsData from "./Component/videotipsdata.jsx";
-import OptimizeVideos from "./Component/optimizevideos.jsx";
-import LeadGenerationResources from "./Component/leadgenerationresources.jsx";
-import CMSTraining from "./Component/cmstraining.jsx";
-import DeveloperQuickStartGuide from "./Component/developerquickstartguide.jsx";
-import LandingPages from "./Component/landingpages.jsx";
-import AIBlogWriter from "./Component/aiblogwriter.jsx";
-import WriteBlogGuide from "./Component/writeblogguide.jsx";
-import IncreaseOrganicTraffic from "./Component/increaseorganictraffic.jsx";
-import UltimateGuideLP from "./Component/ultimateguidelp.jsx";
-import BestELPEx from "./Component/bestelpex.jsx";
+import MarketingHub from "./Component/platform/Marketinghub";
+const GenerateLeads = lazy(() => import("./Component/Solutions/generateleads.jsx"));
+const MarketingQualifiedLeads = lazy(() => import("./Component/Solutions/marketingqualifiedleads.jsx"));
+const ImproveLeadQuality = lazy(() => import("./Component/Solutions/improveleadquality.jsx"));
+const AudienceTargeting = lazy(() => import("./Component/Solutions/audiencetargeting.jsx"));
+import SalesHub from "./Component/platform/SalesHub";
+import ServiceHub from "./Component/platform/ServiceHub";
+import KnowledgeBaseBeta from "./Component/service/knowledgebasebeta.jsx";
+import CustomerPortal from "./Component/crm/customerportal.jsx";
+import SetupCustomerPortal from "./Component/crm/setupcustomerportal.jsx";
+import AccessCustomerPortal from "./Component/crm/accesscustomerportal.jsx";
+import KnowledgeBaseSoftware from "./Component/service/knowledgebasesoftware.jsx";
+import KnowledgeBaseArticles from "./Component/service/knowledgebasearticles.jsx";
+import KnowledgeBaseTutorials from "./Component/service/knowledgebasetutorials.jsx";
+import CreateManageKnowledgeBase from "./Component/service/create&manageknowledgebase.jsx";
+import FullyIntegratedSmartCrm from "./Component/crm/fullyintegratedsmartcrm.jsx";
+import DealProgression from "./Component/sales/dealprogression.jsx";
+import AIContentWriter from "./Component/content/aicontentwriter.jsx";
+import ChatbotBuilder from "./Component/agents/chatbotbuilder.jsx";
+import EmailTemplates from "./Component/marketing/emailtemplates.jsx";
+import LiveChat from "./Component/service/livechat.jsx";
+import ChatbotMarketers from "./Component/agents/chatbotmarketers.jsx";
+import CreateBot from "./Component/agents/createbot.jsx";
+import BlogIdeaGenerator from "./Component/content/blogideagenerator.jsx";
+import ContentMarketingCourse from "./Component/content/contentmarketingcourse.jsx";
+import FreeContentResources from "./Component/content/freecontentresources.jsx";
+import MobileApp from "./Component/platform/mobileapp.jsx";
+import ConversationCalling from "./Component/service/conversationcalling.jsx";
+import TaskActivities from "./Component/workflows/task&activities.jsx";
+import IncreaseProductivity from "./Component/workflows/increaseproductivity.jsx";
+import TaskManagementGuide from "./Component/workflows/taskmanagementguide.jsx";
+import TaskManagementTools from "./Component/workflows/taskmanagementtools.jsx";
+import Deals from "./Component/sales/deals.jsx";
+import DataSync from "./Component/data/datasync.jsx";
+import WhatDataSync from "./Component/data/whatdatasync.jsx";
+import DataTraining from "./Component/data/datatraining.jsx";
+import UserManagement from "./Component/crm/usermanagement.jsx";
+import GuideSalesPipeline from "./Component/sales/guidesalespipeline.jsx";
+import PipelineFull from "./Component/sales/pipelinefull.jsx";
+import CrmImport from "./Component/crm/crmimport.jsx";
+import ThirdPartyIntegration from "./Component/integrations/thirdpartyintegration.jsx";
+import TechnicalConsultant from "./Component/integrations/technicalconsultant.jsx";
+import ApiEndpoints from "./Component/integrations/apiendpoints.jsx";
+import ContactManagement from "./Component/crm/contactmanagement.jsx";
+import CreateContacts from "./Component/crm/createcontacts.jsx";
+import ContactDatabase from "./Component/crm/contactdatabase.jsx";
+import GuideContactManagement from "./Component/crm/guidecontactmanagement.jsx";
+import CustomerSuccessWorkspace from "./Component/service/customersuccessworkspace.jsx";
+import FeedbackManagement from "./Component/service/feedbackmanagement.jsx";
+import FeedbackStrategy from "./Component/service/feedbackstrategy.jsx";
+import CustomerFeedback from "./Component/service/customerfeedback.jsx";
+import CustomerSatisfactionSurvey from "./Component/service/customersatisfactionsurvey.jsx";
+import CustomerSuccess from "./Component/service/customersuccess.jsx";
+import CustomerSuccessMetrics from "./Component/analytics/customersuccessmetrics.jsx";
+import ScailingCustomerSuccess from "./Component/service/scailingcustomersuccess.jsx";
+import ServiceAnalytics from "./Component/analytics/serviceanalytics.jsx";
+import AutomatedCustomerService from "./Component/service/automatedcustomerservice.jsx";
+import WorkflowAutomation from "./Component/workflows/workflowautomation.jsx";
+import CustomerExperienceAnalytics from "./Component/analytics/customerexperienceanalytics.jsx";
+import ServiceReports from "./Component/analytics/servicereports.jsx";
+import MetricsSaas from "./Component/analytics/metricssaas.jsx";
+import SlaManagement from "./Component/service/slamanagement.jsx";
+import DeskWorkspace from "./Component/service/deskworkspace.jsx";
+import HelpDesk from "./Component/service/helpdesk.jsx";
+import KeysHelpDesk from "./Component/service/keyshelpdesk.jsx";
+import OmnichannelCom from "./Component/service/omnichannelcom.jsx";
+import Omnichannel from "./Component/service/omnichannel.jsx";
+import DiscoverMessaging from "./Component/service/discovermessaging.jsx";
+import ConnectChannels from "./Component/integrations/connectchannels.jsx";
+import HelpDeskTool from "./Component/service/helpdesktool.jsx";
+import ContentHub from "./Component/platform/ContentHub";
+import ScalableCMS from "./Component/content/scalablecms.jsx";
+import VideoMarketing from "./Component/content/videomarketing.jsx";
+import VideoTipsData from "./Component/data/videotipsdata.jsx";
+import OptimizeVideos from "./Component/content/optimizevideos.jsx";
+import LeadGenerationResources from "./Component/sales/leadgenerationresources.jsx";
+import CMSTraining from "./Component/content/cmstraining.jsx";
+import DeveloperQuickStartGuide from "./Component/integrations/developerquickstartguide.jsx";
+import LandingPages from "./Component/content/landingpages.jsx";
+import AIBlogWriter from "./Component/content/aiblogwriter.jsx";
+import WriteBlogGuide from "./Component/content/writeblogguide.jsx";
+import IncreaseOrganicTraffic from "./Component/marketing/increaseorganictraffic.jsx";
+import UltimateGuideLP from "./Component/content/ultimateguidelp.jsx";
+import BestELPEx from "./Component/marketing/bestelpex.jsx";
 
-import ContentAgent from "./Component/contentagent.jsx";
-import Ads from "./Component/ads";
-import FormShortening from "./Component/formshortening";
-import SocialMediaManagement from "./Component/socialmediamanagement";
+import ContentAgent from "./Component/agents/contentagent.jsx";
+import Ads from "./Component/marketing/ads";
+import FormShortening from "./Component/marketing/formshortening";
+import SocialMediaManagement from "./Component/marketing/socialmediamanagement";
 
-import DataHub from "./Component/DataHub";
-import Automation from "./Component/automation.jsx";
-import ProgrammableAutomation from "./Component/programmableautomation.jsx";
-import SetupProgrammableAutomation from "./Component/setupprogrammableautomation.jsx";
-import DataStudio from "./Component/datastudio.jsx";
-import CloudStorageData from "./Component/cloudstoragedata.jsx";
-import DataSharing from "./Component/datasharing.jsx";
-import WhyIntegrate from "./Component/whyintegrate.jsx";
-import DataQualityOverview from "./Component/dataqualityoverview.jsx";
-import DataClean from "./Component/dataclean.jsx";
-import FormattingData from "./Component/formattingdata.jsx";
-import RevenueHub from "./Component/RevenueHub";
-import SmartCrm from "./Component/SmartCrm";
-import AgentHub from "./Component/AgentHub";
-const AgentBuilder = lazy(() => import("./Component/agentbuider.jsx"));
-const CampaignAgent = lazy(() => import("./Component/campaignagent.jsx"));
-import SmallBuisness from "./Component/Small Buisness";
-import AlchemizeCustomerPlatform from "./Component/AlchemizeCustomerPlatform";
-import AEO from "./Component/AEO";
-const AeoGuide = lazy(() => import("./Component/aeoguide.jsx"));
-const AiSearchGrader = lazy(() => import("./Component/aisearchgrader.jsx"));
-const StateOfAeo = lazy(() => import("./Component/stateofaeo.jsx"));
-const RankOnAnswerEngines = lazy(() => import("./Component/rankonanswerengines.jsx"));
-const ContextEngineering = lazy(() => import("./Component/contextengineering.jsx"));
+import DataHub from "./Component/platform/DataHub";
+import Automation from "./Component/workflows/automation.jsx";
+import ProgrammableAutomation from "./Component/workflows/programmableautomation.jsx";
+import SetupProgrammableAutomation from "./Component/workflows/setupprogrammableautomation.jsx";
+import DataStudio from "./Component/data/datastudio.jsx";
+import CloudStorageData from "./Component/data/cloudstoragedata.jsx";
+import DataSharing from "./Component/data/datasharing.jsx";
+import WhyIntegrate from "./Component/integrations/whyintegrate.jsx";
+import DataQualityOverview from "./Component/data/dataqualityoverview.jsx";
+import DataClean from "./Component/data/dataclean.jsx";
+import FormattingData from "./Component/data/formattingdata.jsx";
+import RevenueHub from "./Component/platform/RevenueHub";
+import SmartCrm from "./Component/platform/SmartCrm";
+import AgentHub from "./Component/platform/AgentHub";
+const AgentBuilder = lazy(() => import("./Component/agents/agentbuider.jsx"));
+const CampaignAgent = lazy(() => import("./Component/agents/campaignagent.jsx"));
+import SmallBuisness from "./Component/platform/Small Buisness";
+import AlchemizeCustomerPlatform from "./Component/platform/AlchemizeCustomerPlatform";
+import AEO from "./Component/platform/AEO";
+const AeoGuide = lazy(() => import("./Component/marketing/aeoguide.jsx"));
+const AeoCaseStudy = lazy(() => import("./Component/marketing/aeocasestudy.jsx"));
+const CompareAeoTools = lazy(() => import("./Component/marketing/compareaeotools.jsx"));
+const AiSearchGrader = lazy(() => import("./Component/marketing/aisearchgrader.jsx"));
+const StateOfAeo = lazy(() => import("./Component/marketing/stateofaeo.jsx"));
+const RankOnAnswerEngines = lazy(() => import("./Component/marketing/rankonanswerengines.jsx"));
+const ContextEngineering = lazy(() => import("./Component/agents/contextengineering.jsx"));
 
 /* ================= SALES REPORTING ================= */
 
-import SalesMethodologyScoring from "./Component/sales methodology scoring.jsx";
-import SalesAnalyticsReport from "./Component/sales analytics report.jsx";
-import ReportingCertification from "./Component/reporting certification.jsx";
-import CreateSalesReports from "./Component/CreateSalesReports.jsx";
-import SalesReportingResources from "./Component/sales reporting resources.jsx";
+import SalesMethodologyScoring from "./Component/sales/sales methodology scoring.jsx";
+import SalesAnalyticsReport from "./Component/analytics/sales analytics report.jsx";
+import ReportingCertification from "./Component/analytics/reporting certification.jsx";
+import CreateSalesReports from "./Component/analytics/CreateSalesReports.jsx";
+import SalesReportingResources from "./Component/analytics/sales reporting resources.jsx";
 
 /* ================= CONVERSATION INTELLIGENCE ================= */
 
-import ConversationIntelligence from "./Component/ConversationIntelligence.jsx";
-import AppMarketplace from "./Component/appmarketplace.jsx";
-import AcademyCourse from "./Component/academycourse.jsx";
-import CustomerServiceMetrics from "./Component/customerservicemetrics.jsx";
+import ConversationIntelligence from "./Component/sales/ConversationIntelligence.jsx";
+import AppMarketplace from "./Component/integrations/appmarketplace.jsx";
+import AcademyCourse from "./Component/content/academycourse.jsx";
+import CustomerServiceMetrics from "./Component/analytics/customerservicemetrics.jsx";
 
 /* ================= FORECASTING SOFTWARE ================= */
 
-import ForecastingSoftware from "./Component/forecastingsoftware.jsx";
-import UltimateGuideSalesForecasting from "./Component/ultimateguidesalesforecasting.jsx";
-import SalesReportingDashboard from "./Component/salesreportingdashboard.jsx";
-import SalesPipelineVisibility from "./Component/salespipelinevisibility.jsx";
+import ForecastingSoftware from "./Component/sales/forecastingsoftware.jsx";
+import UltimateGuideSalesForecasting from "./Component/sales/ultimateguidesalesforecasting.jsx";
+import SalesReportingDashboard from "./Component/analytics/salesreportingdashboard.jsx";
+import SalesPipelineVisibility from "./Component/sales/salespipelinevisibility.jsx";
 /* ================= LAZY LOADED COMPONENTS ================= */
 
 const AudienceSegments = lazy(() =>
-  import("./Component/audiencesegment")
+  import("./Component/marketing/audiencesegment")
 );
 
 const ProspectingAgent = lazy(() =>
-  import("./Component/prospectingagent.jsx")
+  import("./Component/agents/prospectingagent.jsx")
 );
 
 const LeadManagement = lazy(() =>
-  import("./Component/leadmanagement")
+  import("./Component/sales/leadmanagement")
 );
 
 const FreeMeetingScheduler = lazy(() =>
-  import("./Component/freemeetingscheduler")
+  import("./Component/sales/freemeetingscheduler")
 );
 
 const FreeEmailTracking = lazy(() =>
-  import("./Component/freeemailtracking")
+  import("./Component/marketing/freeemailtracking")
 );
 
 const SalesAutomation = lazy(() =>
-  import("./Component/salesautomation")
+  import("./Component/workflows/salesautomation")
 );
 
 const BuyingIntent = lazy(() =>
-  import("./Component/buyingintent")
+  import("./Component/sales/buyingintent")
 );
 
 const BuyingGroups = lazy(() =>
-  import("./Component/buyinggroups")
+  import("./Component/sales/buyinggroups")
 );
 
 const CallTracking = lazy(() =>
-  import("./Component/calltracking")
+  import("./Component/sales/calltracking")
 );
 
 const CallIntegrations = lazy(() =>
-  import("./Component/callintegrations")
+  import("./Component/integrations/callintegrations")
 );
 
 const CallPreparations = lazy(() =>
-  import("./Component/callpreparations")
+  import("./Component/sales/callpreparations")
 );
 
 const SalesProspecting = lazy(() =>
-  import("./Component/salesprospecting")
+  import("./Component/sales/salesprospecting")
 );
 
 const MeetingPrep = lazy(() =>
-  import("./Component/meetingprep")
+  import("./Component/sales/meetingprep")
 );
 
 const TeamBookingLinks = lazy(() =>
-  import("./Component/bokkinglinks")
+  import("./Component/revenue/bokkinglinks")
 );
 
 const CalendarConnection = lazy(() =>
-  import("./Component/calendarconection")
+  import("./Component/integrations/calendarconection")
 );
 
 const SalesExtensions = lazy(() =>
-  import("./Component/salesextensions")
+  import("./Component/sales/salesextensions")
 );
 
 const DealScoring = lazy(() =>
-  import("./Component/dealscoring")
+  import("./Component/sales/dealscoring")
 );
 
 const DealPipeline = lazy(() =>
-  import("./Component/dealpipeline")
+  import("./Component/sales/dealpipeline")
 );
 
 const AIGuidedSelling = lazy(() =>
-  import("./Component/aiguidedselling")
+  import("./Component/sales/aiguidedselling")
 );
 
 const SalesTrendReport = lazy(() =>
-  import("./Component/salestrendreport")
+  import("./Component/analytics/salestrendreport")
 );
 
 const SalesHubAcademy = lazy(() =>
-  import("./Component/saleshubacademy")
+  import("./Component/sales/saleshubacademy")
 );
 
 const ProspectingCourse = lazy(() =>
-  import("./Component/prospectingcourse")
+  import("./Component/sales/prospectingcourse")
 );
 
 const Notetaker = lazy(() =>
-  import("./Component/notetaker")
+  import("./Component/sales/notetaker")
 );
 
 const Playbooks = lazy(() =>
-  import("./Component/playbooks")
+  import("./Component/sales/playbooks")
 );
 
 const DocumentLibrary = lazy(() =>
-  import("./Component/documentlibrary")
+  import("./Component/content/documentlibrary")
 );
 
 const SalesDocumentArticle = lazy(() =>
-  import("./Component/salesdocumentarticle")
+  import("./Component/sales/salesdocumentarticle")
 );
 
 const SalesHubContentTools = lazy(() =>
-  import("./Component/saleshubcontenttools")
+  import("./Component/sales/saleshubcontenttools")
 );
 
 const DealPlans = lazy(() =>
-  import("./Component/dealplans")
+  import("./Component/sales/dealplans")
 );
 
 const ClosePlanWorkflow = lazy(() =>
-  import("./Component/closeplanworkflow")
+  import("./Component/workflows/closeplanworkflow")
 );
 
 const CpqRevenueHub = lazy(() =>
-  import("./Component/cpqrevenuehub")
+  import("./Component/revenue/cpqrevenuehub")
 );
 
 const CpqSetupGuide = lazy(() =>
-  import("./Component/cpqsetupguide")
+  import("./Component/revenue/cpqsetupguide")
 );
 
 const PricingProduct = lazy(() =>
-  import("./Component/pricingproduct")
+  import("./Component/revenue/pricingproduct")
 );
 
 const QuoteTracking = lazy(() =>
-  import("./Component/quotetracking")
+  import("./Component/revenue/quotetracking")
 );
 
 const Invoices = lazy(() =>
-  import("./Component/invoices.jsx")
+  import("./Component/revenue/invoices.jsx")
 );
 
 const ProductLibrary = lazy(() =>
-  import("./Component/productlibrary")
+  import("./Component/revenue/productlibrary")
 );
 
 const CreateShareQuotes = lazy(() =>
-  import("./Component/cretae and share quote")
+  import("./Component/revenue/cretae and share quote")
 );
 
 const QuoteApprovals = lazy(() =>
-  import("./Component/approvals")
+  import("./Component/workflows/approvals")
 );
 
-const Payments = lazy(() => import("./Component/payments.jsx"));
-const RevenueReporting = lazy(() => import("./Component/revenuereporting.jsx"));
-const ExternalRevenue = lazy(() => import("./Component/externalrevenue.jsx"));
-const RevenueAgent = lazy(() => import("./Component/revenueagent.jsx"));
-const McpConnectors = lazy(() => import("./Component/mcpconnectors.jsx"));
-import PaymentsHallOfFame from "./Component/paymentshalloffame.jsx";
-import PaymentProcessingPricing from "./Component/paymentprocessingpricing.jsx";
-import SetupPayments from "./Component/setuppayments.jsx";
+const Payments = lazy(() => import("./Component/revenue/payments.jsx"));
+const RevenueReporting = lazy(() => import("./Component/revenue/revenuereporting.jsx"));
+const ExternalRevenue = lazy(() => import("./Component/revenue/externalrevenue.jsx"));
+const RevenueAgent = lazy(() => import("./Component/agents/revenueagent.jsx"));
+const McpConnectors = lazy(() => import("./Component/integrations/mcpconnectors.jsx"));
+import PaymentsHallOfFame from "./Component/revenue/paymentshalloffame.jsx";
+import PaymentProcessingPricing from "./Component/revenue/paymentprocessingpricing.jsx";
+import SetupPayments from "./Component/revenue/setuppayments.jsx";
 
 const PaymentLinks = lazy(() =>
-  import("./Component/paymentlinks")
+  import("./Component/revenue/paymentlinks")
 );
 
-const CpqSoftware = lazy(() => import("./Component/cpqsoftware.jsx"));
-const Contracts = lazy(() => import("./Component/contracts.jsx"));
-const SubscriptionBilling = lazy(() => import("./Component/subscriptionbilling.jsx"));
-const BillingModel = lazy(() => import("./Component/billingmodel.jsx"));
-const BillingSoftware = lazy(() => import("./Component/billingsoftware.jsx"));
+const CpqSoftware = lazy(() => import("./Component/revenue/cpqsoftware.jsx"));
+const Contracts = lazy(() => import("./Component/revenue/contracts.jsx"));
+const SubscriptionBilling = lazy(() => import("./Component/revenue/subscriptionbilling.jsx"));
+const BillingModel = lazy(() => import("./Component/revenue/billingmodel.jsx"));
+const BillingSoftware = lazy(() => import("./Component/revenue/billingsoftware.jsx"));
 
 const QuoteSoftware = lazy(() =>
-  import("./Component/quotesoftware.jsx")
+  import("./Component/revenue/quotesoftware.jsx")
 );
 
 const SetupPaymentLinks = lazy(() =>
-  import("./Component/setup payment links")
+  import("./Component/revenue/setup payment links")
 );
 
 const SmootherPaymentExperience = lazy(() =>
-  import("./Component/smoother payment experience")
+  import("./Component/revenue/smoother payment experience")
 );
 
 const PaymentGuide = lazy(() =>
-  import("./Component/paymentguide")
+  import("./Component/revenue/paymentguide")
 );
 
 const InvoicingProcess = lazy(() =>
-  import("./Component/invoicingprocess")
+  import("./Component/revenue/invoicingprocess")
 );
 
 const SetupInvoices = lazy(() =>
-  import("./Component/setupinvoices")
+  import("./Component/revenue/setupinvoices")
 );
 
 const PersonalOutreach = lazy(() =>
-  import("./Component/personaloutreach")
+  import("./Component/marketing/personaloutreach")
 );
 
 const DataAgent = lazy(() =>
-  import("./Component/DataAgent.jsx")
+  import("./Component/agents/DataAgent.jsx")
 );
 
 const EnrichContact = lazy(() =>
-  import("./Component/enrichcontact")
+  import("./Component/crm/enrichcontact")
 );
 
 const CaptureQualifyLeads = lazy(() =>
-  import("./Component/capturequalityleads")
+  import("./Component/sales/capturequalityleads")
 );
 
 const CustomerAgent = lazy(() =>
-  import("./Component/customeragent.jsx")
+  import("./Component/agents/customeragent.jsx")
 );
 
 const BreezeAssistant = lazy(() =>
-  import("./Component/breezeassistant.jsx")
+  import("./Component/agents/breezeassistant.jsx")
 );
 
 const NurtureAgent = lazy(() =>
-  import("./Component/nurtureagent.jsx")
+  import("./Component/agents/nurtureagent.jsx")
 );
 
 const AIPoweredEmails = lazy(() =>
-  import("./Component/aipoweredemails")
+  import("./Component/marketing/aipoweredemails")
 );
 
 const MobileMessaging = lazy(() =>
-  import("./Component/mobilemessaging")
+  import("./Component/service/mobilemessaging")
 );
 
 const MobileMarketingGuide = lazy(() =>
-  import("./Component/mobilemarketingguide")
+  import("./Component/marketing/mobilemarketingguide")
 );
 
 const LookalikeLists = lazy(() =>
-  import("./Component/lookalike")
+  import("./Component/marketing/lookalike")
 );
 
 const CustomerSegmentation = lazy(() =>
-  import("./Component/customersegmentation")
+  import("./Component/crm/customersegmentation")
 );
 
 const CreateAndUseList = lazy(() =>
-  import("./Component/createanduselist")
+  import("./Component/crm/createanduselist")
 );
 
 const TipsFindingAudience = lazy(() =>
-  import("./Component/tipsfindingaudience")
+  import("./Component/marketing/tipsfindingaudience")
 );
 
 const Personalization = lazy(() =>
-  import("./Component/personalization")
+  import("./Component/marketing/personalization")
 );
 
 const GuidePersonalizationApp = lazy(() =>
-  import("./Component/guidepersonalizationapp")
+  import("./Component/marketing/guidepersonalizationapp")
 );
 
 const ContentVariants = lazy(() =>
-  import("./Component/contentvariants")
+  import("./Component/content/contentvariants")
 );
 
 const LoopMarketing = lazy(() =>
-  import("./Component/loopmarketing")
+  import("./Component/marketing/loopmarketing")
 );
 
 const MarketingStudio = lazy(() =>
-  import("./Component/marketingstudio")
+  import("./Component/marketing/marketingstudio")
 );
 
 const MarketingAnalytics = lazy(() =>
-  import("./Component/marketinganalytics")
+  import("./Component/analytics/marketinganalytics")
 );
 
 const WebAnalytics = lazy(() =>
-  import("./Component/webanalytics")
+  import("./Component/analytics/webanalytics")
 );
 
 const CampaignReports = lazy(() =>
-  import("./Component/campaighnreports")
+  import("./Component/analytics/campaighnreports")
 );
 
 const DashboardReporting = lazy(() =>
-  import("./Component/dashboardreporting.jsx")
+  import("./Component/analytics/dashboardreporting.jsx")
+);
+
+const DashboardPage = lazy(() =>
+  import("./pages/dashboard/Dashboard.jsx")
 );
 
 const MarketingReports = lazy(() =>
-  import("./Component/marketingreports")
+  import("./Component/analytics/marketingreports")
 );
 
 const AdvancedMarketingReport = lazy(() =>
-  import("./Component/advancedmarketingreport")
+  import("./Component/analytics/advancedmarketingreport")
 );
 
 const Pathfinder = lazy(() =>
-  import("./Component/pathfinder")
+  import("./Component/marketing/pathfinder")
 );
 
 /* ================= MAIN APP ================= */
+
+function AppLayout() {
+  return (
+    <>
+      <Navbar />
+      <Outlet />
+    </>
+  );
+}
 
 function App() {
   return (
@@ -467,12 +487,18 @@ function App() {
       >
 
         <Routes>
+          <Route element={<AppLayout />}>
 
           {/* ================= MAIN HUBS ================= */}
 
-          <Route path="/" element={<MarketingHub />} />
+          <Route path="/" element={<DashboardPage />} />
+          <Route path="/dashboard" element={<DashboardPage />} />
 
           <Route path="/marketing" element={<MarketingHub />} />
+          <Route path="/generateleads" element={<GenerateLeads />} />
+          <Route path="/marketingqualifiedleads" element={<MarketingQualifiedLeads />} />
+          <Route path="/improveleadquality" element={<ImproveLeadQuality />} />
+          <Route path="/audiencetargeting" element={<AudienceTargeting />} />
 
           <Route path="/sales" element={<SalesHub />} />
 
@@ -602,6 +628,8 @@ function App() {
 
           <Route path="/aeo" element={<AEO />} />
           <Route path="/aeo-guide" element={<AeoGuide />} />
+          <Route path="/aeo-case-study" element={<AeoCaseStudy />} />
+          <Route path="/compare-aeo-tools" element={<CompareAeoTools />} />
           <Route path="/ai-search-grader" element={<AiSearchGrader />} />
           <Route path="/state-of-aeo" element={<StateOfAeo />} />
           <Route path="/rank-on-answer-engines" element={<RankOnAnswerEngines />} />
@@ -1074,6 +1102,7 @@ function App() {
                 <Route path="/crm" element={<Crm />} />
         <Route path="/crmdatabase" element={<CrmDatabase />} />
         <Route path="/crmintegration" element={<CrmIntegration />} />
+                  </Route>
       </Routes>
 
       </Suspense>
