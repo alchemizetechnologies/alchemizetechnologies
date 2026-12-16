@@ -17,6 +17,22 @@ import Navbar from "./shared/Navbar.jsx";
 
 import MarketingHub from "./Component/platform/Marketinghub";
 const GenerateLeads = lazy(() => import("./Component/Solutions/generateleads.jsx"));
+const AutomateMarketing = lazy(() => import("./Component/Solutions/automatemarketing.jsx"));
+const QualifiedPipeline = lazy(() => import("./Component/Solutions/qualifiedpipeline.jsx"));
+const CloseMoreDeals = lazy(() => import("./Component/Solutions/closemoredeals.jsx"));
+const DriveRetention = lazy(() => import("./Component/Solutions/driveretention.jsx"));
+const ScaleSupport = lazy(() => import("./Component/Solutions/scalesupport.jsx"));
+const AIHelpDesk = lazy(() => import("./Component/Solutions/aihelpdesk.jsx"));
+const CustomerServiceGuide = lazy(() => import("./Component/Solutions/customerserviceguide.jsx"));
+const SetupHelpDesk = lazy(() => import("./Component/Solutions/setuphelpdesk.jsx"));
+const CustomerLoyalitySurvey = lazy(() => import("./Component/Solutions/customerloyalitysurvey.jsx"));
+const SuperchargingServiceHub = lazy(() => import("./Component/Solutions/superchargingservicehub.jsx"));
+const OrganizeCustomerData = lazy(() => import("./Component/Solutions/organizecustomerdata.jsx"));
+const FindReachCustomers = lazy(() => import("./Component/Solutions/findreachcustomers.jsx"));
+const GrowSales = lazy(() => import("./Component/Solutions/growsales.jsx"));
+const AutomationCourse = lazy(() => import("./Component/Solutions/automationcourse.jsx"));
+const AutomationBlueprints = lazy(() => import("./Component/Solutions/automationblueprints.jsx"));
+const AIContentStrategy = lazy(() => import("./Component/Solutions/aicontentstrategy.jsx"));
 const MarketingQualifiedLeads = lazy(() => import("./Component/Solutions/marketingqualifiedleads.jsx"));
 const ImproveLeadQuality = lazy(() => import("./Component/Solutions/improveleadquality.jsx"));
 const AudienceTargeting = lazy(() => import("./Component/Solutions/audiencetargeting.jsx"));
@@ -496,6 +512,12 @@ function App() {
 
           <Route path="/marketing" element={<MarketingHub />} />
           <Route path="/generateleads" element={<GenerateLeads />} />
+          <Route path="/automatemarketing" element={<AutomateMarketing />} />
+          <Route path="/qualifiedpipeline" element={<QualifiedPipeline />} />
+          <Route path="/closemoredeals" element={<CloseMoreDeals />} />
+           <Route path="/automationcourse" element={<AutomationCourse />} />
+           <Route path="/automationblueprints" element={<AutomationBlueprints />} />
+           <Route path="/aicontentstrategy" element={<AIContentStrategy />} />
           <Route path="/marketingqualifiedleads" element={<MarketingQualifiedLeads />} />
           <Route path="/improveleadquality" element={<ImproveLeadQuality />} />
           <Route path="/audiencetargeting" element={<AudienceTargeting />} />
@@ -503,6 +525,16 @@ function App() {
           <Route path="/sales" element={<SalesHub />} />
 
           <Route path="/service" element={<ServiceHub />} />
+          <Route path="/driveretention" element={<DriveRetention />} />
+          <Route path="/scalesupport" element={<ScaleSupport />} />
+           <Route path="/aihelpdesk" element={<AIHelpDesk />} />
+           <Route path="/customerserviceguide" element={<CustomerServiceGuide />} />
+           <Route path="/setuphelpdesk" element={<SetupHelpDesk />} />
+           <Route path="/customerloyalitysurvey" element={<CustomerLoyalitySurvey />} />
+           <Route path="/superchargingservicehub" element={<SuperchargingServiceHub />} />
+           <Route path="/organizecustomerdata" element={<OrganizeCustomerData />} />
+           <Route path="/findreachcustomers" element={<FindReachCustomers />} />
+           <Route path="/growsales" element={<GrowSales />} />
           <Route path="/knowledgebasebeta" element={<KnowledgeBaseBeta />} />
           <Route path="/customerportal" element={<CustomerPortal />} />
           <Route path="/setupcustomerportal" element={<SetupCustomerPortal />} />

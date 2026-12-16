@@ -19,9 +19,9 @@ const resources = [
   { image: "audiencetargeting.png", title: "Audience Targeting: What It Is and Why You Need It", description: "Explore what audience targeting is, and how you can use it in your own marketing strategy.", link: "Read about targeting", to: "/audiencetargeting" },
 ];
 const useCases = [
-  ["✦", "Create campaigns efficiently with automation and AI", "Engage leads and customers effectively with AI-powered marketing tools for targeted messaging, coordinated campaigns, and journey tracking.", "Save time", "/marketing"],
-  ["◎", "Reach and engage sales prospects", "Find innovative tools and strategies that can help you stand out from the noise, reach sales prospects, and nurture revenue-driving relationships.", "Engage more prospects", "/sales"],
-  ["↗", "Accelerate sales and close deals faster", "Learn how Alchemize Technologies helps a variety of businesses streamline their sales pipeline, enhance sales rep productivity, and close deals faster.", "Close more deals", "/sales"],
+  ["✦", "Create campaigns efficiently with automation and AI", "Engage leads and customers effectively with AI-powered marketing tools for targeted messaging, coordinated campaigns, and journey tracking.", "Save time", "/automatemarketing"],
+  ["◎", "Reach and engage sales prospects", "Find innovative tools and strategies that can help you stand out from the noise, reach sales prospects, and nurture revenue-driving relationships.", "Engage more prospects", "/qualifiedpipeline"],
+  ["↗", "Accelerate sales and close deals faster", "Learn how Alchemize Technologies helps a variety of businesses streamline their sales pipeline, enhance sales rep productivity, and close deals faster.", "Close more deals", "/closemoredeals"],
 ];
 function LeadImage({ file, alt, label, variant = "" }) {
   const [failed, setFailed] = useState(false);
