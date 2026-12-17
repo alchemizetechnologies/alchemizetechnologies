@@ -13,6 +13,40 @@ import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
 import Navbar from "./shared/Navbar.jsx";
 
+const Onboarding = lazy(() => import("./Component/Resources/onboarding.jsx"));
+const CustomerPlatformOnboarding = lazy(() => import("./Component/Resources/customerplatformonboarding.jsx"));
+const MarketingHubOnboarding = lazy(() => import("./Component/Resources/marketinghubonboarding.jsx"));
+const SalesHubOnboarding = lazy(() => import("./Component/Resources/saleshubonboarding.jsx"));
+const ServiceHubOnboarding = lazy(() => import("./Component/Resources/servicehubonboarding.jsx"));
+const PremiumSupport = lazy(() => import("./Component/Resources/premiumsupport.jsx"));
+const ContactSales = lazy(() => import("./Component/Resources/contactsales.jsx"));
+const HireSolutions = lazy(() => import("./Component/Resources/hiresolutions.jsx"));
+const WebsiteTemplates = lazy(() => import("./Component/Resources/websitetemplates.jsx"));
+const DeveloperTools = lazy(() => import("./Component/Resources/developertools.jsx"));
+const ArtsAndEntertainment = lazy(() => import("./Component/Resources/artsandentertainment.jsx"));
+const CustomerServiceThemes = lazy(() => import("./Component/Resources/customerservicethemes.jsx"));
+const EcommerceThemes = lazy(() => import("./Component/Resources/ecommercethemes.jsx"));
+const EventManagementThemes = lazy(() => import("./Component/Resources/eventmanagementthemes.jsx"));
+const FinancialServicesThemes = lazy(() => import("./Component/Resources/financialservicesthemes.jsx"));
+const CrmImplementationPartners = lazy(() => import("./Component/Resources/crmimplementation.jsx"));
+const OnboardingPartners = lazy(() => import("./Component/Resources/onboardingpartners.jsx"));
+const PlatformEnablementPartners = lazy(() => import("./Component/Resources/platformenablement.jsx"));
+const CustomIntegrationPartners = lazy(() => import("./Component/Resources/customintegration.jsx"));
+const DataMigrationPartners = lazy(() => import("./Component/Resources/datamigration.jsx"));
+const SolutionsArchitectureDesignPartners = lazy(() => import("./Component/Resources/solutionsarchitecturedesign.jsx"));
+const WebsiteDevelopmentPartners = lazy(() => import("./Component/Resources/websitedevelopment.jsx"));
+const WebsiteDesignPartners = lazy(() => import("./Component/Resources/websitedesign.jsx"));
+const CustomApiIntegrationsPartners = lazy(() => import("./Component/Resources/customapiintegrations.jsx"));
+const AccountBasedMarketingPartners = lazy(() => import("./Component/Resources/accountbasedmarketing.jsx"));
+const PaidAdvertisingPartners = lazy(() => import("./Component/Resources/paidadvertising.jsx"));
+const FullInboundMarketingServicesPartners = lazy(() => import("./Component/Resources/fullinboundmarketingservices.jsx"));
+const ContentCreationPartners = lazy(() => import("./Component/Resources/contentcreation.jsx"));
+const SalesEnablementPartners = lazy(() => import("./Component/Resources/salesenablement.jsx"));
+const EmailMarketingPartners = lazy(() => import("./Component/Resources/emailmarketing.jsx"));
+const SalesCoachingAndTrainingPartners = lazy(() => import("./Component/Resources/salescoachingandtraining.jsx"));
+const CustomerMarketingPartners = lazy(() => import("./Component/Resources/customermarketing.jsx"));
+const SalesAndMarketingAlignmentPartners = lazy(() => import("./Component/Resources/salesandmarketingalignment.jsx"));
+
 /* ================= MAIN COMPONENTS ================= */
 
 import MarketingHub from "./Component/platform/Marketinghub";
@@ -503,12 +537,46 @@ function App() {
       >
 
         <Routes>
+          <Route path="/contact-sales" element={<ContactSales />} />
+          <Route path="/contact" element={<ContactSales />} />
           <Route element={<AppLayout />}>
 
           {/* ================= MAIN HUBS ================= */}
 
           <Route path="/" element={<DashboardPage />} />
           <Route path="/dashboard" element={<DashboardPage />} />
+           <Route path="/onboarding" element={<Onboarding />} />
+           <Route path="/customerplatformonboarding" element={<CustomerPlatformOnboarding />} />
+           <Route path="/marketinghubonboarding" element={<MarketingHubOnboarding />} />
+           <Route path="/saleshubonboarding" element={<SalesHubOnboarding />} />
+           <Route path="/servicehubonboarding" element={<ServiceHubOnboarding />} />
+           <Route path="/premium-support" element={<PremiumSupport />} />
+           <Route path="/hire-a-solution-partner" element={<HireSolutions />} />
+           <Route path="/websitetemplates" element={<WebsiteTemplates />} />
+           <Route path="/websitetemplates/artsandentertainment" element={<ArtsAndEntertainment />} />
+           <Route path="/websitetemplates/customerservicethemes" element={<CustomerServiceThemes />} />
+           <Route path="/websitetemplates/ecommercethemes" element={<EcommerceThemes />} />
+           <Route path="/websitetemplates/eventmanagementthemes" element={<EventManagementThemes />} />
+           <Route path="/websitetemplates/financialservicesthemes" element={<FinancialServicesThemes />} />
+           <Route path="/developertools" element={<DeveloperTools />} />
+           <Route path="/partners/crmimplementation" element={<CrmImplementationPartners />} />
+           <Route path="/partners/onboarding" element={<OnboardingPartners />} />
+           <Route path="/partners/platformenablement" element={<PlatformEnablementPartners />} />
+           <Route path="/partners/customintegration" element={<CustomIntegrationPartners />} />
+           <Route path="/partners/datamigration" element={<DataMigrationPartners />} />
+           <Route path="/partners/solutionsarchitecturedesign" element={<SolutionsArchitectureDesignPartners />} />
+           <Route path="/partners/websitedevelopment" element={<WebsiteDevelopmentPartners />} />
+           <Route path="/partners/websitedesign" element={<WebsiteDesignPartners />} />
+           <Route path="/partners/customapiintegrations" element={<CustomApiIntegrationsPartners />} />
+           <Route path="/partners/accountbasedmarketing" element={<AccountBasedMarketingPartners />} />
+           <Route path="/partners/paidadvertising" element={<PaidAdvertisingPartners />} />
+           <Route path="/partners/fullinboundmarketingservices" element={<FullInboundMarketingServicesPartners />} />
+           <Route path="/partners/contentcreation" element={<ContentCreationPartners />} />
+           <Route path="/partners/salesenablement" element={<SalesEnablementPartners />} />
+           <Route path="/partners/emailmarketing" element={<EmailMarketingPartners />} />
+           <Route path="/partners/salescoachingandtraining" element={<SalesCoachingAndTrainingPartners />} />
+           <Route path="/partners/customermarketing" element={<CustomerMarketingPartners />} />
+           <Route path="/partners/salesandmarketingalignment" element={<SalesAndMarketingAlignmentPartners />} />
 
           <Route path="/marketing" element={<MarketingHub />} />
           <Route path="/generateleads" element={<GenerateLeads />} />

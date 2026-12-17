@@ -5,7 +5,7 @@ import "../pages/dashboard/styles/dashboard.css";
 const menus = {
   Products: ["Marketing Hub", "Sales Hub", "Service Hub", "Content Hub", "Data Hub", "Revenue Hub", "Smart CRM", "Agent Hub"],
   Solutions: ["Marketing teams", "Sales teams", "Service teams", "Small Business & Startups"],
-  Resources: ["Blog", "Case studies", "Free tools", "Customer Support", "Local user groups"],
+  Resources: ["Services", "Education", "Tools"],
   About: ["About Us", "Careers", "Management Team", "Investor Relations", "Contact Us"],
   English: ["English", "Deutsch", "Español", "Français", "日本語", "Português"],
 };
@@ -21,6 +21,8 @@ function Dropdown({ name, icon, open, setOpen, align, onNavigate }) {
   const [salesSubmenuOpen, setSalesSubmenuOpen] = useState(false);
   const [serviceSubmenuOpen, setServiceSubmenuOpen] = useState(false);
   const [smallBusinessSubmenuOpen, setSmallBusinessSubmenuOpen] = useState(false);
+  const [toolsSubmenuOpen, setToolsSubmenuOpen] = useState(false);
+  const [educationSubmenuOpen, setEducationSubmenuOpen] = useState(false);
   const routes = {
     "Marketing Hub": "/marketing",
     "Sales Hub": "/sales",
@@ -41,8 +43,37 @@ function Dropdown({ name, icon, open, setOpen, align, onNavigate }) {
   };
   const linkFor = (item) => routes[item] || `/${item.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
   return <div className="dd">
-    <button type="button" className="dd-btn" aria-expanded={isOpen} aria-haspopup="true" onClick={() => {setMarketingSubmenuOpen(false); setSalesSubmenuOpen(false); setServiceSubmenuOpen(false); setSmallBusinessSubmenuOpen(false); setOpen(isOpen ? null : name);}}>{icon}{name}<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg></button>
-    {isOpen && <ul className={"dd-menu" + (align === "right" ? " right" : "")}>{menus[name].map(item => item === "Marketing teams" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setMarketingSubmenuOpen(true)} onMouseLeave={() => setMarketingSubmenuOpen(false)}>
+    <button type="button" className="dd-btn" aria-expanded={isOpen} aria-haspopup="true" onClick={() => {setMarketingSubmenuOpen(false); setSalesSubmenuOpen(false); setServiceSubmenuOpen(false); setSmallBusinessSubmenuOpen(false); setToolsSubmenuOpen(false); setEducationSubmenuOpen(false); setOpen(isOpen ? null : name);}}>{icon}{name}<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg></button>
+    {isOpen && <ul className={"dd-menu" + (align === "right" ? " right" : "")}>{menus[name].map(item => item === "Services" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setServiceSubmenuOpen(true)} onMouseLeave={() => setServiceSubmenuOpen(false)}>
+      <button type="button" aria-haspopup="true" aria-expanded={serviceSubmenuOpen} onClick={() => setServiceSubmenuOpen(value => !value)} onFocus={() => setServiceSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
+        Services<span aria-hidden="true">›</span>
+      </button>
+      {serviceSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 220, margin: 0 }}>
+        <li><Link to="/onboarding" onClick={() => {setOpen(null); onNavigate?.();}}>Onboarding</Link></li>
+        <li><Link to="/premium-support" onClick={() => {setOpen(null); onNavigate?.();}}>Premium Support</Link></li>
+        <li><Link to="/hire-a-solution-partner" onClick={() => {setOpen(null); onNavigate?.();}}>Hire a Solution Partner</Link></li>
+      </ul>}
+    </li> : item === "Tools" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setToolsSubmenuOpen(true)} onMouseLeave={() => setToolsSubmenuOpen(false)}>
+      <button type="button" aria-haspopup="true" aria-expanded={toolsSubmenuOpen} onClick={() => setToolsSubmenuOpen(value => !value)} onFocus={() => setToolsSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
+        Tools<span aria-hidden="true">›</span>
+      </button>
+      {toolsSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 220, margin: 0 }}>
+        <li><Link to="/websitetemplates" onClick={() => {setOpen(null); onNavigate?.();}}>Website Templates</Link></li>
+        <li><Link to="/developertools" onClick={() => {setOpen(null); onNavigate?.();}}>Developer Tools</Link></li>
+      </ul>}
+    </li> : item === "Education" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setEducationSubmenuOpen(true)} onMouseLeave={() => setEducationSubmenuOpen(false)}>
+      <button type="button" aria-haspopup="true" aria-expanded={educationSubmenuOpen} onClick={() => setEducationSubmenuOpen(value => !value)} onFocus={() => setEducationSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
+        Education<span aria-hidden="true">›</span>
+      </button>
+      {educationSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 260, margin: 0 }}>
+        <li><Link to="/loop-marketing" onClick={() => {setOpen(null); onNavigate?.();}}>The Loop Marketing Playbook</Link></li>
+        <li><Link to="/generateleads" onClick={() => {setOpen(null); onNavigate?.();}}>What is Inbound Marketing?</Link></li>
+        <li><Link to="/blogideagenerator" onClick={() => {setOpen(null); onNavigate?.();}}>Alchemize Blogs</Link></li>
+        <li><Link to="/academy-course" onClick={() => {setOpen(null); onNavigate?.();}}>Free Courses &amp; Certification</Link></li>
+        <li><Link to="/ultimate-guide-sales-forecasting" onClick={() => {setOpen(null); onNavigate?.();}}>Ebooks, Guides &amp; More</Link></li>
+        <li><Link to="/knowledgebasearticles" onClick={() => {setOpen(null); onNavigate?.();}}>Knowledge Base</Link></li>
+      </ul>}
+    </li> : item === "Marketing teams" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setMarketingSubmenuOpen(true)} onMouseLeave={() => setMarketingSubmenuOpen(false)}>
       <button type="button" aria-haspopup="true" aria-expanded={marketingSubmenuOpen} onClick={() => setMarketingSubmenuOpen(value => !value)} onFocus={() => setMarketingSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
         Marketing teams<span aria-hidden="true">›</span>
       </button>
