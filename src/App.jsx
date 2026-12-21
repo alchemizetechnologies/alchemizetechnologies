@@ -20,9 +20,27 @@ const SalesHubOnboarding = lazy(() => import("./Component/Resources/saleshubonbo
 const ServiceHubOnboarding = lazy(() => import("./Component/Resources/servicehubonboarding.jsx"));
 const PremiumSupport = lazy(() => import("./Component/Resources/premiumsupport.jsx"));
 const ContactSales = lazy(() => import("./Component/Resources/contactsales.jsx"));
+const CustomerSupport = lazy(() => import("./Component/customersupport.jsx"));
 const HireSolutions = lazy(() => import("./Component/Resources/hiresolutions.jsx"));
 const WebsiteTemplates = lazy(() => import("./Component/Resources/websitetemplates.jsx"));
 const DeveloperTools = lazy(() => import("./Component/Resources/developertools.jsx"));
+const MarketingPlaybook = lazy(() => import("./Component/Resources/marketingplaybook.jsx"));
+const InboundMarketing = lazy(() => import("./Component/Resources/inboundmarketing.jsx"));
+const AlchemizeBlogs = lazy(() => import("./Component/Resources/alchemizeblogs.jsx"));
+const FreeCourses = lazy(() => import("./Component/Resources/freecourses.jsx"));
+const AcademyCoursePages = lazy(() => import("./Component/Resources/academycoursepages.jsx"));
+const ResourceLibrary = lazy(() => import("./Component/Resources/resourcelibrary.jsx"));
+const FuelSolution = lazy(() => import("./Component/Resources/fuelsolution.jsx"));
+const VisualComponent = lazy(() => import("./Component/Resources/visualcomponent.jsx"));
+const AutomateNext = lazy(() => import("./Component/Resources/automatenext.jsx"));
+const CustomWorkflowActions = lazy(() => import("./Component/Resources/customworkflowactions.jsx"));
+const WebhooksJournal = lazy(() => import("./Component/Resources/webhooksjournal.jsx"));
+const CustomObjects = lazy(() => import("./Component/Resources/customobjects.jsx"));
+const AppCards = lazy(() => import("./Component/Resources/appcards.jsx"));
+const ApiReference = lazy(() => import("./Component/Resources/apireference.jsx"));
+const AgentTools = lazy(() => import("./Component/Resources/agenttools.jsx"));
+const ShipIntelligent = lazy(() => import("./Component/Resources/shipintelligent.jsx"));
+const ShipSolution = lazy(() => import("./Component/Resources/shipsolution.jsx"));
 const ArtsAndEntertainment = lazy(() => import("./Component/Resources/artsandentertainment.jsx"));
 const CustomerServiceThemes = lazy(() => import("./Component/Resources/customerservicethemes.jsx"));
 const EcommerceThemes = lazy(() => import("./Component/Resources/ecommercethemes.jsx"));
@@ -46,6 +64,16 @@ const EmailMarketingPartners = lazy(() => import("./Component/Resources/emailmar
 const SalesCoachingAndTrainingPartners = lazy(() => import("./Component/Resources/salescoachingandtraining.jsx"));
 const CustomerMarketingPartners = lazy(() => import("./Component/Resources/customermarketing.jsx"));
 const SalesAndMarketingAlignmentPartners = lazy(() => import("./Component/Resources/salesandmarketingalignment.jsx"));
+const SolutionPartner = lazy(() => import("./Component/Resources/solutionpartner.jsx"));
+const TechnologyPartner = lazy(() => import("./Component/Resources/technologypartner.jsx"));
+const AffiliatePartner = lazy(() => import("./Component/Resources/affiliatepartner.jsx"));
+const EducationPartner = lazy(() => import("./Component/Resources/educationpartner.jsx"));
+const StartupPartner = lazy(() => import("./Component/Resources/startuppartner.jsx"));
+const AboutUs = lazy(() => import("./Component/About/aboutus.jsx"));
+const Careers = lazy(() => import("./Component/About/careers.jsx"));
+const ContactUs = lazy(() => import("./Component/About/contactus.jsx"));
+const InvestorRelations = lazy(() => import("./Component/About/investorrelations.jsx"));
+const ManagementTeam = lazy(() => import("./Component/About/managementteam.jsx"));
 
 /* ================= MAIN COMPONENTS ================= */
 
@@ -333,6 +361,10 @@ const PricingProduct = lazy(() =>
   import("./Component/revenue/pricingproduct")
 );
 
+const HubPricing = lazy(() =>
+  import("./Component/revenue/pricing.jsx")
+);
+
 const QuoteTracking = lazy(() =>
   import("./Component/revenue/quotetracking")
 );
@@ -543,6 +575,12 @@ function App() {
 
           {/* ================= MAIN HUBS ================= */}
 
+          <Route path="/customer-support" element={<CustomerSupport />} />
+          <Route path="/about-us" element={<AboutUs />} />
+          <Route path="/careers" element={<Careers />} />
+          <Route path="/contact-us" element={<ContactUs />} />
+          <Route path="/investor-relations" element={<InvestorRelations />} />
+          <Route path="/management-team" element={<ManagementTeam />} />
           <Route path="/" element={<DashboardPage />} />
           <Route path="/dashboard" element={<DashboardPage />} />
            <Route path="/onboarding" element={<Onboarding />} />
@@ -559,6 +597,23 @@ function App() {
            <Route path="/websitetemplates/eventmanagementthemes" element={<EventManagementThemes />} />
            <Route path="/websitetemplates/financialservicesthemes" element={<FinancialServicesThemes />} />
            <Route path="/developertools" element={<DeveloperTools />} />
+            <Route path="/marketingplaybook" element={<MarketingPlaybook />} />
+            <Route path="/inboundmarketing" element={<InboundMarketing />} />
+            <Route path="/alchemizeblogs" element={<AlchemizeBlogs />} />
+            <Route path="/freecourses/:courseId" element={<AcademyCoursePages />} />
+            <Route path="/freecourses" element={<FreeCourses />} />
+            <Route path="/resourcelibrary" element={<ResourceLibrary />} />
+           <Route path="/fuelsolution" element={<FuelSolution />} />
+           <Route path="/visualcomponent" element={<VisualComponent />} />
+           <Route path="/automatenext" element={<AutomateNext />} />
+           <Route path="/customworkflowactions" element={<CustomWorkflowActions />} />
+           <Route path="/webhooksjournal" element={<WebhooksJournal />} />
+           <Route path="/customobjects" element={<CustomObjects />} />
+           <Route path="/appcards" element={<AppCards />} />
+           <Route path="/apireference" element={<ApiReference />} />
+           <Route path="/agenttools" element={<AgentTools />} />
+           <Route path="/shipintelligent" element={<ShipIntelligent />} />
+           <Route path="/shipsolution" element={<ShipSolution />} />
            <Route path="/partners/crmimplementation" element={<CrmImplementationPartners />} />
            <Route path="/partners/onboarding" element={<OnboardingPartners />} />
            <Route path="/partners/platformenablement" element={<PlatformEnablementPartners />} />
@@ -577,6 +632,11 @@ function App() {
            <Route path="/partners/salescoachingandtraining" element={<SalesCoachingAndTrainingPartners />} />
            <Route path="/partners/customermarketing" element={<CustomerMarketingPartners />} />
            <Route path="/partners/salesandmarketingalignment" element={<SalesAndMarketingAlignmentPartners />} />
+           <Route path="/solution-partner-program" element={<SolutionPartner />} />
+           <Route path="/technology-partner-program" element={<TechnologyPartner />} />
+           <Route path="/affiliate-partner-program" element={<AffiliatePartner />} />
+           <Route path="/education-partner-program" element={<EducationPartner />} />
+           <Route path="/startup-partner-program" element={<StartupPartner />} />
 
           <Route path="/marketing" element={<MarketingHub />} />
           <Route path="/generateleads" element={<GenerateLeads />} />
@@ -1003,6 +1063,11 @@ function App() {
           <Route
             path="/pricing-product"
             element={<PricingProduct />}
+          />
+
+          <Route
+            path="/pricing"
+            element={<HubPricing />}
           />
 
           <Route

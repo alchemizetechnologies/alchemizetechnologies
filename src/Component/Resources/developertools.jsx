@@ -3,11 +3,11 @@ import { Link } from "react-router-dom";
 import { ToolsFooter } from "./websitetemplates.jsx";
 
 const features = [
-  { icon: "⇄", title: "Fuel Your Applications: Seamlessly Bring Data Into Alchemize Technologies", text: "Efficiently integrate the data your solutions need—so you can automate workflows and scale with confidence.", cta: "Fuel your solutions", path: "/apiendpoints" },
-  { icon: "▥", title: "Surface Insights: Bring Data to Life in Alchemize Technologies", text: "Add dashboards, app cards, and custom interfaces to your solutions with APIs and UI extensions—giving users clear, actionable views.", cta: "Add visual components", path: "/dashboard-reporting" },
-  { icon: "↻", title: "Act on Data: Keep Work Moving", text: "Use workflows, webhooks, and custom actions to execute the next step the moment data updates—keeping users in flow and out of tool-hopping.", cta: "Automate what happens next", path: "/programmableautomation" },
-  { icon: "✦", title: "Ship Intelligent Features", text: "Add AI that turns intent into outcomes—connecting your solution to the right data, decisions, and actions without extra overhead.", cta: "Add intelligence to your apps", path: "/agent-builder" },
-  { icon: "▣", title: "Ship Solutions Customers Can Find", text: "Reach the right customers faster with problem-based discovery, personalized placement, and a unified install flow.", cta: "Start building for the Marketplace", path: "/app-marketplace" },
+  { icon: "⇄", title: "Fuel Your Applications: Seamlessly Bring Data Into Alchemize Technologies", text: "Efficiently integrate the data your solutions need—so you can automate workflows and scale with confidence.", cta: "Fuel your solutions", path: "/fuelsolution" },
+  { icon: "▥", title: "Surface Insights: Bring Data to Life in Alchemize Technologies", text: "Add dashboards, app cards, and custom interfaces to your solutions with APIs and UI extensions—giving users clear, actionable views.", cta: "Add visual components", path: "/visualcomponent" },
+  { icon: "↻", title: "Act on Data: Keep Work Moving", text: "Use workflows, webhooks, and custom actions to execute the next step the moment data updates—keeping users in flow and out of tool-hopping.", cta: "Automate what happens next", path: "/automatenext" },
+  { icon: "✦", title: "Ship Intelligent Features", text: "Add AI that turns intent into outcomes—connecting your solution to the right data, decisions, and actions without extra overhead.", cta: "Add intelligence to your apps", path: "/shipintelligent" },
+  { icon: "▣", title: "Ship Solutions Customers Can Find", text: "Reach the right customers faster with problem-based discovery, personalized placement, and a unified install flow.", cta: "Start building for the Marketplace", path: "/shipsolution" },
 ];
 const testimonials = [
   ["Evelynn Ulsh", "Creative Technologist @ Causemic", "When it comes to balancing capability and usability for our clients, HubSpot is absolutely peerless. For anyone who wants to accomplish more with less hassle — HubSpot is the CRM and CMS platform you’re looking for."],
@@ -25,11 +25,10 @@ const devFooter = [
   ["For Developers", [["Developer Tooling", "/developertools"], ["API Documentation", "/apiendpoints"], ["Apps Documentation", "/developerquickstartguide"], ["CMS Documentation", "/cmstraining"], ["Become a Partner", "/hire-a-solution-partner"], ["Developer Blog"], ["Developer Changelog"], ["Developer Community"], ["Developer Newsletter"], ["Academy", "/academy-course"]]],
   ["Company", [["About Us"], ["Careers"], ["Management Team"], ["Board of Directors"], ["Investor Relations"], ["Contact Us", "/contact-sales"]]],
 ];
-
 export default function DeveloperTools() {
   const [active, setActive] = useState(0);
   const [name, role, quote] = testimonials[active];
-  useEffect(() => { window.scrollTo(0, 0); }, []);
+  useEffect(() => { if(window.location.hash){document.getElementById(window.location.hash.slice(1))?.scrollIntoView();} else {window.scrollTo(0, 0);} }, []);
   const move = delta => setActive(i => (i + delta + testimonials.length) % testimonials.length);
   return <div className="rt-page dt-page">
     <main>

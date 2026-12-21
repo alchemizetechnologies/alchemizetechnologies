@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 import "../pages/dashboard/styles/dashboard.css";
 
 const menus = {
-  Products: ["Marketing Hub", "Sales Hub", "Service Hub", "Content Hub", "Data Hub", "Revenue Hub", "Smart CRM", "Agent Hub"],
+  Products: ["Marketing Hub", "Sales Hub", "Service Hub", "Content Hub", "Data Hub", "Revenue Hub", "Smart CRM", "Agent Hub", "Small Business", "AEO"],
   Solutions: ["Marketing teams", "Sales teams", "Service teams", "Small Business & Startups"],
-  Resources: ["Services", "Education", "Tools"],
-  About: ["About Us", "Careers", "Management Team", "Investor Relations", "Contact Us"],
+  Resources: ["Services", "Education", "Tools", "Partners"],
+  About: ["About Us", "Careers", "Contact Us", "Investor Relations", "Management Team"],
   English: ["English", "Deutsch", "Español", "Français", "日本語", "Português"],
 };
 const I = (props) => <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props} />;
@@ -23,6 +23,7 @@ function Dropdown({ name, icon, open, setOpen, align, onNavigate }) {
   const [smallBusinessSubmenuOpen, setSmallBusinessSubmenuOpen] = useState(false);
   const [toolsSubmenuOpen, setToolsSubmenuOpen] = useState(false);
   const [educationSubmenuOpen, setEducationSubmenuOpen] = useState(false);
+  const [partnersSubmenuOpen, setPartnersSubmenuOpen] = useState(false);
   const routes = {
     "Marketing Hub": "/marketing",
     "Sales Hub": "/sales",
@@ -32,18 +33,23 @@ function Dropdown({ name, icon, open, setOpen, align, onNavigate }) {
     "Revenue Hub": "/revenue",
     "Smart CRM": "/smartcrm",
     "Agent Hub": "/agent",
+    "Small Business": "/smallbuisness",
+    AEO: "/aeo",
     "Marketing teams": "/generateleads",
     "Sales teams": "/sales",
     "Service teams": "/service",
     "Small Business & Startups": "/smallbuisness",
-    "About Us": "/About",
-    "Contact Us": "/contact",
+    "About Us": "/about-us",
+    Careers: "/careers",
+    "Contact Us": "/contact-us",
+    "Investor Relations": "/investor-relations",
+    "Management Team": "/management-team",
     "Customer Support": "/customer-support",
     Pricing: "/pricing-product",
   };
   const linkFor = (item) => routes[item] || `/${item.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
   return <div className="dd">
-    <button type="button" className="dd-btn" aria-expanded={isOpen} aria-haspopup="true" onClick={() => {setMarketingSubmenuOpen(false); setSalesSubmenuOpen(false); setServiceSubmenuOpen(false); setSmallBusinessSubmenuOpen(false); setToolsSubmenuOpen(false); setEducationSubmenuOpen(false); setOpen(isOpen ? null : name);}}>{icon}{name}<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg></button>
+    <button type="button" className="dd-btn" aria-expanded={isOpen} aria-haspopup="true" onClick={() => {setMarketingSubmenuOpen(false); setSalesSubmenuOpen(false); setServiceSubmenuOpen(false); setSmallBusinessSubmenuOpen(false); setToolsSubmenuOpen(false); setEducationSubmenuOpen(false); setPartnersSubmenuOpen(false); setOpen(isOpen ? null : name);}}>{icon}{name}<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg></button>
     {isOpen && <ul className={"dd-menu" + (align === "right" ? " right" : "")}>{menus[name].map(item => item === "Services" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setServiceSubmenuOpen(true)} onMouseLeave={() => setServiceSubmenuOpen(false)}>
       <button type="button" aria-haspopup="true" aria-expanded={serviceSubmenuOpen} onClick={() => setServiceSubmenuOpen(value => !value)} onFocus={() => setServiceSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
         Services<span aria-hidden="true">›</span>
@@ -66,12 +72,23 @@ function Dropdown({ name, icon, open, setOpen, align, onNavigate }) {
         Education<span aria-hidden="true">›</span>
       </button>
       {educationSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 260, margin: 0 }}>
-        <li><Link to="/loop-marketing" onClick={() => {setOpen(null); onNavigate?.();}}>The Loop Marketing Playbook</Link></li>
-        <li><Link to="/generateleads" onClick={() => {setOpen(null); onNavigate?.();}}>What is Inbound Marketing?</Link></li>
-        <li><Link to="/blogideagenerator" onClick={() => {setOpen(null); onNavigate?.();}}>Alchemize Blogs</Link></li>
-        <li><Link to="/academy-course" onClick={() => {setOpen(null); onNavigate?.();}}>Free Courses &amp; Certification</Link></li>
-        <li><Link to="/ultimate-guide-sales-forecasting" onClick={() => {setOpen(null); onNavigate?.();}}>Ebooks, Guides &amp; More</Link></li>
+        <li><Link to="/marketingplaybook" onClick={() => {setOpen(null); onNavigate?.();}}>The Loop Marketing Playbook</Link></li>
+        <li><Link to="/inboundmarketing" onClick={() => {setOpen(null); onNavigate?.();}}>What is Inbound Marketing?</Link></li>
+        <li><Link to="/alchemizeblogs" onClick={() => {setOpen(null); onNavigate?.();}}>Alchemize Blogs</Link></li>
+        <li><Link to="/freecourses" onClick={() => {setOpen(null); onNavigate?.();}}>Free Courses &amp; Certification</Link></li>
+        <li><Link to="/resourcelibrary" onClick={() => {setOpen(null); onNavigate?.();}}>Ebooks, Guides &amp; More</Link></li>
         <li><Link to="/knowledgebasearticles" onClick={() => {setOpen(null); onNavigate?.();}}>Knowledge Base</Link></li>
+      </ul>}
+    </li> : item === "Partners" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setPartnersSubmenuOpen(true)} onMouseLeave={() => setPartnersSubmenuOpen(false)}>
+      <button type="button" aria-haspopup="true" aria-expanded={partnersSubmenuOpen} onClick={() => setPartnersSubmenuOpen(value => !value)} onFocus={() => setPartnersSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
+        Partners<span aria-hidden="true">›</span>
+      </button>
+      {partnersSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 250, margin: 0 }}>
+        <li><Link to="/solution-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Solution Partner Program</Link></li>
+        <li><Link to="/technology-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Technology Partner Program</Link></li>
+        <li><Link to="/affiliate-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Affiliate Partner Program</Link></li>
+        <li><Link to="/education-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Education Partner Program</Link></li>
+        <li><Link to="/startup-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Startup Partner Program</Link></li>
       </ul>}
     </li> : item === "Marketing teams" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setMarketingSubmenuOpen(true)} onMouseLeave={() => setMarketingSubmenuOpen(false)}>
       <button type="button" aria-haspopup="true" aria-expanded={marketingSubmenuOpen} onClick={() => setMarketingSubmenuOpen(value => !value)} onFocus={() => setMarketingSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>

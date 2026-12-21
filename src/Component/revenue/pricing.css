@@ -1,0 +1,89 @@
+.hp-pricing-page{--hp-ink:#213343;--hp-muted:#526575;--hp-orange:#ff5c35;--hp-teal:#007a7c;--hp-line:#d8e0e6;color:var(--hp-ink);background:#fff;font-family:Arial,sans-serif}
+.hp-pricing-page *{box-sizing:border-box}
+.hp-pricing-page h1,.hp-pricing-page h2,.hp-pricing-page h3,.hp-pricing-page p{margin-top:0}
+.hp-pricing-page h1{font-size:clamp(2.2rem,4vw,3.8rem);line-height:1.08;letter-spacing:-.04em}
+.hp-pricing-page h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.15;letter-spacing:-.025em}
+.hp-pricing-page h3{line-height:1.25}
+.hp-pricing-page a{color:inherit}
+.hp-pricing-page .hp-container{width:min(1240px,calc(100% - 48px));margin-inline:auto}
+.hp-pricing-page .hp-eyebrow{font-size:.76rem;font-weight:800;letter-spacing:.11em;color:#a33d24}
+.hp-savings-bar{background:#263947;color:#fff}
+.hp-savings-inner{min-height:64px;display:flex;align-items:center;justify-content:center;gap:18px;padding-block:12px}
+.hp-savings-inner p{margin:0;font-size:.92rem}
+.hp-savings-label{font-weight:800;white-space:nowrap;color:#ffcbb7}
+.hp-savings-inner a{white-space:nowrap;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hp-plan-section{padding-block:68px 42px}
+.hp-heading{text-align:center;max-width:790px;margin:0 auto 34px}
+.hp-heading>p:not(.hp-eyebrow){color:var(--hp-muted);font-size:1.06rem;line-height:1.65}
+.hp-billing-toggle{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--hp-line);border-radius:8px;margin-top:12px;background:#f6f8f9}
+.hp-billing-toggle button{border:0;border-radius:6px;padding:10px 15px;background:transparent;color:var(--hp-ink);font-weight:700}
+.hp-billing-toggle button[aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #21334320}
+.hp-billing-toggle span{margin-left:7px;color:#08765b;font-size:.72rem;text-transform:uppercase}
+.hp-plan-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.hp-plan-card{position:relative;padding:28px 22px 24px;border:1px solid var(--hp-line);border-radius:12px;background:#fff;box-shadow:0 6px 22px #2133430a}
+.hp-plan-featured{border:2px solid var(--hp-orange);padding:27px 21px 23px}
+.hp-plan-ribbon{position:absolute;top:-13px;left:50%;transform:translateX(-50%);white-space:nowrap;margin:0;padding:5px 12px;border-radius:30px;background:var(--hp-orange);color:#fff;font-size:.68rem;font-weight:800;letter-spacing:.04em}
+.hp-plan-card h2{font-size:1.45rem;margin-bottom:10px}
+.hp-plan-description{min-height:66px;color:var(--hp-muted);font-size:.92rem;line-height:1.5}
+.hp-plan-price{font-size:1.85rem;font-weight:800;margin:20px 0 4px;line-height:1.15}
+.hp-plan-price span{display:block;margin-top:5px;font-size:.8rem;font-weight:500;color:var(--hp-muted)}
+.hp-compare-price{min-height:18px;font-size:.77rem;color:#596b78}
+.hp-plan-note{min-height:43px;color:#526575;font-size:.78rem;line-height:1.45}
+.hp-button{display:inline-flex;align-items:center;justify-content:center;min-height:45px;padding:11px 16px;border:1px solid var(--hp-orange);border-radius:5px;background:var(--hp-orange);color:#fff!important;font-weight:750;text-align:center;text-decoration:none}
+.hp-button:hover{background:#d74422;border-color:#d74422}
+.hp-button-secondary{background:#fff;color:#a33d24!important}
+.hp-button-secondary:hover{background:#fff1eb}
+.hp-plan-card>.hp-button{width:100%}
+.hp-includes-title{margin:22px 0 10px;font-size:.8rem;font-weight:800}
+.hp-plan-card ul,.hp-aeo-includes ul{list-style:none;padding:0;margin:0}
+.hp-plan-card li,.hp-aeo-includes li{display:flex;gap:9px;align-items:flex-start;margin:11px 0;font-size:.82rem;line-height:1.45}
+.hp-plan-card li span,.hp-aeo-includes li span{color:#16815e;font-weight:800}
+.hp-price-note{max-width:1020px;margin:20px auto;color:var(--hp-muted);font-size:.76rem;line-height:1.6;text-align:center}
+.hp-plan-actions{text-align:center;margin-top:20px}
+.hp-plan-actions a,.hp-integration-strip a,.hp-agent-copy a,.hp-faq-section a{font-weight:750;color:#006c72;text-decoration:underline;text-underline-offset:3px}
+.hp-aeo-section{background:#f4f8fa;padding-block:64px}
+.hp-aeo-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+.hp-aeo-grid>div>p:not(.hp-eyebrow){max-width:680px;color:var(--hp-muted);line-height:1.65}
+.hp-aeo-price{display:flex;align-items:baseline;gap:10px;margin:24px 0 12px}
+.hp-aeo-price strong{font-size:2rem}
+.hp-aeo-price span{color:var(--hp-muted)}
+.hp-inline-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:20px 0}
+.hp-aeo-footnote,.hp-aeo-includes small{font-size:.77rem;color:var(--hp-muted);line-height:1.5}
+.hp-aeo-includes{padding:28px;border:1px solid var(--hp-line);border-radius:12px;background:#fff}
+.hp-aeo-includes h3{font-size:1.1rem}
+.hp-stat{display:flex;align-items:center;gap:14px;border-top:1px solid var(--hp-line);padding-top:18px;margin-top:20px}
+.hp-stat strong{font-size:2rem;color:#08765b}
+.hp-stat span{font-size:.85rem;line-height:1.4}
+.hp-credits-section{padding-block:62px;background:#fff3ec}
+.hp-credits-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;align-items:start}
+.hp-credits-grid>div p:not(.hp-eyebrow),.hp-credits-grid article p{color:var(--hp-muted);line-height:1.6}
+.hp-credits-grid article{padding:22px;border-radius:8px;background:#fff}
+.hp-credits-grid article>span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ffe0d2;color:#8e351d;font-size:.77rem;font-weight:800}
+.hp-credits-grid article h3{margin:16px 0 8px}
+.hp-agent-section{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-block:65px}
+.hp-agent-copy p:not(.hp-eyebrow){max-width:640px;color:var(--hp-muted);line-height:1.65}
+.hp-agent-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hp-agent-stats div{padding:23px;border:1px solid var(--hp-line);border-radius:10px}
+.hp-agent-stats strong{display:block;margin-bottom:9px;color:#007a7c;font-size:2rem}
+.hp-agent-stats span{font-size:.86rem;line-height:1.45;color:var(--hp-muted)}
+.hp-feature-section{padding-block:58px;background:#f6f8f9}
+.hp-feature-section:nth-child(even){background:#fff}
+.hp-feature-section h2{margin-bottom:10px}
+.hp-section-intro{max-width:760px;color:var(--hp-muted);line-height:1.6}
+.hp-table-scroll{overflow:auto;border:1px solid var(--hp-line);border-radius:9px;background:#fff}
+.hp-feature-table{width:100%;border-collapse:collapse;min-width:640px}
+.hp-feature-table th,.hp-feature-table td{padding:15px 18px;border-bottom:1px solid var(--hp-line);text-align:left;vertical-align:top;line-height:1.5}
+.hp-feature-table thead th{background:#263947;color:#fff;font-size:.82rem}
+.hp-feature-table tbody th{width:25%;font-size:.88rem}
+.hp-feature-table tbody td{font-size:.85rem;color:#526575}
+.hp-feature-table tr:last-child th,.hp-feature-table tr:last-child td{border-bottom:0}
+.hp-integration-strip{padding-block:55px;background:#eaf4f2;text-align:center}
+.hp-integration-strip p:not(.hp-eyebrow){color:var(--hp-muted)}
+.hp-faq-section{padding-block:65px}
+.hp-faq-list{max-width:880px;border-top:1px solid var(--hp-line)}
+.hp-faq-list details{padding:18px 0;border-bottom:1px solid var(--hp-line)}
+.hp-faq-list summary{cursor:pointer;font-weight:750}
+.hp-faq-list details p{margin:12px 0 0;color:var(--hp-muted);line-height:1.6}
+.hp-contact-line{margin-top:24px}
+@media(max-width:1000px){.hp-plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hp-plan-description,.hp-plan-note{min-height:0}.hp-aeo-grid{gap:30px}.hp-credits-grid{grid-template-columns:1fr 1fr}.hp-credits-grid>div{grid-column:1/-1}}
+@media(max-width:650px){.hp-pricing-page .hp-container{width:calc(100% - 32px)}.hp-savings-inner{align-items:flex-start;flex-direction:column;gap:7px}.hp-plan-section{padding-block:42px 28px}.hp-plan-grid,.hp-aeo-grid,.hp-credits-grid,.hp-agent-section,.hp-agent-stats{grid-template-columns:1fr}.hp-credits-grid>div{grid-column:auto}.hp-plan-card{padding:24px 19px}.hp-plan-featured{padding:23px 18px}.hp-billing-toggle{width:100%}.hp-billing-toggle button{flex:1;padding-inline:8px}.hp-aeo-section,.hp-credits-section,.hp-feature-section,.hp-faq-section{padding-block:42px}.hp-agent-section{padding-block:42px;gap:25px}.hp-inline-actions{align-items:flex-start;flex-direction:column}}
