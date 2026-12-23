@@ -6084,6 +6084,277 @@ summary:focus-visible {
 .ah-story-stat { min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #213343; color: #ffffff; }
 .ah-story-stat strong { font-family: Georgia, serif; font-size: 68px; font-weight: 400; }
 
+.dsf-page,
+.sfs-page {
+  min-height: 100vh;
+  color: #2e2e2e;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dsf-page {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.dsf-header {
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e6e8eb;
+}
+
+.dsf-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #213343;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.dsf-mark {
+  color: #ff7a59;
+  font-size: 30px;
+}
+
+.dsf-phone {
+  color: #33475b;
+  font-size: 14px;
+}
+
+.dsf-demo-main {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 64px 24px;
+  background: #f5f8fa;
+}
+
+.dsf-demo-card {
+  width: min(100%, 480px);
+  padding: 42px;
+  background: #fff;
+  border: 1px solid #e6e8eb;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(33, 51, 67, 0.08);
+}
+
+.dsf-demo-card h1 {
+  margin-bottom: 12px;
+  color: #213343;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.dsf-demo-card > p {
+  margin-bottom: 30px;
+  color: #516f90;
+  line-height: 1.5;
+}
+
+.dsf-demo-card form,
+.sfs-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.dsf-demo-card label,
+.sfs-card label {
+  margin-bottom: 8px;
+  color: #33475b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.dsf-demo-card input,
+.sfs-card input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #b6c7d6;
+  border-radius: 4px;
+  color: #213343;
+  font: inherit;
+}
+
+.dsf-demo-card input:focus,
+.sfs-card input:focus {
+  outline: 2px solid #00a4bd;
+  outline-offset: 1px;
+}
+
+.dsf-privacy-copy {
+  margin: 14px 0 22px;
+  font-size: 13px;
+}
+
+.dsf-privacy-copy a,
+.sfs-legal a,
+.sfs-signin a {
+  color: #007a8c;
+  text-decoration: underline;
+}
+
+.dsf-demo-card button,
+.sfs-card form button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 4px;
+  background: #ff7a59;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+}
+
+.dsf-demo-card button:hover,
+.sfs-card form button:hover {
+  background: #f56b4d;
+}
+
+.dsf-form-status,
+.sfs-form-status {
+  margin-top: 16px;
+  color: #33475b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.dsf-footer {
+  padding: 25px 7%;
+  color: #516f90;
+  font-size: 12px;
+  text-align: center;
+}
+
+.dsf-footer nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 14px;
+}
+
+.dsf-footer a,
+.sfs-footer a {
+  color: #516f90;
+  text-decoration: underline;
+}
+
+.sfs-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 44px 20px 24px;
+  background: #f5f8fa;
+}
+
+.sfs-card {
+  width: min(100%, 440px);
+  padding: 36px 40px;
+  background: #fff;
+  border: 1px solid #e6e8eb;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(33, 51, 67, 0.08);
+}
+
+.sfs-logo {
+  display: block;
+  width: 128px;
+  margin: 0 auto 30px;
+}
+
+.sfs-logo img {
+  width: 100%;
+}
+
+.sfs-card h1 {
+  color: #213343;
+  font-size: 28px;
+  text-align: center;
+}
+
+.sfs-subtitle {
+  margin-top: 8px;
+  color: #516f90;
+  font-size: 14px;
+  text-align: center;
+}
+
+.sfs-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 28px 0;
+  color: #516f90;
+  font-size: 12px;
+}
+
+.sfs-divider::before,
+.sfs-divider::after {
+  height: 1px;
+  flex: 1;
+  background: #dfe3e8;
+  content: "";
+}
+
+.sfs-card form {
+  gap: 10px;
+}
+
+.sfs-card form label:not(:first-child) {
+  margin-top: 8px;
+}
+
+.sfs-card form button {
+  margin-top: 12px;
+}
+
+.sfs-legal {
+  margin: 10px 0 4px;
+  color: #516f90;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.sfs-signin {
+  margin-top: 26px;
+  color: #516f90;
+  font-size: 14px;
+  text-align: center;
+}
+
+.sfs-footer {
+  margin-top: 24px;
+  font-size: 12px;
+}
+
+@media (max-width: 520px) {
+  .dsf-header {
+    min-height: 64px;
+    padding: 0 20px;
+  }
+
+  .dsf-wordmark {
+    font-size: 21px;
+  }
+
+  .dsf-demo-main {
+    padding: 32px 16px;
+  }
+
+  .dsf-demo-card,
+  .sfs-card {
+    padding: 30px 24px;
+  }
+
+  .dsf-demo-card h1 {
+    font-size: 26px;
+  }
+}
+
 .ah-comparison { background: #f6f9fc; }
 .ah-table-wrap { overflow-x: auto; }
 .ah-comparison table { width: 100%; min-width: 760px; border-collapse: collapse; background: #ffffff; }

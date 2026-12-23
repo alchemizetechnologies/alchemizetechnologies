@@ -176,7 +176,7 @@ export default function Navbar({ hideOnScroll = false, hideUtility = false, comp
           <Link className="plain" to="/pricing" onClick={closeMenus}>Pricing</Link>
           <Dropdown name="Resources" open={open} setOpen={setOpen} onNavigate={closeMenus} />
         </nav>
-        <div className="nav-cta">{!compact && <Link className="btn" to="/contact" onClick={closeMenus}>Get a demo</Link>}<Link className="btn ghost" to="/signup" onClick={closeMenus}>{compact ? "Get started" : "Get started free"}</Link></div>
+        <div className="nav-cta">{!compact && <Link className="btn" to="/demo" onClick={closeMenus}>Get a demo</Link>}<Link className="btn ghost" to="/signup" onClick={closeMenus}>{compact ? "Get started" : "Get started free"}</Link></div>
         <button type="button" className="menu-btn" aria-label="Toggle menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(value => !value)}>{menuOpen ? "✕" : "☰"}</button>
       </div>
     </header>

@@ -535,6 +535,8 @@ const AdvancedMarketingReport = lazy(() =>
 const Pathfinder = lazy(() =>
   import("./Component/marketing/pathfinder")
 );
+const DemoPage = lazy(() => import("./Component/demostartfree/demo.jsx"));
+const StartFreePage = lazy(() => import("./Component/demostartfree/startfree.jsx"));
 
 /* ================= MAIN APP ================= */
 
@@ -569,6 +571,8 @@ function App() {
       >
 
         <Routes>
+          <Route path="/demo" element={<DemoPage />} />
+          <Route path="/signup" element={<StartFreePage />} />
           <Route path="/contact-sales" element={<ContactSales />} />
           <Route path="/contact" element={<ContactSales />} />
           <Route element={<AppLayout />}>
