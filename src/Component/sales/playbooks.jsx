@@ -91,8 +91,8 @@ function Playbooks() {
                 thoughtful follow-up.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">Get started free</Link>
-                <Link className="pa-button pa-button-secondary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/signup">Get started free</Link>
+                <Link className="pa-button pa-button-secondary" to="/demo">Get a demo</Link>
               </div>
             </div>
             <div className="pb-hero-visual" role="img" aria-label="Sales document library and buyer engagement activity">
@@ -292,7 +292,7 @@ function Playbooks() {
               Keep trusted materials close to your team's workflow and use
               document engagement to guide relevant follow-up.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get started free</Link>
+            <Link className="pa-button pa-button-primary" to="/signup">Get started free</Link>
           </div>
         </section>
       </main>

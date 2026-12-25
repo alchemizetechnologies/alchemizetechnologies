@@ -71,13 +71,13 @@ const CreateContacts = () => {
         <div className="cm-header-actions">
           <a
             className="cm-btn cm-btn-outline"
-            href="https://www.hubspot.com/demo"
+            href="/demo"
           >
             Get a demo
           </a>
           <a
             className="cm-btn"
-            href="https://app.hubspot.com/signup-hubspot/crm"
+            href="/signup"
           >
             Get started free
           </a>

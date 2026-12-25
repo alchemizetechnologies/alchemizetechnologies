@@ -39,7 +39,7 @@ const trust = [
 ];
 
 function DemoLink({ className = "cag-button" }) {
-  return <Link className={className} to="/marketing">Get a demo of campaign, content and nurture agent</Link>;
+  return <Link className={className} to="/demo">Get a demo of campaign, content and nurture agent</Link>;
 }
 
 function AgentPreview({ agent }) {

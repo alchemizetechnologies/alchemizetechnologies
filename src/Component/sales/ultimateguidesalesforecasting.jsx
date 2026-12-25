@@ -976,7 +976,7 @@ export default function UltimateGuideSalesForecasting() {
             </div>
 
             <Link
-              to="/sales"
+              to="/signup"
               className="ugsf-btn ugsf-btn-orange"
             >
               Get started free

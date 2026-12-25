@@ -64,8 +64,8 @@ const footer = [
 
 function Buttons() {
   return <div className="cp-buttons">
-    <Link className="cp-btn cp-primary" to="/service">Get a demo</Link>
-    <Link className="cp-btn cp-outline" to="/service">Start 14-day free trial</Link>
+    <Link className="cp-btn cp-primary" to="/demo">Get a demo</Link>
+    <Link className="cp-btn cp-outline" to="/14daytrial">Start 14-day free trial</Link>
   </div>;
 }
 

@@ -819,7 +819,7 @@ export default function CustomerServiceMetrics() {
             </div>
 
             <Link
-              to="/service"
+              to="/signup"
               className="csm-btn csm-btn-orange"
             >
               Get started free

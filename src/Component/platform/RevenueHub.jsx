@@ -427,13 +427,13 @@ function CTAButtons({ premium = false }) {
 
   const handleDemo = () => {
     window.location.assign(
-      "/revenue"
+      "/demo"
     );
   };
 
   const handleTrial = () => {
     window.location.assign(
-      "/revenue"
+      "/14daytrial"
     );
   };
 

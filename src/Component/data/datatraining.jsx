@@ -159,7 +159,7 @@ export default function DataTraining() {
             <button
               type="button"
               className="dtr-btn dtr-secondary"
-              onClick={() => setModal("Get a demo")}
+              onClick={() => window.location.assign("/demo")}
             >
               Get a demo
             </button>

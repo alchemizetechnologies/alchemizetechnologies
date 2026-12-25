@@ -115,7 +115,7 @@ export default function CloudStorageData() {
   }, []);
 
   const open = (name) => setModal(name);
-  const trial = <button className="csd-btn csd-primary" onClick={() => open("Start 14-day free trial")}>Start 14-day free trial</button>;
+  const trial = <button className="csd-btn csd-primary" onClick={() => window.location.assign("/14daytrial")}>Start 14-day free trial</button>;
 
   return (
     <div className={`csd-page ${contrast ? "csd-contrast" : ""}`}>

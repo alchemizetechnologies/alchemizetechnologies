@@ -536,7 +536,7 @@ export default function UserManagement() {
       <div className="um-wrap um-topbar">
         <select aria-label="Select a language" onChange={e => { if(e.target.value !== "English") unavailable("Translation"); }}><option value="English">English : Select a language</option><option>Deutsch</option><option>Español</option><option>Français</option><option>Português</option><option>日本語</option></select>
         <form onSubmit={e => {e.preventDefault(); if(matches.length) { setIndex(0); jump(matches[0].title); }}}><input type="search" aria-label="Search the Knowledge Base" placeholder="Search the Knowledge Base" value={query} onChange={search}/><button type="submit">Search</button></form>
-        <Link to="/datatraining">Go to my account</Link><button className="um-outline" onClick={() => unavailable("Get a demo")}>Get a demo</button><button className="um-primary" onClick={() => unavailable("Get started free")}>Get started free</button>
+        <Link to="/datatraining">Go to my account</Link><button className="um-outline" onClick={() => window.location.assign("/demo")}>Get a demo</button><button className="um-primary" onClick={() => window.location.assign("/signup")}>Get started free</button>
       </div>
       <nav className="um-wrap um-nav" aria-label="Knowledge Base navigation"><Link className="um-logo" to="/">Alchemize</Link><strong>Knowledge Base</strong><div><button onClick={() => unavailable("Help Center")}>Help Center</button><a href="#um-main">Documentation</a><Link to="/datatraining">Training</Link><button onClick={() => unavailable("Community")}>Community</button><Link to="/increaseproductivity">Blogs</Link></div></nav>
     </header>

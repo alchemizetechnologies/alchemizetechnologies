@@ -305,7 +305,7 @@ function BreezeAssistant() {
                 <li>Review assistant suggestions before using them.</li>
                 <li>Check plan and usage details with your team.</li>
               </ul>
-              <Link className="pa-button pa-button-primary" to="/service">Get a demo</Link>
+              <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
             </div>
           </div>
         </section>

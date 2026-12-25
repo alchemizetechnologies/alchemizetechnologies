@@ -90,7 +90,7 @@ const faqs = [
 function CTAButtons({ text = "Get a demo of agent hub" }) {
   return (
     <div className="ah-buttons">
-      <a className="ah-demo" href={"/agent"} target="_blank" rel="noopener noreferrer">{text}</a>
+      <a className="ah-demo" href="/demo" target="_blank" rel="noopener noreferrer">{text}</a>
     </div>
   );
 }

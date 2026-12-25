@@ -378,7 +378,7 @@ function ServiceHub() {
 
       <a
         className="demo-btn"
-        href={service}
+        href="/demo"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -387,7 +387,7 @@ function ServiceHub() {
 
       <a
         className="trial-btn"
-        href={service}
+        href="/14daytrial"
         target="_blank"
         rel="noopener noreferrer"
       >

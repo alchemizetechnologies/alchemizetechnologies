@@ -109,7 +109,7 @@ function CpqRevenueHub() {
                 to a clear proposal with less friction.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
                 <Link className="pa-button pa-button-secondary" to="/revenue">Start a 14-day free trial</Link>
               </div>
             </div>
@@ -332,7 +332,7 @@ function CpqRevenueHub() {
           <div className="pa-container">
             <h2>Have questions? Let’s talk about your quote process.</h2>
             <p>Connect your quoting workflow with the way your team manages deals and revenue.</p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

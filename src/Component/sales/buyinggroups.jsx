@@ -95,7 +95,7 @@ function BuyingGroups() {
                 opportunities forward.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
                 <a className="pa-button pa-button-secondary" href="#features">Explore buying groups</a>
               </div>
             </div>
@@ -247,7 +247,7 @@ function BuyingGroups() {
             <p className="pa-eyebrow">SALES HUB · BUYING GROUPS</p>
             <h2>Turn stakeholder context into coordinated action.</h2>
             <p>See how a complete buying-group view can help your sales team move complex opportunities forward.</p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

@@ -52,7 +52,7 @@ const demoSteps = [
 ];
 
 function DemoButton({ children = "Get a demo" }) {
-  return <Link className="kbb-btn kbb-primary" to="/service">{children}</Link>;
+  return <Link className="kbb-btn kbb-primary" to="/demo">{children}</Link>;
 }
 
 function Mockup({ step = 0 }) {

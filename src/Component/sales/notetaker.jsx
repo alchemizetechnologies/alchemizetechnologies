@@ -98,7 +98,7 @@ function Notetaker() {
                 <Link className="pa-button pa-button-primary" to="/sales">
                   Buy now for $7/mo
                 </Link>
-                <Link className="pa-button pa-button-secondary" to="/sales">
+                <Link className="pa-button pa-button-secondary" to="/demo">
                   Get a demo
                 </Link>
               </div>
@@ -304,7 +304,7 @@ function Notetaker() {
               See how conversation capture, preparation, and rep-reviewed
               follow-up can fit into your sales workflow.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

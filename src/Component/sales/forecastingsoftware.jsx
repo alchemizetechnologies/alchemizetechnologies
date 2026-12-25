@@ -967,7 +967,7 @@ export default function ForecastingSoftware() {
             <button
               type="button"
               className="fs-btn fs-btn-orange"
-              onClick={openDemo}
+              onClick={() => window.location.assign("/demo")}
             >
               Get a demo
             </button>
@@ -1019,7 +1019,7 @@ export default function ForecastingSoftware() {
               <button
                 type="button"
                 className="fs-btn fs-btn-orange fs-hero-btn"
-                onClick={openDemo}
+                onClick={() => window.location.assign("/demo")}
               >
                 Get a demo
               </button>
@@ -1477,7 +1477,7 @@ export default function ForecastingSoftware() {
             <button
               type="button"
               className="fs-btn fs-btn-orange"
-              onClick={openDemo}
+              onClick={() => window.location.assign("/demo")}
             >
               Get a demo
             </button>

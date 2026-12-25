@@ -92,8 +92,8 @@ export default function McpConnectors() {
             <input type="search" aria-label="Search the Knowledge Base (this article)" placeholder="Search the Knowledge Base" value={query} onChange={e => setQuery(e.target.value)} />
           </form>
           <Link to="/revenue">Go to my account</Link>
-          <Link className="mcp-kb-btn mcp-kb-outline" to="/sales">Get a demo</Link>
-          <Link className="mcp-kb-btn" to="/revenue">Get started free</Link>
+          <Link className="mcp-kb-btn mcp-kb-outline" to="/demo">Get a demo</Link>
+          <Link className="mcp-kb-btn" to="/signup">Get started free</Link>
         </div>
         <div className="mcp-kb-container mcp-kb-brandbar">
           <Link to="/knowledgebasebeta" className="mcp-kb-brand">Alchemize Technologies <span>Knowledge Base</span></Link>

@@ -609,7 +609,7 @@ export default function TaskMarketingBlog() {
             <button
               type="button"
               className="tmb-btn tmb-primary"
-              onClick={() => openDestination("Get started free")}
+              onClick={() => window.location.assign("/signup")}
             >
               Get started free
             </button>

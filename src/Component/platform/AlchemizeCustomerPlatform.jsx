@@ -59,8 +59,8 @@ const resources = [
 function ActionButtons() {
   return (
     <div className="hcp-buttons">
-      <a className="hcp-button-primary" href={"/"} target="_blank" rel="noopener noreferrer">Get a demo</a>
-      <a className="hcp-button-secondary" href={"/smartcrm"} target="_blank" rel="noopener noreferrer">Get started free</a>
+      <a className="hcp-button-primary" href="/demo" target="_blank" rel="noopener noreferrer">Get a demo</a>
+      <a className="hcp-button-secondary" href="/signup" target="_blank" rel="noopener noreferrer">Get started free</a>
     </div>
   );
 }

@@ -105,7 +105,7 @@ function BuyingIntent() {
             <a href="#pricing">Pricing</a>
             <a href="#resources">Resources</a>
           </nav>
-          <Link className="pa-nav-cta" to="/sales">Get a demo</Link>
+          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
         </header>
 
         <div className="bi-breadcrumb">
@@ -131,7 +131,7 @@ function BuyingIntent() {
                 <a className="pa-button pa-button-primary" href="#setup-guide">
                   Get started with Buyer Intent
                 </a>
-                <Link className="pa-button pa-button-secondary" to="/sales">
+                <Link className="pa-button pa-button-secondary" to="/demo">
                   Get a demo
                 </Link>
               </div>
@@ -374,7 +374,7 @@ function BuyingIntent() {
             <p className="bi-eyebrow">START WITH A CLEAR SIGNAL</p>
             <h2>Help your team focus on accounts with a reason to connect.</h2>
             <p>Explore Buyer Intent and related prospecting tools with Alchemize Technologies.</p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

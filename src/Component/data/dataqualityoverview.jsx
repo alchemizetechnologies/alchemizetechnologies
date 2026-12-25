@@ -116,8 +116,8 @@ export default function DataQualityOverview() {
   const open = (name) => setModal(name);
   const actions = (
     <div className="dqo-actions">
-      <button type="button" className="dqo-btn dqo-primary" onClick={() => open("Get a demo")}>Get a demo</button>
-      <button type="button" className="dqo-btn dqo-outline" onClick={() => open("Start 14-day free trial")}>Start 14-day free trial</button>
+      <button type="button" className="dqo-btn dqo-primary" onClick={() => window.location.assign("/demo")}>Get a demo</button>
+      <button type="button" className="dqo-btn dqo-outline" onClick={() => window.location.assign("/14daytrial")}>Start 14-day free trial</button>
     </div>
   );
 

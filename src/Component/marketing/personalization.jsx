@@ -118,10 +118,10 @@ function Personalization() {
                 improves results.
               </p>
               <div className="ca-actions">
-                <a className="ca-button ca-button-primary" href="#request-demo">
+                <a className="ca-button ca-button-primary" href="/demo">
                   Get a demo
                 </a>
-                <a className="ca-button ca-button-secondary" href="#request-demo">
+                <a className="ca-button ca-button-secondary" href="/14daytrial">
                   Start 14-day free trial
                 </a>
               </div>

@@ -145,8 +145,8 @@ function KnowledgeBaseSoftware() {
 
   const buttons = (
     <div className="kbs-actions">
-      <Link className="kbs-btn kbs-primary" to="/service">Get a demo</Link>
-      <Link className="kbs-btn kbs-secondary" to="/service">Start 14-day free trial</Link>
+      <Link className="kbs-btn kbs-primary" to="/demo">Get a demo</Link>
+      <Link className="kbs-btn kbs-secondary" to="/14daytrial">Start 14-day free trial</Link>
     </div>
   );
 

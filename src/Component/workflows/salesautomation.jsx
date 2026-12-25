@@ -181,7 +181,7 @@ function SalesAutomation() {
                 timely next step.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">
+                <Link className="pa-button pa-button-primary" to="/demo">
                   Get a demo
                 </Link>
                 <a className="pa-button pa-button-secondary" href="#workflow">
@@ -453,7 +453,7 @@ function SalesAutomation() {
               Explore sequences and workflows that can support your sales
               process.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">
+            <Link className="pa-button pa-button-primary" to="/demo">
               Get a demo
             </Link>
           </div>

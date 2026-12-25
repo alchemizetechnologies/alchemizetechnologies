@@ -66,7 +66,7 @@ function SmartCrm() {
 
   const buttons = (demo = "Get a demo", trial = "Get free CRM") => (
     <div className="smartcrm-buttons">
-      <a className="smartcrm-demo" href={smartCrm} target="_blank" rel="noopener noreferrer">{demo}</a>
+      <a className="smartcrm-demo" href="/demo" target="_blank" rel="noopener noreferrer">{demo}</a>
       <a className="smartcrm-trial" href={smartCrm} target="_blank" rel="noopener noreferrer">{trial}</a>
     </div>
   );

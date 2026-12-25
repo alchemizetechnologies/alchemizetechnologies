@@ -921,7 +921,7 @@ export default function BestSalesForecasting() {
             </div>
 
             <Link
-              to="/sales"
+              to="/signup"
               className="ugsf-btn ugsf-btn-orange"
             >
               Get started free

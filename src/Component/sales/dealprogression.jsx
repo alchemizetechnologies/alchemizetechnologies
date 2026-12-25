@@ -100,7 +100,7 @@ function DealProgression() {
                 another round of manual cleanup.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
                 <a className="pa-button pa-button-secondary" href="#features">Explore deal progression</a>
               </div>
             </div>
@@ -294,7 +294,7 @@ function DealProgression() {
               Explore how reviewed suggestions and connected deal context can
               reduce admin work and support better follow-through.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

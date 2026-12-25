@@ -476,7 +476,7 @@ export default function GuideSalesPipeline() {
           </div>
 
           <Link
-            to="/fullyintegratedsmartcrm"
+            to="/signup"
             className="gsp-btn"
           >
             Get started free

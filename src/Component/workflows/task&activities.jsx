@@ -237,7 +237,7 @@ export default function TaskActivities() {
     <button
       type="button"
       className="ta-btn ta-btn-primary"
-      onClick={() => unavailable("Get started free")}
+      onClick={() => window.location.assign("/signup")}
     >
       Get started free
     </button>
@@ -247,7 +247,7 @@ export default function TaskActivities() {
     <button
       type="button"
       className="ta-btn ta-btn-secondary"
-      onClick={() => unavailable("Get a demo")}
+      onClick={() => window.location.assign("/demo")}
     >
       Get a demo
     </button>

@@ -229,7 +229,7 @@ export default function ContactSales() {
 
             <a
               className="cs-btn"
-              href="#cs-demo"
+              href="/demo"
             >
               Get a demo
             </a>
@@ -265,7 +265,7 @@ export default function ContactSales() {
 
                 <a
                   className="cs-btn cs-btn-outline"
-                  href="#cs-demo"
+                  href="/demo"
                 >
                   Get a demo
                 </a>
@@ -450,9 +450,9 @@ export default function ContactSales() {
               </p>
 
               <button
-                type="submit"
+                type="button"
                 className="cs-btn"
-              >
+               onClick={() => window.location.assign("/demo")}>
                 Get a demo
               </button>
 

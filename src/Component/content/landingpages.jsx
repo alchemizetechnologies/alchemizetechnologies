@@ -44,7 +44,7 @@ const footer = [
 ];
 
 function StartButton() {
-  return <Link className="lpb-btn" to="/content">Get started free</Link>;
+  return <Link className="lpb-btn" to="/signup">Get started free</Link>;
 }
 
 function Preview({ image, alt, kind }) {

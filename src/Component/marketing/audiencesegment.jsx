@@ -178,10 +178,10 @@ function AudienceSegments() {
                 AI-assisted insights and personalization.
               </p>
               <div className="aud-actions">
-                <Link className="aud-button aud-button-primary" to="/marketing">
+                <Link className="aud-button aud-button-primary" to="/demo">
                   Get a demo
                 </Link>
-                <Link className="aud-button aud-button-secondary" to="/marketing">
+                <Link className="aud-button aud-button-secondary" to="/14daytrial">
                   Start 14-day free trial
                 </Link>
               </div>

@@ -305,16 +305,14 @@ export default function DataSharing() {
           </Link>
 
           <button
-            onClick={() => setDialog("Get a demo")}
+            onClick={() => window.location.assign("/demo")}
           >
             Get a demo
           </button>
 
           <button
             className="dsh-primary"
-            onClick={() =>
-              setDialog("Get started free")
-            }
+            onClick={() => window.location.assign("/signup")}
           >
             Get started free
           </button>

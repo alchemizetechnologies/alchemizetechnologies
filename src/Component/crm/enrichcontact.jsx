@@ -121,7 +121,7 @@ function EnrichContact() {
             <a href="#pricing">Pricing</a>
             <a href="#resources">Resources</a>
           </nav>
-          <Link className="pa-nav-cta" to="/sales">Get a demo</Link>
+          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
         </header>
 
         <div className="ec-breadcrumb">
@@ -147,7 +147,7 @@ function EnrichContact() {
                 <a className="pa-button pa-button-primary" href="#setup-guide">
                   Get started with enrichment
                 </a>
-                <Link className="pa-button pa-button-secondary" to="/sales">
+                <Link className="pa-button pa-button-secondary" to="/demo">
                   Get a demo
                 </Link>
               </div>
@@ -373,7 +373,7 @@ function EnrichContact() {
               Explore data enrichment and connected tools with Alchemize
               Technologies.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

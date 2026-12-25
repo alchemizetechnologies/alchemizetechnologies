@@ -291,14 +291,14 @@ function HelpDesk() {
             </a>
 
             <Link
-              to="/service"
+              to="/demo"
               className="hd-header-demo"
             >
               Get a demo
             </Link>
 
             <Link
-              to="/service"
+              to="/signup"
               className="hd-header-start"
             >
               Get started free

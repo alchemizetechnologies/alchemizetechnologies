@@ -2,8 +2,6 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-const signupUrl = "https://app.hubspot.com/signup";
-
 /* ================= IMAGE PATHS ================= */
 
 const images = { hero: "", overview: "", customize: "", personalize: "", support: "", liveChat: "", topBots: "", createBot: "" };
@@ -502,7 +500,7 @@ export default function ChatbotBuilder() {
           </nav>
 
           <a
-            href={signupUrl}
+            href="/signup"
             className="cb-btn cb-nav-btn"
           >
             Get started free
@@ -546,7 +544,7 @@ export default function ChatbotBuilder() {
               Qualify leads, book meetings, provide customer support, and scale your one-to-one conversations — all with chatbots.
             </p>
 
-            <a href={signupUrl} className="cb-btn">
+            <a href="/signup" className="cb-btn">
               Get started free
             </a>
 
@@ -609,7 +607,7 @@ export default function ChatbotBuilder() {
               <h2>{feature.title}</h2>
 
               {feature.description.split("\n\n").map((paragraph, i) => <p key={i}>{paragraph}</p>)}
-              {index === 0 && <a href={signupUrl} className="cb-btn">Get started free</a>}
+              {index === 0 && <a href="/signup" className="cb-btn">Get started free</a>}
             </div>
 
             <div className="cb-feature-media">
@@ -660,7 +658,7 @@ export default function ChatbotBuilder() {
         <div className="cb-container cb-center">
           <h2>Looking for enterprise features?</h2>
           <p>HubSpot’s customer platform offers enterprise software for marketing, sales, customer service, content management, and operations. Get premium versions of all our free features — and much more!</p>
-          <a className="cb-btn" href="https://www.hubspot.com/products/get-demo">Get a demo</a>
+          <a className="cb-btn" href="/demo">Get a demo</a>
         </div>
       </section>
 

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
 function Actions() {
-  return <div className="sr-actions"><Link className="sr-button" to="/service">Get started free</Link><Link className="sr-button sr-outline" to="/service">Get a demo</Link></div>;
+  return <div className="sr-actions"><Link className="sr-button" to="/signup">Get started free</Link><Link className="sr-button sr-outline" to="/demo">Get a demo</Link></div>;
 }
 function Visual({ title }) {
   return <figure className="sr-visual"><div className="sr-window"><div className="sr-window-bar"><i/><i/><i/></div><div className="sr-window-content"><div className="sr-window-side">Service Hub<br/><br/>Overview<br/>Tickets<br/>Contacts<br/>Reports</div><div className="sr-window-main"><strong>{title}</strong>{["Customer requests", "Team activity", "Support insights"].map((row,i)=><div className="sr-window-row" key={row}><span>{row}</span><b>{["Open","Assigned","Resolved"][i]}</b></div>)}<div className="sr-bars">{[0,1,2,3,4,5].map(i=><span key={i} />)}</div></div></div></div><figcaption>Illustrative preview · {title}</figcaption></figure>;

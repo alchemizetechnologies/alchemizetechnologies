@@ -116,7 +116,7 @@ function PersonalOutreach() {
             <a href="#pricing">Pricing</a>
             <a href="#resources">Resources</a>
           </nav>
-          <Link className="pa-nav-cta" to="/sales">Get a demo</Link>
+          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
         </header>
 
         <div className="po-breadcrumb">
@@ -143,7 +143,7 @@ function PersonalOutreach() {
                 <Link className="pa-button pa-button-primary" to="/prospecting-agent">
                   Explore Prospecting Agent
                 </Link>
-                <Link className="pa-button pa-button-secondary" to="/sales">
+                <Link className="pa-button pa-button-secondary" to="/demo">
                   Get a demo
                 </Link>
               </div>
@@ -374,7 +374,7 @@ function PersonalOutreach() {
               Explore how Prospecting Agent can help your team research
               accounts and prepare more relevant outreach.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

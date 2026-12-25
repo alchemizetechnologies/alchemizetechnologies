@@ -295,7 +295,7 @@ export default function SubscriptionBilling() {
 
       <Link
         className="sb-btn sb-outline"
-        to="/revenue#pricing"
+        to="/signup"
       >
         Get started free
       </Link>

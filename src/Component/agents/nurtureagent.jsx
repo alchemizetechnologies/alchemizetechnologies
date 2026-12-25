@@ -81,7 +81,7 @@ function NurtureAgent() {
                 converts it. All in Alchemize Technologies.
               </p>
               <div className="ca-actions">
-                <a className="ca-button ca-button-primary" href="#get-started">
+                <a className="ca-button ca-button-primary" href="/demo">
                   Get a demo of campaign, content and nurture agent
                 </a>
               </div>

@@ -554,7 +554,7 @@ export default function WhatDataSync() {
           <button
             type="button"
             className="wds-btn wds-outline"
-            onClick={() => unavailable("Get a demo")}
+            onClick={() => window.location.assign("/demo")}
           >
             Get a demo
           </button>
@@ -562,7 +562,7 @@ export default function WhatDataSync() {
           <button
             type="button"
             className="wds-btn wds-primary"
-            onClick={() => unavailable("Get started free")}
+            onClick={() => window.location.assign("/signup")}
           >
             Get started free
           </button>

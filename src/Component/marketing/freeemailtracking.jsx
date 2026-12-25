@@ -124,7 +124,7 @@ function FreeEmailTracking() {
                 Connect supported inbox tools with your sales workspace.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">
+                <Link className="pa-button pa-button-primary" to="/demo">
                   Get a demo
                 </Link>
                 <a className="pa-button pa-button-secondary" href="#features">
@@ -350,7 +350,7 @@ function FreeEmailTracking() {
               Bring email engagement into your sales workflow and make the
               next interaction more relevant.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">
+            <Link className="pa-button pa-button-primary" to="/demo">
               Get a demo
             </Link>
           </div>

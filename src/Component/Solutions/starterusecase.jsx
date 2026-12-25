@@ -26,7 +26,7 @@ function StarterFooter() {
 }
 
 function Actions({ single = false }) {
-  return <div className="stc-actions">{!single && <Link className="stc-btn" to="/smallbuisness">Get started free</Link>}<Link className={`stc-btn ${single ? "" : "stc-outline"}`} to="/smallbuisness">Learn about Alchemize Technologies Starter</Link></div>;
+  return <div className="stc-actions">{!single && <Link className="stc-btn" to="/signup">Get started free</Link>}<Link className={`stc-btn ${single ? "" : "stc-outline"}`} to="/smallbuisness">Learn about Alchemize Technologies Starter</Link></div>;
 }
 
 function Dashboard({ rows, hero = false }) {

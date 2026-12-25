@@ -97,10 +97,10 @@ function FormShortening() {
               to respond and for your team to follow up.
             </p>
             <div className="forms-actions">
-              <a className="forms-button forms-button-primary" href="#form-workflow">
+              <a className="forms-button forms-button-primary" href="/signup">
                 Get started free
               </a>
-              <Link className="forms-button forms-button-secondary" to="/marketing">
+              <Link className="forms-button forms-button-secondary" to="/demo">
                 Get a demo
               </Link>
             </div>

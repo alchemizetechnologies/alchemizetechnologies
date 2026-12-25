@@ -165,7 +165,7 @@ const GuideContactManagement = () => {
 
         <a
           className="cm-btn"
-          href="https://app.hubspot.com/signup-hubspot/crm"
+          href="/signup"
         >
           Get started free
         </a>

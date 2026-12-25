@@ -117,7 +117,7 @@ function CaptureQualifyLeads() {
             <a href="#pricing">Pricing</a>
             <a href="#resources">Resources</a>
           </nav>
-          <Link className="pa-nav-cta" to="/service">Get a demo</Link>
+          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
         </header>
 
         <div className="cq-breadcrumb">
@@ -143,7 +143,7 @@ function CaptureQualifyLeads() {
                 <a className="pa-button pa-button-primary" href="#setup-guide">
                   Get started with Customer Agent
                 </a>
-                <Link className="pa-button pa-button-secondary" to="/service">
+                <Link className="pa-button pa-button-secondary" to="/demo">
                   Get a demo
                 </Link>
               </div>
@@ -357,7 +357,7 @@ function CaptureQualifyLeads() {
               Explore how Customer Agent can support visitor questions and
               your team's lead qualification process.
             </p>
-            <Link className="pa-button pa-button-primary" to="/service">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

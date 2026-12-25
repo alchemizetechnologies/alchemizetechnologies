@@ -75,7 +75,7 @@ export default function DataStudio() {
     window.addEventListener("keydown", close);
     return () => window.removeEventListener("keydown", close);
   }, []);
-  const actions = <div className="dst-actions"><button className="dst-btn dst-primary" onClick={() => setModal("Get a demo")}>Get a demo</button><button className="dst-btn dst-outline" onClick={() => setModal("Start 14-day free trial")}>Start 14-day free trial</button></div>;
+  const actions = <div className="dst-actions"><button className="dst-btn dst-primary" onClick={() => window.location.assign("/demo")}>Get a demo</button><button className="dst-btn dst-outline" onClick={() => window.location.assign("/14daytrial")}>Start 14-day free trial</button></div>;
   return (
     <div className={`dst-page ${contrast ? "dst-contrast" : ""}`}>
       <a className="dst-skip" href="#dst-main">Skip to content</a>

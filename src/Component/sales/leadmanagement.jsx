@@ -161,7 +161,7 @@ function LeadManagement() {
                 opportunities and make more relevant connections.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">
+                <Link className="pa-button pa-button-primary" to="/demo">
                   Get a demo
                 </Link>
                 <a className="pa-button pa-button-secondary" href="#features">
@@ -353,7 +353,7 @@ function LeadManagement() {
               See how connected lead management and prospecting tools can
               support your sales team.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">
+            <Link className="pa-button pa-button-primary" to="/demo">
               Get a demo
             </Link>
           </div>

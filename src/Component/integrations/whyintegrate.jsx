@@ -21,7 +21,7 @@ export default function WhyIntegrate() {
             <button className="wyi-primary" type="submit">Continue</button>
             {notice && <p role="status" className="wyi-preview">{notice}</p>}
           </form>
-          <div className="wyi-demo"><h2>See how Alchemize Technologies can help you achieve your growth goals.</h2><button className="wyi-link" onClick={() => setDialog("Get a demo")}>Get a demo</button></div>
+          <div className="wyi-demo"><h2>See how Alchemize Technologies can help you achieve your growth goals.</h2><button className="wyi-link" onClick={() => window.location.assign("/demo")}>Get a demo</button></div>
           <Link className="wyi-back" to="/cloudstoragedata">← Back to Cloud Data Storage Integrations</Link>
         </section>
       </main>

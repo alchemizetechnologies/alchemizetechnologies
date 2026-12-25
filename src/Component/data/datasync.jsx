@@ -248,7 +248,7 @@ export default function DataSync() {
     <button
       type="button"
       className="ds-btn ds-primary"
-      onClick={() => unavailable("Get started free")}
+      onClick={() => window.location.assign("/signup")}
     >
       Get started free
     </button>

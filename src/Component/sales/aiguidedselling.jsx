@@ -164,7 +164,7 @@ function AIGuidedSelling() {
                 spend more time on meaningful customer conversations.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
                 <a className="pa-button pa-button-secondary" href="#features">Explore guided selling</a>
               </div>
             </div>
@@ -323,7 +323,7 @@ function AIGuidedSelling() {
               See how connected guidance can help your reps prioritize work,
               prepare for conversations, and follow through with confidence.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

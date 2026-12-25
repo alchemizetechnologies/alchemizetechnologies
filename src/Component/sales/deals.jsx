@@ -278,7 +278,7 @@ export default function Deals() {
     <button
       type="button"
       className="dl-btn"
-      onClick={() => unavailable("Get started free")}
+      onClick={() => window.location.assign("/signup")}
     >
       Get started free
     </button>

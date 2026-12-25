@@ -123,7 +123,7 @@ export function CustomerPortalArticle() {
       <div className="scp-wrap scp-topbar">
         <div className="scp-language"><button type="button" onClick={() => setLanguage(v => !v)} aria-expanded={language}>◎ English : Select a language ▾</button>{language && <div className="scp-language-menu">English ✓</div>}</div>
         <form className="scp-top-search" onSubmit={e => { e.preventDefault(); search.current?.focus(); search.current?.scrollIntoView({ block: "center" }); }}><input aria-label="Search the Knowledge Base" placeholder="Search the Knowledge Base" value={query} onChange={e => setQuery(e.target.value)} /><button type="submit" aria-label="Find in this article">⌕</button></form>
-        <div className="scp-top-actions"><Link to="/">Go to my account</Link><Link className="scp-button scp-outline" to="/service">Get a demo</Link><Link className="scp-button" to="/service">Get started free</Link></div>
+        <div className="scp-top-actions"><Link to="/">Go to my account</Link><Link className="scp-button scp-outline" to="/demo">Get a demo</Link><Link className="scp-button" to="/signup">Get started free</Link></div>
       </div>
       <div className="scp-wrap scp-nav"><Link to="/knowledgebasesoftware" className="scp-logo">Alchemize Technologies <span>Knowledge Base</span></Link><nav aria-label="Knowledge Base navigation"><Link to="/knowledgebasesoftware">Help Center</Link><Link to="/knowledgebasearticles">Documentation ▾</Link><Link to="/academy-course">Training</Link><Link to="/service">Community</Link><Link to="/marketing">Blogs</Link></nav></div>
     </header>

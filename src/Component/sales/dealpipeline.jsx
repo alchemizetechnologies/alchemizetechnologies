@@ -221,7 +221,7 @@ function DealPipeline() {
 
                 <Link
                   className="pa-button pa-button-primary"
-                  to="/sales"
+                  to="/demo"
                 >
                   Get a demo
                 </Link>
@@ -650,7 +650,7 @@ function DealPipeline() {
 
               <Link
                 className="pa-button pa-button-primary"
-                to="/sales"
+                to="/demo"
               >
                 Get a demo
               </Link>

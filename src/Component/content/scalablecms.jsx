@@ -99,8 +99,8 @@ export default function ScalableCMS() {
 
   const buttons = (
     <div className="scm-actions">
-      <Link className="scm-btn scm-primary" to="/content">Get started free</Link>
-      <Link className="scm-btn scm-outline" to="/content">Get a demo</Link>
+      <Link className="scm-btn scm-primary" to="/signup">Get started free</Link>
+      <Link className="scm-btn scm-outline" to="/demo">Get a demo</Link>
     </div>
   );
 

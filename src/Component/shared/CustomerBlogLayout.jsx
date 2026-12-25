@@ -367,7 +367,7 @@ export default function CustomerBlogLayout({
               )}
             </div>
 
-            <Link className="cbl-primary-btn" to="/marketing">
+            <Link className="cbl-primary-btn" to="/signup">
               Get started free
             </Link>
           </nav>

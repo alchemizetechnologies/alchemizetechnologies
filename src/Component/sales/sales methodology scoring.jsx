@@ -197,7 +197,7 @@ export default function SalesMethodologyScoring() {
                   />
                 </div>
 
-                <button className="sms-primary" type="submit">
+                <button className="sms-primary" type="button" onClick={() => window.location.assign("/signup")}>
                   Get started free →
                 </button>
               </form>

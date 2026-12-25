@@ -94,7 +94,7 @@ function DealPlans() {
                 owners, and target dates—all in the context of the deal.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
                 <a className="pa-button pa-button-secondary" href="#plan-features">Explore deal plans</a>
               </div>
             </div>
@@ -291,7 +291,7 @@ function DealPlans() {
               Explore how templates, clear ownership, and buyer visibility can
               support a more coordinated path to close.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

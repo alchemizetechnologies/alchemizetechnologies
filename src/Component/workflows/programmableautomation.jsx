@@ -252,7 +252,7 @@ export function PaHeader({ contrast, setContrast }) {
           <Link to="/programmableautomation">Resources</Link>
         </div>
 
-        <Link to="/data" className="pa-btn">
+        <Link to="/demo" className="pa-btn">
           Start free or get a demo
         </Link>
       </nav>

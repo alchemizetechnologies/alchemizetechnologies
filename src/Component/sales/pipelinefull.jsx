@@ -483,7 +483,7 @@ export default function PipelineFull() {
           </div>
 
           <Link
-            to="/fullyintegratedsmartcrm"
+            to="/signup"
             className="pf-btn"
           >
             Get started free

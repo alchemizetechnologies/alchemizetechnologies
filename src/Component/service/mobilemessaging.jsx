@@ -85,10 +85,10 @@ function MobileMessaging() {
                 relevant messages to your customers.
               </p>
               <div className="ca-actions">
-                <a className="ca-button ca-button-primary" href="#get-started">
+                <a className="ca-button ca-button-primary" href="/demo">
                   Get a demo
                 </a>
-                <a className="ca-button ca-button-secondary" href="#get-started">
+                <a className="ca-button ca-button-secondary" href="/14daytrial">
                   Start 14-day free trial
                 </a>
               </div>

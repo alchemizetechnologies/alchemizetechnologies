@@ -181,7 +181,9 @@ import BestELPEx from "./Component/marketing/bestelpex.jsx";
 import ContentAgent from "./Component/agents/contentagent.jsx";
 import Ads from "./Component/marketing/ads";
 import FormShortening from "./Component/marketing/formshortening";
-import SocialMediaManagement from "./Component/marketing/socialmediamanagement";
+import SocialMediaManagement from "./Component/Social Media/socialmediamanagement";
+const ConnectAccount = lazy(() => import("./Component/Social Media/connectaccount.jsx"));
+const AIContentStudio = lazy(() => import("./Component/Social Media/aicontentstudio.jsx"));
 
 import DataHub from "./Component/platform/DataHub";
 import Automation from "./Component/workflows/automation.jsx";
@@ -537,6 +539,7 @@ const Pathfinder = lazy(() =>
 );
 const DemoPage = lazy(() => import("./Component/demostartfree/demo.jsx"));
 const StartFreePage = lazy(() => import("./Component/demostartfree/startfree.jsx"));
+const Trial14Page = lazy(() => import("./Component/demostartfree/14daytrial.jsx"));
 
 /* ================= MAIN APP ================= */
 
@@ -573,6 +576,7 @@ function App() {
         <Routes>
           <Route path="/demo" element={<DemoPage />} />
           <Route path="/signup" element={<StartFreePage />} />
+          <Route path="/14daytrial" element={<Trial14Page />} />
           <Route path="/contact-sales" element={<ContactSales />} />
           <Route path="/contact" element={<ContactSales />} />
           <Route element={<AppLayout />}>
@@ -817,6 +821,9 @@ function App() {
             path="/social-media-management"
             element={<SocialMediaManagement />}
           />
+
+          <Route path="/connect-account" element={<ConnectAccount />} />
+          <Route path="/ai-content-studio" element={<AIContentStudio />} />
 
           <Route
             path="/nurture-agent"

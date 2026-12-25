@@ -42,7 +42,7 @@ function Actions({ learn = false }) {
     <Link to={learn ? "/automatedcustomerservice" : "/service"} className="svc-btn svc-primary">
       {learn ? "Learn more" : "Get a demo"}
     </Link>
-    <Link to="/service" className="svc-btn svc-secondary">Get started free</Link>
+    <Link to="/signup" className="svc-btn svc-secondary">Get started free</Link>
   </div>;
 }
 

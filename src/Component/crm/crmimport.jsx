@@ -136,14 +136,14 @@ export default function CrmImport() {
     <div className="crmi-actions">
       <button
         className="crmi-btn"
-        onClick={() => action("Get started free")}
+        onClick={() => window.location.assign("/signup")}
       >
         Get started free
       </button>
 
       <button
         className="crmi-btn crmi-outline"
-        onClick={() => action("Get a demo")}
+        onClick={() => window.location.assign("/demo")}
       >
         Get a demo
       </button>

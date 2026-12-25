@@ -104,7 +104,7 @@ function CustomerAgent() {
                 context when a person should step in.
               </p>
               <div className="ca-actions">
-                <Link className="pa-button pa-button-primary" to="/service">
+                <Link className="pa-button pa-button-primary" to="/demo">
                   Get a demo
                 </Link>
                 <a className="pa-button pa-button-secondary" href="#channels">
@@ -275,7 +275,7 @@ function CustomerAgent() {
                 <li>Review any applicable usage and account requirements.</li>
                 <li>Start with a focused workflow and evaluate it with your team.</li>
               </ul>
-              <Link className="pa-button pa-button-primary" to="/service">Get a demo</Link>
+              <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
             </div>
           </div>
         </section>
@@ -325,7 +325,7 @@ function CustomerAgent() {
               Explore a Customer Agent setup that fits your channels, guidance,
               and support workflow.
             </p>
-            <Link className="pa-button pa-button-primary" to="/service">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

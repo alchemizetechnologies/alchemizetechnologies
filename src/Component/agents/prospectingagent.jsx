@@ -118,7 +118,7 @@ function ProspectingAgent() {
             <a href="#pricing">Pricing</a>
             <a href="#resources">Resources</a>
           </nav>
-          <Link className="pa-nav-cta" to="/sales">Get a demo</Link>
+          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
         </header>
 
         <div className="pa-breadcrumb">
@@ -140,7 +140,7 @@ function ProspectingAgent() {
                 more time having useful conversations.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">
+                <Link className="pa-button pa-button-primary" to="/demo">
                   Get a demo
                 </Link>
                 <a className="pa-button pa-button-secondary" href="#workflow">
@@ -269,7 +269,7 @@ function ProspectingAgent() {
                 <li>Review and personalize draft messages.</li>
                 <li>Discuss plans and usage with our team.</li>
               </ul>
-              <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+              <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
             </div>
           </div>
         </section>
@@ -385,7 +385,7 @@ function ProspectingAgent() {
               Explore how account research and personalized outreach can fit
               into your team's sales workflow.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

@@ -94,7 +94,7 @@ function MarketingVisual({ title, rows, type = "workflow" }) {
 function ActionButtons({ learn = false }) {
   return <div className="am-actions">
     <Link className="am-btn am-primary" to="/marketing">{learn ? "Learn more" : "Get a demo"}</Link>
-    <Link className="am-btn am-secondary" to="/marketing">Get started free</Link>
+    <Link className="am-btn am-secondary" to="/signup">Get started free</Link>
   </div>;
 }
 

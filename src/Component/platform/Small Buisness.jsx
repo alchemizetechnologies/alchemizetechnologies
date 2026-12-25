@@ -82,7 +82,7 @@ function ActionButtons({ buyLabel = "Buy now and save on Alchemize Technologies 
   return (
     <div className="sb-buttons">
       <a className="sb-button-primary" href={"/"} target="_blank" rel="noopener noreferrer">{buyLabel}</a>
-      <a className="sb-button-secondary" href={"/smartcrm"} target="_blank" rel="noopener noreferrer">Get started free with Alchemize Technologies</a>
+      <a className="sb-button-secondary" href="/signup" target="_blank" rel="noopener noreferrer">Get started free with Alchemize Technologies</a>
     </div>
   );
 }

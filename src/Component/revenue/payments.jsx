@@ -128,7 +128,7 @@ export default function Payments() {
   const actions = () => (
     <div className="pay-actions">
       <button className="pay-btn" type="button" onClick={account}>Set up payments</button>
-      <Link className="pay-btn pay-outline" to="/revenue#pricing">Get started free</Link>
+      <Link className="pay-btn pay-outline" to="/signup">Get started free</Link>
     </div>
   );
   const enlarge = (type) => (

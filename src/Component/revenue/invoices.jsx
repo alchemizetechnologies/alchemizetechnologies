@@ -29,8 +29,8 @@ function Invoices() {
               <h1>Free invoices with Alchemize Technologies' customer platform</h1>
               <p>Create, send, and track professional invoices while keeping customer, deal, payment, and revenue information in one place.</p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/revenue">Get started free</Link>
-                <Link className="pa-button pa-button-secondary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/signup">Get started free</Link>
+                <Link className="pa-button pa-button-secondary" to="/demo">Get a demo</Link>
               </div>
             </div>
             <div className="invoices-hero-visual" aria-label="Invoice preview">

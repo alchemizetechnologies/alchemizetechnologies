@@ -723,7 +723,7 @@ export default function AeoResourceLayout({
 
           <Link
             className="aeor-button"
-            to="/aeo#pricing"
+            to="/signup"
           >
             Get started free
           </Link>

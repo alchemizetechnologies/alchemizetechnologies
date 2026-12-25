@@ -89,15 +89,15 @@ function Automation() {
         <nav className="auto-nav auto-container" aria-label="Main navigation">
           <Link className="auto-logo" to="/">Alchemize Technologies</Link>
           <div className="auto-nav-links"><Link to="/customerplatform">About</Link><Link to="/data">Products</Link><Link to="/smallbuisness">Solutions</Link><Link to="/data">Pricing</Link><a href="#automation-resources">Resources</a></div>
-          <a className="auto-btn auto-outline" href="#automation-contact">Get a demo</a>
-          <Link className="auto-btn" to="/data">Start 14-day free trial</Link>
+          <a className="auto-btn auto-outline" href="/demo">Get a demo</a>
+          <Link className="auto-btn" to="/14daytrial">Start 14-day free trial</Link>
         </nav>
       </header>
       <main id="automation-main">
         <div className="auto-container auto-breadcrumb"><Link to="/data">Data Hub</Link><span>›</span><span>Programmable Automation</span></div>
         <section className="auto-hero">
           <div className="auto-container auto-two-col">
-            <div><span className="auto-eyebrow">Custom Code Setup</span><h1>Programmable Automation</h1><p>Automate any business process with custom code that connects your data and systems, keeping your team efficient and delivering better customer experiences.</p><div className="auto-actions"><a className="auto-btn" href="#automation-contact">Get a demo</a><Link className="auto-btn auto-outline" to="/data">Start 14-day free trial</Link></div></div>
+            <div><span className="auto-eyebrow">Custom Code Setup</span><h1>Programmable Automation</h1><p>Automate any business process with custom code that connects your data and systems, keeping your team efficient and delivering better customer experiences.</p><div className="auto-actions"><a className="auto-btn" href="/demo">Get a demo</a><Link className="auto-btn auto-outline" to="/14daytrial">Start 14-day free trial</Link></div></div>
             <Preview type="code" />
           </div>
         </section>

@@ -554,7 +554,7 @@ export default function ConversationIntelligence() {
 
           </div>
 
-          <Link className="ci-cta" to={signup}>
+          <Link className="ci-cta" to="/demo">
             Get a demo
           </Link>
 
@@ -590,7 +590,7 @@ export default function ConversationIntelligence() {
               from customer calls.
             </p>
 
-            <Link className="ci-cta" to={signup}>
+            <Link className="ci-cta" to="/demo">
               Get a demo
             </Link>
 

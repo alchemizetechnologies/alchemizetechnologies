@@ -158,7 +158,7 @@ function CallTracking() {
                 details they need remain easy to find.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
                 <a className="pa-button pa-button-secondary" href="#features">Explore call tracking</a>
               </div>
             </div>
@@ -326,7 +326,7 @@ function CallTracking() {
               See how connected calling and customer context can help your
               team manage conversations and follow-up.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

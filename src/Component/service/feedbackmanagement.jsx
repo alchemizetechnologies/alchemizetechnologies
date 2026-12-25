@@ -73,7 +73,7 @@ export default function FeedbackManagement() {
     return () => window.removeEventListener("resize", resize);
   }, []);
   const max = popular.length - visible;
-  const buttons = <div className="fbm-buttons"><Link className="fbm-primary" to="/service">Get a demo</Link><Link className="fbm-secondary" to="/service">Start 14-day free trial</Link></div>;
+  const buttons = <div className="fbm-buttons"><Link className="fbm-primary" to="/demo">Get a demo</Link><Link className="fbm-secondary" to="/14daytrial">Start 14-day free trial</Link></div>;
   const feature = (item, i) => (
     <article key={item.title} className={`fbm-feature ${i === 1 ? "fbm-reverse" : ""}`}>
       <div className={`fbm-feature-image fbm-image-${i + 1}`}>{/* Add screenshot here */}</div>

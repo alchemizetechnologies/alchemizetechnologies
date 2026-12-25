@@ -4,8 +4,8 @@ import LeadFooter from "./leadfooter.jsx";
 
 function Actions() {
   return <div className="su-actions">
-    <Link className="su-button su-primary" to="/sales">Get a demo</Link>
-    <Link className="su-button su-secondary" to="/sales">Get started free</Link>
+    <Link className="su-button su-primary" to="/demo">Get a demo</Link>
+    <Link className="su-button su-secondary" to="/signup">Get started free</Link>
   </div>;
 }
 

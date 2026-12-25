@@ -32,8 +32,8 @@ function PaymentLinks() {
                 clicks. No coding or website required.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/revenue">Get started free</Link>
-                <Link className="pa-button pa-button-secondary" to="/sales">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/signup">Get started free</Link>
+                <Link className="pa-button pa-button-secondary" to="/demo">Get a demo</Link>
               </div>
             </div>
             <div className="invoices-hero-visual payment-links-preview" aria-label="Payment link checkout preview">

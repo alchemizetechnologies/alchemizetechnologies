@@ -113,7 +113,7 @@ export default function TechnicalConsultant() {
         </nav>
 
         <a
-          href="https://www.hubspot.com/contact-sales"
+          href="/demo"
           className="cim-btn"
         >
           Start free or get a demo

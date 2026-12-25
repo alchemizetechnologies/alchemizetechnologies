@@ -719,7 +719,7 @@ export default function SalesReportingDashboard() {
 
             </div>
 
-            <Link to="/sales" className="srd-btn">
+            <Link to="/signup" className="srd-btn">
               Get started free
             </Link>
 

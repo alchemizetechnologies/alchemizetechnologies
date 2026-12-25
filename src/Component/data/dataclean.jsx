@@ -195,9 +195,7 @@ export default function DataClean() {
             <button
               type="button"
               className="dc-link"
-              onClick={() =>
-                setDialog("Get a demo")
-              }
+              onClick={() => window.location.assign("/demo")}
             >
 
               Get a demo

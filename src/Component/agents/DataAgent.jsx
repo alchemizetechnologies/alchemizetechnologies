@@ -123,7 +123,7 @@ function DataAgent() {
             <a href="#pricing">Pricing</a>
             <a href="#resources">Resources</a>
           </nav>
-          <Link className="pa-nav-cta" to="/agent">Get a demo</Link>
+          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
         </header>
 
         <div className="da-breadcrumb">
@@ -145,7 +145,7 @@ function DataAgent() {
                 useful signals, and prepare for the next conversation.
               </p>
               <div className="da-actions">
-                <Link className="pa-button pa-button-primary" to="/agent">Get a demo</Link>
+                <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
                 <a className="pa-button pa-button-secondary" href="#how-it-works">See how it works</a>
               </div>
             </div>
@@ -374,7 +374,7 @@ function DataAgent() {
               Explore Data Agent and connected tools for researching accounts
               and preparing customer conversations.
             </p>
-            <Link className="pa-button pa-button-primary" to="/agent">Get a demo</Link>
+            <Link className="pa-button pa-button-primary" to="/demo">Get a demo</Link>
           </div>
         </section>
       </main>

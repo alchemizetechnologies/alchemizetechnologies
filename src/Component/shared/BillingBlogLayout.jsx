@@ -74,7 +74,7 @@ export default function BillingBlogLayout({ article }) {
           <Link className="bb-logo" to="/">Alchemize Technologies</Link>
           <div className="bb-navlinks"><Link to="/service">Blogs</Link><a href="#bb-article">Topics</a><a href="#bb-related">Insights</a><Link to="/revenue">Products</Link></div>
           <form className="bb-search" onSubmit={submitSearch}><input aria-label="Search Alchemize Technologies blog" placeholder="Search Alchemize Technologies' blog" value={search} onChange={(e) => setSearch(e.target.value)}/><button aria-label="Search article" type="submit">⌕</button></form>
-          <Link className="bb-button" to="/revenue#pricing">Get started free</Link>
+          <Link className="bb-button" to="/signup">Get started free</Link>
         </nav>
       </header>
       <main id="bb-main" className="bb-container">

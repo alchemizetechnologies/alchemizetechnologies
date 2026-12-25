@@ -534,7 +534,7 @@ export default function EmailTemplates() {
           </nav>
 
           <a
-            href={signupUrl}
+            href="/signup"
             className="et-btn et-nav-btn"
           >
             Get started free
@@ -575,7 +575,7 @@ export default function EmailTemplates() {
               Use AI-powered, shareable, and customizable email templates that are proven to help your team close deals.
             </p>
 
-            <a href={signupUrl} className="et-btn">
+            <a href="/signup" className="et-btn">
               Get started free
             </a>
 
@@ -698,7 +698,7 @@ export default function EmailTemplates() {
         <div className="et-container et-center">
           <h2>Looking for enterprise features?</h2>
           <p>HubSpot’s customer platform offers enterprise software for marketing, sales, customer service, content management, and operations. Get premium versions of all our free features — and much more!</p>
-          <a className="et-btn" href="https://www.hubspot.com/products/get-demo">Get a demo</a>
+          <a className="et-btn" href="/demo">Get a demo</a>
         </div>
       </section>
 

@@ -560,7 +560,7 @@ export default function AIContentWriter() {
           </nav>
 
           <a
-            href={signupUrl}
+            href="/signup"
             className="aiw-btn aiw-nav-btn"
           >
             Get started free
@@ -606,7 +606,7 @@ export default function AIContentWriter() {
               across the HubSpot customer platform.
             </p>
 
-            <a href={signupUrl} className="aiw-btn">
+            <a href="/signup" className="aiw-btn">
               Get started free
             </a>
 

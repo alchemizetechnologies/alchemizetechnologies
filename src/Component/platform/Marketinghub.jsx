@@ -340,7 +340,7 @@ function MarketingHub() {
 
       <a
         className="demo-btn"
-        href={marketing}
+        href="/demo"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -349,7 +349,7 @@ function MarketingHub() {
 
       <a
         className="trial-btn"
-        href={marketing}
+        href="/14daytrial"
         target="_blank"
         rel="noopener noreferrer"
       >

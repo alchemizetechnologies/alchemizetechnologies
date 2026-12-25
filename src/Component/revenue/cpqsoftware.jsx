@@ -261,14 +261,14 @@ function CTAButtons() {
   return (
     <div className="cpqs-actions">
       <a
-        href="#cpqs-contact"
+        href="/demo"
         className="cpqs-btn"
       >
         Get a demo
       </a>
 
       <Link
-        to="/revenue"
+        to="/14daytrial"
         className="cpqs-btn cpqs-outline"
       >
         Start 14-day free trial

@@ -265,7 +265,7 @@ function DataHub() {
     <div className="marketing-buttons">
       <a
         className="demo-btn"
-        href={data}
+        href="/demo"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -274,7 +274,7 @@ function DataHub() {
 
       <a
         className="trial-btn"
-        href={data}
+        href="/14daytrial"
         target="_blank"
         rel="noopener noreferrer"
       >

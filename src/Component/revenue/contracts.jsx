@@ -134,14 +134,14 @@ export default function Contracts() {
 
           <Link
             className="ct-outline"
-            to="/revenue"
+            to="/demo"
           >
             Get a demo
           </Link>
 
           <Link
             className="ct-button"
-            to="/revenue"
+            to="/signup"
           >
             Get started free
           </Link>

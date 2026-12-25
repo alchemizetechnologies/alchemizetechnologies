@@ -70,7 +70,7 @@ export default function VideoMarketing() {
     return () => window.removeEventListener("keydown", close);
   }, []);
 
-  const actions = <div className="vm-actions"><Link className="vm-btn vm-primary" to="/content">Get a demo</Link><Link className="vm-btn vm-outline" to="/content">Get started free</Link></div>;
+  const actions = <div className="vm-actions"><Link className="vm-btn vm-primary" to="/demo">Get a demo</Link><Link className="vm-btn vm-outline" to="/signup">Get started free</Link></div>;
 
   return (
     <div className={`vm-page ${contrast ? "vm-contrast" : ""}`}>

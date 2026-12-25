@@ -300,7 +300,7 @@ function ContentHub() {
 
       <a
         className="demo-btn"
-        href={content}
+        href="/demo"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -309,7 +309,7 @@ function ContentHub() {
 
       <a
         className="trial-btn"
-        href={content}
+        href="/14daytrial"
         target="_blank"
         rel="noopener noreferrer"
       >

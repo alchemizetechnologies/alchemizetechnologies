@@ -130,7 +130,7 @@ function FreeMeetingScheduler() {
                 connected sales workflow.
               </p>
               <div className="pa-actions">
-                <Link className="pa-button pa-button-primary" to="/sales">
+                <Link className="pa-button pa-button-primary" to="/demo">
                   Get a demo
                 </Link>
                 <a className="pa-button pa-button-secondary" href="#how-it-works">
@@ -413,7 +413,7 @@ function FreeMeetingScheduler() {
               Explore booking links, calendar connections, and meeting
               workflows for your sales team.
             </p>
-            <Link className="pa-button pa-button-primary" to="/sales">
+            <Link className="pa-button pa-button-primary" to="/demo">
               Get a demo
             </Link>
           </div>

@@ -137,7 +137,7 @@ function QuoteSoftware() {
               <div className="pa-actions">
                 <Link
                   className="pa-button pa-button-primary"
-                  to="/sales"
+                  to="/demo"
                 >
                   Get a demo
                 </Link>
@@ -686,7 +686,7 @@ function QuoteSoftware() {
 
             <Link
               className="pa-button pa-button-primary"
-              to="/sales"
+              to="/demo"
             >
               Get a demo
             </Link>

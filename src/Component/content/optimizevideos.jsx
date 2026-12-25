@@ -228,7 +228,7 @@ export default function OptimizeVideos() {
             <input type="search" aria-label="Search blog" placeholder={`Search ${brand}’ blog`} value={query} onChange={e => setQuery(e.target.value)} />
             {query.trim() && <div className="vab-results">{matches.length ? matches.map(a => <Link key={a.route} to={a.route} onClick={() => setQuery("")}>{a.title}</Link>) : <p>No matching articles.</p>}</div>}
           </div>
-          <button className="vab-button" onClick={() => setModal("signup")}>Get started free</button>
+          <button className="vab-button" onClick={() => window.location.assign("/signup")}>Get started free</button>
         </nav>
       </header>
 

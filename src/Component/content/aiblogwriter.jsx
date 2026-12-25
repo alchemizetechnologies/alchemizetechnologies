@@ -42,7 +42,7 @@ const footer = [
 
 
 function Buttons() {
-  return <div className="abw-actions"><Link className="abw-btn" to="/content">Get a demo</Link><Link className="abw-btn abw-outline" to="/content">Get started free</Link></div>;
+  return <div className="abw-actions"><Link className="abw-btn" to="/demo">Get a demo</Link><Link className="abw-btn abw-outline" to="/signup">Get started free</Link></div>;
 }
 
 function Preview({ image, alt, kind }) {

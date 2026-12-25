@@ -389,7 +389,7 @@ function SalesHub() {
 
       <a
         className="demo-btn"
-        href={sales}
+        href="/demo"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -398,7 +398,7 @@ function SalesHub() {
 
       <a
         className="trial-btn"
-        href={sales}
+        href="/14daytrial"
         target="_blank"
         rel="noopener noreferrer"
       >

@@ -265,14 +265,14 @@ function DeskWorkspace() {
 
             <div className="dw-button-group">
               <a
-                href="https://www.hubspot.com/products/service"
+                href="/signup"
                 className="dw-btn dw-btn-primary"
               >
                 Get started free
               </a>
 
               <a
-                href="https://www.hubspot.com/demo"
+                href="/demo"
                 className="dw-btn dw-btn-outline"
               >
                 Get a demo
@@ -399,7 +399,7 @@ function DeskWorkspace() {
             </p>
 
             <a
-              href="https://www.hubspot.com/demo"
+              href="/demo"
               className="dw-btn dw-btn-primary"
             >
               Get a demo
