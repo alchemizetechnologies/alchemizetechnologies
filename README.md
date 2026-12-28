@@ -1,5 +1,21 @@
 # React + Vite
 
+## Run with Docker
+
+Build the image and start the app from the project root:
+
+```sh
+docker compose up --build -d
+```
+
+Open [http://localhost:5173](http://localhost:5173). To stop the app, run:
+
+```sh
+docker compose down
+```
+
+To follow the container logs, run `docker compose logs -f web`.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

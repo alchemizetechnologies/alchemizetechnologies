@@ -184,6 +184,13 @@ import FormShortening from "./Component/marketing/formshortening";
 import SocialMediaManagement from "./Component/Social Media/socialmediamanagement";
 const ConnectAccount = lazy(() => import("./Component/Social Media/connectaccount.jsx"));
 const AIContentStudio = lazy(() => import("./Component/Social Media/aicontentstudio.jsx"));
+const ContentCalendar = lazy(() => import("./Component/Social Media/contentcalendar.jsx"));
+const ContentPublishing = lazy(() => import("./Component/Social Media/contentpublishing.jsx"));
+const CampaignManager = lazy(() => import("./Component/Social Media/campaignmanager.jsx"));
+const AIOptimization = lazy(() => import("./Component/Social Media/aioptimization.jsx"));
+const LeadCapture = lazy(() => import("./Component/Social Media/leadcapture.jsx"));
+const SocialMonitoring = lazy(() => import("./Component/Social Media/socialmonitoring.jsx"));
+const SocialAnalytics = lazy(() => import("./Component/Social Media/analytics.jsx"));
 
 import DataHub from "./Component/platform/DataHub";
 import Automation from "./Component/workflows/automation.jsx";
@@ -824,6 +831,13 @@ function App() {
 
           <Route path="/connect-account" element={<ConnectAccount />} />
           <Route path="/ai-content-studio" element={<AIContentStudio />} />
+          <Route path="/content-calendar" element={<ContentCalendar />} />
+          <Route path="/content-publishing" element={<ContentPublishing />} />
+          <Route path="/campaign-manager" element={<CampaignManager />} />
+          <Route path="/ai-optimization" element={<AIOptimization />} />
+          <Route path="/lead-capture" element={<LeadCapture />} />
+          <Route path="/social-monitoring" element={<SocialMonitoring />} />
+          <Route path="/analytics" element={<SocialAnalytics />} />
 
           <Route
             path="/nurture-agent"

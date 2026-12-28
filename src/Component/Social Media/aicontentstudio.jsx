@@ -535,10 +535,6 @@ export default function AIContentStudio() {
 
                 <h3>{tool.title}</h3>
                 <p>{tool.description}</p>
-
-                <a href="#aics-studio" className="aics-text-link">
-                  Explore preview →
-                </a>
               </article>
             ))}
           </div>
@@ -856,16 +852,6 @@ export default function AIContentStudio() {
               <li>Brand colors and creative preferences</li>
             </ul>
 
-            <a
-              href="#aics-studio"
-              className="aics-btn aics-btn-primary"
-              onClick={() => {
-                setContentType("Image");
-                setPreview(null);
-              }}
-            >
-              Explore Image Studio →
-            </a>
           </div>
 
           <div className="aics-image-showcase">
@@ -1033,7 +1019,6 @@ export default function AIContentStudio() {
                 <span>✦</span>
                 <strong>Describe Your Idea</strong>
                 <small>Turn imagination into creativity</small>
-                <a href="#aics-studio">Explore AI demo →</a>
               </div>
 
               <ul className="aics-check-list">
@@ -1406,9 +1391,6 @@ export default function AIContentStudio() {
               Start Creating →
             </Link>
 
-            <Link to="/demo" className="aics-btn aics-btn-light-outline">
-              Request a Demo
-            </Link>
 
           </div>
 

@@ -179,7 +179,6 @@ export default function ConnectAccount() {
             <p>{platform.description}</p>
             <ul>{platform.items.map(item => <li key={item}><span aria-hidden="true">✓</span>{item}</li>)}</ul>
             <div className="ca-requirement"><strong>Before you connect</strong><p>{platform.requirement}</p></div>
-            <Link className={`ca-button ca-connect-${platform.id}`} to={SIGNUP}>Connect {platform.name} <span aria-hidden="true">→</span></Link>
           </article>)}
         </div>
         <p className="ca-inline-note">Account connections require sign-in and the necessary platform permissions.</p>
