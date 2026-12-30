@@ -55,11 +55,11 @@ const data = {
   "stats": [
     [
       "67%",
-      "agree that HubSpot centralizes customer insights and data"
+      "agree that Alchemize Technologies centralizes customer insights and data"
     ],
     [
       "66%",
-      "agree that HubSpot proactively provides insights about customers and processes"
+      "agree that Alchemize Technologies proactively provides insights about customers and processes"
     ],
     [
       "19%",
@@ -70,17 +70,17 @@ const data = {
     [
       "Ethan Halfhide, CEO, Lean Discovery Group",
       "Lean Discovery Group Increases Value of Deals Closed by 5x",
-      "Lean Discovery Group was getting a ton of leads but didn’t have the platform or processes to manage them all. Within one month of using HubSpot Starter, they were booking more meetings — and closing more deals."
+      "Lean Discovery Group was getting a ton of leads but didn’t have the platform or processes to manage them all. Within one month of using Alchemize Technologies Starter, they were booking more meetings — and closing more deals."
     ],
     [
       "Mia Negru, Co-Founder, 2030 Builders",
       "2030 Builders Connect Their Data and Generate 80% ROI",
-      "Startup 2030 Builders wanted to organize their business better and knew implementing a robust CRM was crucial. By connecting all their marketing, sales, and service data with HubSpot, they generate an 80% ROI and are more strategic about how they grow."
+      "Startup 2030 Builders wanted to organize their business better and knew implementing a robust CRM was crucial. By connecting all their marketing, sales, and service data with Alchemize Technologies, they generate an 80% ROI and are more strategic about how they grow."
     ],
     [
       "LJ Finney, CEO & Co-Founder, IN-18",
       "IN-18 Gets Better Customer Insights From Improved Data Organization",
-      "IN-18 had accumulated a very large tech stack and found it difficult to get customer insights. With HubSpot Starter, they transformed the way they organize and understand customer data, enabling them to identify their ideal customer."
+      "IN-18 had accumulated a very large tech stack and found it difficult to get customer insights. With Alchemize Technologies Starter, they transformed the way they organize and understand customer data, enabling them to identify their ideal customer."
     ]
   ],
   "id": "organizecustomerdata",

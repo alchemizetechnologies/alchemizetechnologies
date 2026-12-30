@@ -11,25 +11,25 @@ const images = { hero: "", overview: "", customize: "", personalize: "", support
 const features = [
   {
     "title": "Use chatbots to connect with website visitors at scale.",
-    "description": "Your website visitors, prospects, and customers expect to connect with you in real time via live chat on your website. But for most companies, supporting one-to-one conversations at scale can be a challenge.\n\nWith HubSpot’s free chatbot builder software, you can easily create messenger bots that help you qualify leads, book meetings, provide answers to common customer support questions, and more — so your team has more time to focus on the conversations that demand the most attention.",
+    "description": "Your website visitors, prospects, and customers expect to connect with you in real time via live chat on your website. But for most companies, supporting one-to-one conversations at scale can be a challenge.\n\nWith Alchemize Technologies’s free chatbot builder software, you can easily create messenger bots that help you qualify leads, book meetings, provide answers to common customer support questions, and more — so your team has more time to focus on the conversations that demand the most attention.",
     "image": images.overview,
     "imageTitle": "Chatbot modal example"
   },
   {
     "title": "Easily create and customize chatbots.",
-    "description": "HubSpot’s templates and intuitive chatbot builder make it easy to get started, no coding skills required. Choose a template based on your bot’s goal. Then, use the visual editor to customize the conversation to match your brand, and add your own unique questions and copy.",
+    "description": "Alchemize Technologies’s templates and intuitive chatbot builder make it easy to get started, no coding skills required. Choose a template based on your bot’s goal. Then, use the visual editor to customize the conversation to match your brand, and add your own unique questions and copy.",
     "image": images.customize,
     "imageTitle": "Chatflow builder qualifying lead"
   },
   {
     "title": "Give your chatbots a human touch.",
-    "description": "HubSpot’s free chatbot software is seamlessly integrated with your Smart CRM, so your bots can deliver friendly, personalized messages based on existing contact data. And any information collected by your chatbots will also get synced back to your CRM, giving you a complete view of every engagement.",
+    "description": "Alchemize Technologies’s free chatbot software is seamlessly integrated with your Smart CRM, so your bots can deliver friendly, personalized messages based on existing contact data. And any information collected by your chatbots will also get synced back to your CRM, giving you a complete view of every engagement.",
     "image": images.personalize,
     "imageTitle": "Chatbot personalization"
   },
   {
     "title": "Lighten the load for your customer support team.",
-    "description": "Configure your HubSpot chatbot to handle the bulk of your customer questions. Then, it can hand the conversation over to a live agent once qualified. You can also automate tasks such as creating support tickets, adding users to lists and workflows, and more.",
+    "description": "Configure your Alchemize Technologies chatbot to handle the bulk of your customer questions. Then, it can hand the conversation over to a live agent once qualified. You can also automate tasks such as creating support tickets, adding users to lists and workflows, and more.",
     "image": images.support,
     "imageTitle": "Ticket pipeline overview bot created ticket"
   }
@@ -69,11 +69,11 @@ const faqs = [
     "answer": "A chatbot builder is a tool for creating automated conversations that answer questions, collect information, and route visitors to the appropriate team."
   },
   {
-    "question": "How much does HubSpot's chatbot builder cost?",
+    "question": "How much does Alchemize Technologies's chatbot builder cost?",
     "answer": "Free and premium features are available. Advanced automation may require a paid subscription."
   },
   {
-    "question": "What makes HubSpot's chatbot builder popular?",
+    "question": "What makes Alchemize Technologies's chatbot builder popular?",
     "answer": "Its visual editor, templates, CRM integration, and automated lead qualification make it easy to build conversations without coding."
   },
   {
@@ -85,7 +85,7 @@ const faqs = [
     "answer": "Setup time depends on the number of conversation flows, integrations, and testing requirements. A basic template can help you get started quickly."
   },
   {
-    "question": "Can HubSpot chatbot simulate conversations?",
+    "question": "Can Alchemize Technologies chatbot simulate conversations?",
     "answer": "A chatbot can guide visitors through configured conversation flows. Test your chatflow before publishing to verify that responses and routing work as expected."
   }
 ];
@@ -132,7 +132,7 @@ const footerGroups = [
     title: "Popular Features",
     items: [
       ["All Products and Features", "/fullyintegratedsmartcrm"],
-      ["HubSpot AEO", "/aeo"],
+      ["Alchemize Technologies AEO", "/aeo"],
       ["Free Meeting Scheduler App", "/free-meeting-scheduler"],
       ["Email Tracking Software", "/free-email-tracking"],
       ["AI Content Writer", "/aicontentwriter"],
@@ -190,7 +190,7 @@ const footerGroups = [
       ["All Partner Programs", ""],
       ["Solutions Partner Program", ""],
       ["Technology Partner Program", ""],
-      ["HubSpot for Startups", ""],
+      ["Alchemize Technologies for Startups", ""],
       ["Affiliate Program", ""],
     ],
   },
@@ -321,192 +321,11 @@ export default function ChatbotBuilder() {
 
       {/* ================= TOP HEADER ================= */}
 
-      <div className="cb-topbar">
-        <div className="cb-container cb-topbar-inner">
-          <div className="cb-top-left">
-            <div className="cb-menu-wrapper">
-              <button
-                type="button"
-                onClick={() =>
-                  setActiveMenu(
-                    activeMenu === "language"
-                      ? null
-                      : "language"
-                  )
-                }
-              >
-                ◎ English ▾
-              </button>
 
-              {activeMenu === "language" && (
-                <div className="cb-dropdown">
-                  <button
-                    type="button"
-                    onClick={() => setActiveMenu(null)}
-                  >
-                    English ✓
-                  </button>
-                </div>
-              )}
-            </div>
-
-            <label className="cb-contrast">
-              <input
-                type="checkbox"
-                checked={highContrast}
-                onChange={(e) =>
-                  setHighContrast(e.target.checked)
-                }
-              />
-              High Contrast
-            </label>
-          </div>
-
-          <div className="cb-top-right">
-            <a href="https://help.hubspot.com/">
-              Customer Support
-            </a>
-
-            <a href="tel:+18884827768">
-              Contact Sales
-            </a>
-
-            <a href="https://app.hubspot.com/login">
-              Log in
-            </a>
-
-            <button
-              type="button"
-              onClick={() => showNotice("About")}
-            >
-              About
-            </button>
-          </div>
-        </div>
-      </div>
 
       {/* ================= NAVBAR ================= */}
 
-      <header className="cb-navbar">
-        <div className="cb-container cb-nav-inner">
-          <Link to="/" className="cb-brand">
-            HubSp<span>o</span>t
-          </Link>
 
-          <nav className="cb-nav-links">
-            <div className="cb-menu-wrapper">
-              <button
-                type="button"
-                aria-expanded={activeMenu === "products"}
-                onClick={() =>
-                  setActiveMenu(
-                    activeMenu === "products"
-                      ? null
-                      : "products"
-                  )
-                }
-              >
-                Products ▾
-              </button>
-
-              {activeMenu === "products" && (
-                <div className="cb-dropdown">
-                  <Link to="/marketing">
-                    Marketing Hub
-                  </Link>
-
-                  <Link to="/sales">Sales Hub</Link>
-
-                  <Link to="/service">Service Hub</Link>
-
-                  <Link to="/content">Content Hub</Link>
-
-                  <Link to="/data">Data Hub</Link>
-
-                  <Link to="/fullyintegratedsmartcrm">
-                    Smart CRM
-                  </Link>
-                </div>
-              )}
-            </div>
-
-            <div className="cb-menu-wrapper">
-              <button
-                type="button"
-                aria-expanded={activeMenu === "solutions"}
-                onClick={() =>
-                  setActiveMenu(
-                    activeMenu === "solutions"
-                      ? null
-                      : "solutions"
-                  )
-                }
-              >
-                Solutions ▾
-              </button>
-
-              {activeMenu === "solutions" && (
-                <div className="cb-dropdown">
-                  <Link to="/smallbuisness">
-                    Small Businesses
-                  </Link>
-
-                  <Link to="/customerplatform">
-                    Customer Platform
-                  </Link>
-
-                  <Link to="/app-marketplace">
-                    App Marketplace
-                  </Link>
-                </div>
-              )}
-            </div>
-
-            <a href="https://www.hubspot.com/pricing">
-              Pricing
-            </a>
-
-            <div className="cb-menu-wrapper">
-              <button
-                type="button"
-                aria-expanded={activeMenu === "resources"}
-                onClick={() =>
-                  setActiveMenu(
-                    activeMenu === "resources"
-                      ? null
-                      : "resources"
-                  )
-                }
-              >
-                Resources ▾
-              </button>
-
-              {activeMenu === "resources" && (
-                <div className="cb-dropdown">
-                  <a href="https://academy.hubspot.com/">
-                    HubSpot Academy
-                  </a>
-
-                  <a href="https://www.hubspot.com/resources">
-                    Free Resources
-                  </a>
-
-                  <a href="#cb-faq" onClick={() => setActiveMenu(null)}>
-                    FAQs
-                  </a>
-                </div>
-              )}
-            </div>
-          </nav>
-
-          <a
-            href="/signup"
-            className="cb-btn cb-nav-btn"
-          >
-            Get started free
-          </a>
-        </div>
-      </header>
 
       {/* ================= BREADCRUMB ================= */}
 
@@ -530,7 +349,7 @@ export default function ChatbotBuilder() {
         <div className="cb-container cb-hero-grid">
           <div className="cb-hero-content">
             <p className="cb-eyebrow">
-              HubSpot Customer Platform
+              Alchemize Technologies Customer Platform
             </p>
 
             <h1>
@@ -583,7 +402,7 @@ export default function ChatbotBuilder() {
           <article>
             <span className="cb-check">✓</span>
             <p>
-              Personalize chatbot replies with contact data pulled from your HubSpot Smart CRM
+              Personalize chatbot replies with contact data pulled from your Alchemize Technologies Smart CRM
             </p>
           </article>
         </div>
@@ -657,7 +476,7 @@ export default function ChatbotBuilder() {
       <section className="cb-section cb-enterprise">
         <div className="cb-container cb-center">
           <h2>Looking for enterprise features?</h2>
-          <p>HubSpot’s customer platform offers enterprise software for marketing, sales, customer service, content management, and operations. Get premium versions of all our free features — and much more!</p>
+          <p>Alchemize Technologies’s customer platform offers enterprise software for marketing, sales, customer service, content management, and operations. Get premium versions of all our free features — and much more!</p>
           <a className="cb-btn" href="/demo">Get a demo</a>
         </div>
       </section>
@@ -782,7 +601,7 @@ export default function ChatbotBuilder() {
             <h2>Popular Features</h2>
 
             <p>
-              Premium chatbot builder functionality is available in Marketing Hub, Sales Hub, Service Hub, and Content Hub. Explore additional HubSpot features below.
+              Premium chatbot builder functionality is available in Marketing Hub, Sales Hub, Service Hub, and Content Hub. Explore additional Alchemize Technologies features below.
             </p>
           </div>
 
@@ -927,10 +746,10 @@ export default function ChatbotBuilder() {
 
           <div className="cb-footer-bottom">
             <Link to="/" className="cb-footer-brand">
-              HubSpot
+              Alchemize Technologies
             </Link>
 
-            <p>Copyright © 2026 HubSpot, Inc.</p>
+            <p>Copyright © 2026 Alchemize Technologies, Inc.</p>
 
             <div className="cb-legal-links">
               <a href="https://legal.hubspot.com/">

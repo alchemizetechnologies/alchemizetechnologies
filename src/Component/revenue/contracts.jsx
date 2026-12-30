@@ -107,78 +107,9 @@ export default function Contracts() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="ct-header">
-        <div className="ct-container ct-topbar">
-          <a href="#ct-main">
+      <a href="#ct-main">
             Skip to content
           </a>
-
-          <select
-            aria-label="Select a language"
-            defaultValue="English"
-          >
-            <option>English</option>
-          </select>
-
-          <input
-            type="search"
-            aria-label="Search this knowledge base article"
-            placeholder="Search the Knowledge Base"
-            value={query}
-            onChange={(e) =>
-              changeQuery(e.target.value)
-            }
-          />
-
-          <span>Go to my account</span>
-
-          <Link
-            className="ct-outline"
-            to="/demo"
-          >
-            Get a demo
-          </Link>
-
-          <Link
-            className="ct-button"
-            to="/signup"
-          >
-            Get started free
-          </Link>
-        </div>
-
-        {/* ================= KNOWLEDGE BASE NAVIGATION ================= */}
-
-        <nav
-          className="ct-container ct-nav"
-          aria-label="Knowledge Base navigation"
-        >
-          <Link
-            className="ct-logo"
-            to="/revenue"
-          >
-            Alchemize Technologies Knowledge Base
-          </Link>
-
-          <div>
-            <Link to="/knowledgebasesoftware">
-              Help Center
-            </Link>
-
-            <Link to="/cpq-setup-guide">
-              Documentation
-            </Link>
-
-            <Link to="/datatraining">
-              Training
-            </Link>
-
-            <span>Community</span>
-
-            <span>Blogs</span>
-          </div>
-        </nav>
-      </header>
 
       {/* ================= MAIN CONTENT ================= */}
 

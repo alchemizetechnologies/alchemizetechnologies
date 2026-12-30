@@ -108,18 +108,6 @@ function ProspectingAgent() {
   return (
     <>
       <main className="prospecting-page">
-        <header className="pa-main-nav">
-          <Link className="pa-logo" to="/" aria-label="Alchemize Technologies home">
-            Alchemize Technologies
-          </Link>
-          <nav aria-label="Main navigation">
-            <a href="#product">Products</a>
-            <a href="#solutions">Solutions</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#resources">Resources</a>
-          </nav>
-          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
-        </header>
 
         <div className="pa-breadcrumb">
           <div className="pa-container">

@@ -129,7 +129,7 @@ const data = {
       "rating": "",
       "features": [
         "Upgraded version available!",
-        "100% committed to HubSpot CMS Hub standards"
+        "100% committed to Alchemize Technologies CMS Hub standards"
       ]
     },
     {
@@ -179,7 +179,7 @@ const data = {
         "100% Drag And Drop",
         "Mobile Responsive",
         "Advance Slider",
-        "Integrated with HubSpot Commerce (Products)",
+        "Integrated with Alchemize Technologies Commerce (Products)",
         "B2B companies selling physical or digital products"
       ]
     },

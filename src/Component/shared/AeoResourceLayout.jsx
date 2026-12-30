@@ -23,56 +23,7 @@ export function ResourceLayout({
     <main
       className={`aer-page${contrast ? " aer-contrast" : ""}`}
     >
-      <header className="aer-header">
-        <div className="aer-container aer-utility">
-          <a href="#aer-main">Skip to content</a>
-
-          <select
-            aria-label="Select your language"
-            defaultValue="English"
-          >
-            <option>English</option>
-          </select>
-
-          <label>
-            <input
-              type="checkbox"
-              checked={contrast}
-              onChange={(e) =>
-                setContrast(e.target.checked)
-              }
-            />
-            High contrast
-          </label>
-
-          <Link to="/">Log in</Link>
-        </div>
-
-        <div className="aer-container aer-nav">
-          <Link className="aer-brand" to="/">
-            Alchemize Technologies{" "}
-            {academy ? "Academy" : brand}
-          </Link>
-
-          <nav aria-label="Resource navigation">
-            <Link to="/aeo-guide">AEO Guide</Link>
-
-            <Link to="/aeo">AEO Software</Link>
-
-            {academy && (
-              <>
-                <Link to="/academy-course">
-                  Explore Academy
-                </Link>
-
-                <Link to="/academy-course">
-                  Sign up for free courses
-                </Link>
-              </>
-            )}
-          </nav>
-        </div>
-      </header>
+      <a href="#aer-main">Skip to content</a>
 
       <div className="aer-container aer-crumb">
         <Link to="/aeo-guide">AEO Guide</Link>
@@ -543,7 +494,7 @@ export function ResourceBlocks({ blocks = [] }) {
             key={key}
             className="aeor-architecture"
           >
-            <strong>HubSpot brand container</strong>
+            <strong>Alchemize Technologies brand container</strong>
 
             <span aria-hidden="true">↓</span>
 
@@ -681,54 +632,11 @@ export default function AeoResourceLayout({
 
       {/* ================= UTILITY BAR ================= */}
 
-      <div className="aeor-utility">
-        <div className="aeor-wrap">
-          <span>English</span>
 
-          <button
-            type="button"
-            aria-pressed={contrast}
-            onClick={() =>
-              setContrast((value) => !value)
-            }
-          >
-            High Contrast
-          </button>
-
-          <Link to="/aeo">Customer Support</Link>
-
-          <Link to="/aeo#pricing">
-            Contact Sales
-          </Link>
-        </div>
-      </div>
 
       {/* ================= NAVIGATION ================= */}
 
-      <header className="aeor-nav">
-        <div className="aeor-wrap">
-          <Link className="aeor-logo" to="/">
-            {companyName}
-          </Link>
 
-          <nav aria-label="Resource navigation">
-            <Link to="/marketing">Marketing</Link>
-
-            <Link to="/aeo">Products</Link>
-
-            <Link to="/aeo-guide">Resources</Link>
-
-            <Link to="/aeo#pricing">Pricing</Link>
-          </nav>
-
-          <Link
-            className="aeor-button"
-            to="/signup"
-          >
-            Get started free
-          </Link>
-        </div>
-      </header>
 
       {/* ================= BREADCRUMB ================= */}
 
@@ -822,7 +730,7 @@ export default function AeoResourceLayout({
         <article className="aeor-article">
           <p className="aeor-source-note">
             Reference article originally published by
-            HubSpot. The reported research, results,
+            Alchemize Technologies. The reported research, results,
             rankings and prices belong to the original
             source; they are not Alchemize Technologies
             performance claims.

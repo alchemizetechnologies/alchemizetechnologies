@@ -4,11 +4,11 @@ import { Link } from "react-router-dom";
 const features = [
   [
     "Import and associate all of the data that's important to your business.",
-    "You do business with more than just contacts. You’re also engaging with companies, closing deals, and resolving tickets. Maybe you even have a custom object or two. Regardless of how you track your data, import enables you to quickly reflect your business processes in HubSpot. Associate your data across objects to provide additional context and give your team the full picture of who you’re doing business with."
+    "You do business with more than just contacts. You’re also engaging with companies, closing deals, and resolving tickets. Maybe you even have a custom object or two. Regardless of how you track your data, import enables you to quickly reflect your business processes in Alchemize Technologies. Associate your data across objects to provide additional context and give your team the full picture of who you’re doing business with."
   ],
   [
     "Make data mapping and error validation easy.",
-    "HubSpot’s import tool works up front to auto-map your data to existing properties and surface errors in your spreadsheet before you finish your import. This way, your data can be clean and actionable from the start."
+    "Alchemize Technologies’s import tool works up front to auto-map your data to existing properties and surface errors in your spreadsheet before you finish your import. This way, your data can be clean and actionable from the start."
   ],
   [
     "Take action on your data immediately.",
@@ -54,7 +54,7 @@ const resources = [
 const methods = [
   [
     "Data Sync",
-    "Create a recurring sync between HubSpot and another tool so data stays up to date across your systems.",
+    "Create a recurring sync between Alchemize Technologies and another tool so data stays up to date across your systems.",
     null
   ],
   [
@@ -63,7 +63,7 @@ const methods = [
     "/thirdpartyintegration"
   ],
   [
-    "HubSpot Technical Consultant",
+    "Alchemize Technologies Technical Consultant",
     "Work with a consultant to navigate your data migration, develop custom solutions and follow best practices.",
     "/technicalconsultant"
   ],
@@ -76,7 +76,7 @@ const methods = [
 
 const faqs = [
   [
-    "What data can I migrate into HubSpot?",
+    "What data can I migrate into Alchemize Technologies?",
     "Supported objects, properties, associations and activities can be imported, depending on the import type and account capabilities."
   ],
   [
@@ -169,7 +169,7 @@ export default function CrmImport() {
 
         <span>›</span>
 
-        <span>Importing Data Into HubSpot</span>
+        <span>Importing Data Into Alchemize Technologies</span>
       </nav>
 
       {/* ================= HERO ================= */}
@@ -177,11 +177,11 @@ export default function CrmImport() {
       <section className="crmi-hero">
         <div className="crmi-wrap crmi-center">
           <p className="crmi-eyebrow">
-            Importing Data Into HubSpot
+            Importing Data Into Alchemize Technologies
           </p>
 
           <h1>
-            Import Your CRM Data to HubSpot in Hours, Not Weeks
+            Import Your CRM Data to Alchemize Technologies in Hours, Not Weeks
           </h1>
 
           <p>
@@ -201,10 +201,10 @@ export default function CrmImport() {
       <section className="crmi-section">
         <div className="crmi-wrap">
           <div className="crmi-center crmi-intro">
-            <h2>Why Import into HubSpot?</h2>
+            <h2>Why Import into Alchemize Technologies?</h2>
 
             <p>
-              As you work to adopt HubSpot, one of your first
+              As you work to adopt Alchemize Technologies, one of your first
               tasks will be bringing your data into the CRM.
               Whether you previously ran your business out
               of Excel or used a legacy CRM, import tools
@@ -234,7 +234,7 @@ export default function CrmImport() {
       <section className="crmi-section crmi-soft">
         <div className="crmi-wrap">
           <div className="crmi-center crmi-intro">
-            <h2>What can I import into HubSpot?</h2>
+            <h2>What can I import into Alchemize Technologies?</h2>
 
             <p>
               Understand the data model to match your existing
@@ -299,7 +299,7 @@ export default function CrmImport() {
         <div className="crmi-wrap">
           <div className="crmi-center crmi-intro">
             <h2>
-              Other methods for migrating your data into HubSpot.
+              Other methods for migrating your data into Alchemize Technologies.
             </h2>
 
             <p>

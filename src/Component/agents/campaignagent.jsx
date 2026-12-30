@@ -68,19 +68,7 @@ export default function CampaignAgent() {
   return (
     <>
       <main className={`cag-page${contrast ? " cag-contrast" : ""}`}>
-        <header className="cag-header">
-          <div className="cag-container cag-topbar">
-            <a href="#cag-main">Skip to content</a>
-            <select aria-label="Select a language" defaultValue="English"><option>English</option></select>
-            <label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label>
-            <Link to="/service">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/agent">Log in</Link>
-          </div>
-          <div className="cag-container cag-nav">
-            <Link to="/" className="cag-brand">Alchemize Technologies</Link>
-            <nav aria-label="Main navigation"><Link to="/customerplatform">About</Link><Link to="/agent">Products</Link><Link to="/marketing">Solutions</Link><Link to="/marketing#pricing">Pricing</Link><a href="#cag-agents">Resources</a></nav>
-            <DemoLink />
-          </div>
-        </header>
+        <a href="#cag-main">Skip to content</a>
         <div className="cag-container cag-breadcrumb"><Link to="/marketing">Marketing Hub</Link><span>›</span><span>Build Demand</span></div>
         <section className="cag-hero" id="cag-main">
           <div className="cag-container cag-two-col">

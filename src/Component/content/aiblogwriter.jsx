@@ -74,18 +74,7 @@ export default function AIBlogWriter() {
   const move = delta => setSlide(i => (i + delta + popular.length) % popular.length);
   return <div className={`abw-page${contrast ? " abw-contrast" : ""}`}>
     <a href="#abw-main" className="abw-skip">Skip to content</a>
-    <header className="abw-header">
-      <div className="abw-wrap abw-topbar">
-        <div className="abw-language"><button type="button" onClick={() => setLanguage(v => !v)} aria-expanded={language}>◎ English ▾</button>{language && <span>Select a language: English</span>}</div>
-        <label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label>
-        <div className="abw-toplinks"><Link to="/service">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/">Log in</Link><Link to="/">About</Link></div>
-      </div>
-      <nav className="abw-wrap abw-nav" aria-label="Main navigation">
-        <Link className="abw-logo" to="/">Alchemize Technologies</Link>
-        <div className="abw-navlinks"><Link to="/">Products ▾</Link><Link to="/content">Solutions ▾</Link><Link to="/content">Pricing</Link><Link to="/freecontentresources">Resources ▾</Link></div>
-        <Buttons />
-      </nav>
-    </header>
+
 
     <main id="abw-main">
       <div className="abw-wrap abw-crumb"><Link to="/content">Content Hub</Link><span>›</span><span>AI Blog Writer</span></div>

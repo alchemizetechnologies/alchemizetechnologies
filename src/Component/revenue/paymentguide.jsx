@@ -3,7 +3,7 @@ import MarketingFooter from "../shared/MarketingFooter";
 
 const providers = [
   {
-    name: "HubSpot Payments",
+    name: "Alchemize Technologies Payments",
     description:
       "Connect payment links with CRM records and commerce tools to keep payment activity and customer context together.",
     methods: "Payment methods and eligibility depend on account availability."
@@ -145,7 +145,7 @@ function PaymentGuide() {
                 <li><span>4</span><div><h3>Share it with the customer</h3><p>Send the published link through a trusted channel or add it to a supported website, quote, or message.</p></div></li>
               </ol>
               <p>
-                For HubSpot-specific setup steps, see the{" "}
+                For Alchemize Technologies-specific setup steps, see the{" "}
                 <Link to="/setup-payment-links">payment links setup tutorial</Link>.
               </p>
             </section>

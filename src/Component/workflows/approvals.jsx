@@ -14,7 +14,7 @@ const contents = [
 const workflowSteps = [
   ["Define review requirements", "Identify quote changes that need approval, such as discounts, amounts, or contract term lengths."],
   ["Choose the approval model", "Use standard approvals for a straightforward approver group, or advanced approvals for property-based rules and approver order."],
-  ["Configure access and routing", "Confirm who can enable approvals and identify the HubSpot users who should review quotes."],
+  ["Configure access and routing", "Confirm who can enable approvals and identify the Alchemize Technologies users who should review quotes."],
   ["Test with sample quotes", "Check expected routes, notifications, quote rules, and publishing behavior before relying on the workflow."]
 ];
 
@@ -55,7 +55,7 @@ function QuoteApprovals() {
             <p className="dl-article-lead">
               Quote approvals help sales teams apply consistent pricing and
               terms while giving approvers the context they need to review a
-              proposal. Workflows can be triggered by HubSpot users and can
+              proposal. Workflows can be triggered by Alchemize Technologies users and can
               include standard approver groups or advanced rules based on quote
               information.
             </p>
@@ -208,7 +208,7 @@ function QuoteApprovals() {
                   <Link to="/create-share-quotes">Read the quote guide →</Link>
                 </article>
                 <article>
-                  <h3>Understand HubSpot CPQ</h3>
+                  <h3>Understand Alchemize Technologies CPQ</h3>
                   <p>Review how the product library, quotes, and approvals fit into CPQ.</p>
                   <Link to="/product-library">Read the CPQ guide →</Link>
                 </article>

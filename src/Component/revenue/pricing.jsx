@@ -11,7 +11,7 @@ const plans = [
     annual: "₹0",
     unit: "per month",
     note: "Free for up to 2 users. No card required.",
-    features: ["Free tools across HubSpot products", "Core CRM features", "Get started without a subscription"],
+    features: ["Free tools across Alchemize Technologies products", "Core CRM features", "Get started without a subscription"],
     action: "Get started free",
     destination: "/signup",
   },
@@ -22,7 +22,7 @@ const plans = [
     annual: "₹585",
     unit: "per seat / month",
     note: "Special annual price for eligible new customers.",
-    features: ["500 HubSpot Credits", "1,000 marketing contacts", "Expanded limits and branding controls"],
+    features: ["500 Alchemize Technologies Credits", "1,000 marketing contacts", "Expanded limits and branding controls"],
     action: "Compare Starter limits",
     destination: "#plan-comparison",
     popular: true,
@@ -34,7 +34,7 @@ const plans = [
     annual: "₹66,697",
     unit: "per month",
     note: "Includes 3 Core Seats. Additional seats start at ₹3,753/mo.",
-    features: ["3,000 HubSpot Credits", "2,000 marketing contacts", "Automation, campaign tools, and advanced reporting"],
+    features: ["3,000 Alchemize Technologies Credits", "2,000 marketing contacts", "Automation, campaign tools, and advanced reporting"],
     action: "Talk to Sales",
     destination: "/contact-sales",
   },
@@ -45,7 +45,7 @@ const plans = [
     annual: "₹300,000",
     unit: "per month",
     note: "Includes 5 Core Seats. Additional seats start at ₹6,250/mo.",
-    features: ["5,000 HubSpot Credits", "10,000 marketing contacts", "Advanced journey analytics and governance"],
+    features: ["5,000 Alchemize Technologies Credits", "10,000 marketing contacts", "Advanced journey analytics and governance"],
     action: "Talk to Sales",
     destination: "/contact-sales",
   },
@@ -66,7 +66,7 @@ const leadFeatures = [
   ["Calls to action", "Device, country, referral-source, and other targeting options depend on the selected plan."],
   ["Social media", "The listed tiers include up to 50 or 300 connected accounts and 10,000 scheduled posts per month."],
   ["Lead scoring", "Scoring limits range from 5 to 50; higher limits include AI recommendations."],
-  ["Multi-account management", "Connect up to 30 HubSpot accounts in an organization when the documented account and subscription conditions are met."],
+  ["Multi-account management", "Connect up to 30 Alchemize Technologies accounts in an organization when the documented account and subscription conditions are met."],
 ];
 
 const automationFeatures = [
@@ -85,7 +85,7 @@ const automationFeatures = [
   ["Workflows", "Omnichannel workflow limits range from 300 across 10 teams to 1,000 across 300 teams on higher tiers."],
   ["Campaign management", "The reference lists allowances of 5,000 or 10,000 campaigns per account, depending on subscription."],
   ["Marketing Studio and Campaign Agent", "Marketing Studio and Campaign Agent are listed among the Beta marketing capabilities."],
-  ["Video and HubSpot Work", "Video creation and editing and HubSpot Work are included in the supplied feature list; availability varies by plan."],
+  ["Video and Alchemize Technologies Work", "Video creation and editing and Alchemize Technologies Work are included in the supplied feature list; availability varies by plan."],
   ["Custom events", "The reference notes event-visualizer support, up to 500 event definitions, and up to 30 million completions per month."],
 ];
 
@@ -93,7 +93,7 @@ const faqs = [
   ["Are these prices in Indian rupees?", "Yes. The amounts shown here follow the INR pricing reference you provided and may change. Applicable taxes are not included."],
   ["When does the Starter offer apply?", "The referenced discounted Starter offer is for eligible new customers and may be time-limited. Check current terms before purchase."],
   ["Are onboarding fees included?", "The reference lists a one-time onboarding fee of ₹250,000 for Professional and ₹584,000 for Enterprise; confirm current requirements with Sales."],
-  ["How do HubSpot Credits work?", "Credits are used by eligible AI features and agents when they perform actions. The reference describes credit packs and pay-as-you-go options, with spend controls."],
+  ["How do Alchemize Technologies Credits work?", "Credits are used by eligible AI features and agents when they perform actions. The reference describes credit packs and pay-as-you-go options, with spend controls."],
 ];
 
 function FeatureTable({ title, description, features }) {
@@ -154,14 +154,14 @@ export default function Pricing() {
 
     <section className="hp-aeo-section">
       <div className="hp-container hp-aeo-grid">
-        <div><p className="hp-eyebrow">HUBSPOT AEO · NEW</p><h2>Understand your brand’s visibility in AI answers</h2><p>The referenced AEO product tracks prompts across answer engines, compares competitor visibility, and surfaces sources and recommendations.</p><div className="hp-aeo-price"><strong>{annual ? "₹3,753" : "₹4,170"}</strong><span>per month{annual ? " when billed annually" : ""}</span></div><p>Track 25 prompts across 3 answer engines daily. Additional prompt capacity may be purchased separately.</p><div className="hp-inline-actions"><Link className="hp-button" to="/contact-sales">Ask about the 28-day trial</Link><a href="#plan-comparison">See plan details</a></div><p className="hp-aeo-footnote">No additional subscription is required for accounts that already include AEO through Marketing Hub Professional or Enterprise.</p></div>
-        <aside className="hp-aeo-includes"><h3>Included capabilities</h3><ul>{["Brand visibility tracking", "Prompt tracking and suggestions", "Competitor comparisons", "Source and citation review", "Prioritized recommendations"].map(item => <li key={item}><span aria-hidden="true">✓</span>{item}</li>)}</ul><div className="hp-stat"><strong>3×</strong><span>reported increase in lead conversion from AI at HubSpot*</span></div><small>*Claim included in the supplied reference.</small></aside>
+        <div><p className="hp-eyebrow">Alchemize Technologies AEO · NEW</p><h2>Understand your brand’s visibility in AI answers</h2><p>The referenced AEO product tracks prompts across answer engines, compares competitor visibility, and surfaces sources and recommendations.</p><div className="hp-aeo-price"><strong>{annual ? "₹3,753" : "₹4,170"}</strong><span>per month{annual ? " when billed annually" : ""}</span></div><p>Track 25 prompts across 3 answer engines daily. Additional prompt capacity may be purchased separately.</p><div className="hp-inline-actions"><Link className="hp-button" to="/contact-sales">Ask about the 28-day trial</Link><a href="#plan-comparison">See plan details</a></div><p className="hp-aeo-footnote">No additional subscription is required for accounts that already include AEO through Marketing Hub Professional or Enterprise.</p></div>
+        <aside className="hp-aeo-includes"><h3>Included capabilities</h3><ul>{["Brand visibility tracking", "Prompt tracking and suggestions", "Competitor comparisons", "Source and citation review", "Prioritized recommendations"].map(item => <li key={item}><span aria-hidden="true">✓</span>{item}</li>)}</ul><div className="hp-stat"><strong>3×</strong><span>reported increase in lead conversion from AI in the supplied reference*</span></div><small>*Reference statistic; not an Alchemize Technologies result.</small></aside>
       </div>
     </section>
 
     <section className="hp-credits-section">
       <div className="hp-container hp-credits-grid">
-        <div><p className="hp-eyebrow">CREDITS FOR AI FEATURES</p><h2>Set clear boundaries for AI usage</h2><p>Eligible features and agents use HubSpot Credits when they take an action. Buy credits in packs or choose pay-as-you-go where available.</p></div>
+        <div><p className="hp-eyebrow">CREDITS FOR AI FEATURES</p><h2>Set clear boundaries for AI usage</h2><p>Eligible features and agents use Alchemize Technologies Credits when they take an action. Buy credits in packs or choose pay-as-you-go where available.</p></div>
         <article><span>01</span><h3>Simple usage</h3><p>Review the actions that consumed credits and pause a feature when priorities change.</p></article>
         <article><span>02</span><h3>Predictable controls</h3><p>Configure default and action-level limits to keep usage aligned with your budget.</p></article>
       </div>

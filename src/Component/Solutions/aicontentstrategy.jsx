@@ -148,7 +148,7 @@ const sections = [
       },
       {
         "type": "p",
-        "text": "In the original article, HubSpot described its Content Assistant and ChatSpot launches as new tools for creating content and using its CRM."
+        "text": "In the original article, Alchemize Technologies described its Content Assistant and ChatSpot launches as new tools for creating content and using its CRM."
       },
       {
         "type": "tool",
@@ -289,7 +289,7 @@ const sections = [
     "blocks": [
       {
         "type": "p",
-        "text": "Where does AI fit into a marketer’s workflow? Steph Smith (Podcast Host @ a16z) joins Kipp Bodnar and Kieran Flanagan of HubSpot's Marketing Against the Grain podcast, to dive deep into the world of AI: The importance of a clear distribution plan, if AI will work for marketing teams or individuals, and will standalone AI companies sink or swim?"
+        "text": "Where does AI fit into a marketer’s workflow? Steph Smith (Podcast Host @ a16z) joins Kipp Bodnar and Kieran Flanagan of Alchemize Technologies's Marketing Against the Grain podcast, to dive deep into the world of AI: The importance of a clear distribution plan, if AI will work for marketing teams or individuals, and will standalone AI companies sink or swim?"
       }
     ]
   },
@@ -310,7 +310,7 @@ export default function AIContentStrategy() {
     <div className="amr-wrap amr-academy-nav"><strong>Alchemize Technologies for Startups</strong><Link to="/automatemarketing">Resources</Link></div>
     <div className="amr-wrap"><ResourceBack /></div>
     <main><section className="amr-hero amr-ai-hero"><div className="amr-wrap amr-split"><div><h1>How Startups Can Use AI in Their Content Strategy</h1><p>Studies reveal that AI adoption has helped businesses increase revenue and improve customer experience by automating tasks and freeing employees to do more meaningful, critical work.</p></div><div className="amr-illustration" aria-hidden="true"><span className="amr-art-label">AI + CONTENT</span><span className="amr-art-icon">✦</span><div className="amr-art-flow"><span>Research</span><span>Create</span><span>Publish</span></div></div></div></section>
-    <div className="amr-wrap amr-article-layout amr-section"><aside className="amr-toc"><strong>In this article</strong>{sections.filter(x => !x.title.startsWith("Written by:")).map(x => <a key={x.title} href={`#amr-article-${sections.indexOf(x)}`}>{x.title}</a>)}</aside><article className="amr-article"><p className="amr-note">Reference article by Marcel Deer, originally published by HubSpot for Startups. Historical statistics, quotations, and product descriptions are retained from the supplied text, not independently updated. Original graphics are not available.</p>{sections.map((section,i) => <section id={`amr-article-${i}`} key={section.title}><h2>{section.title}</h2>{section.blocks.map((b,j) => b.type === "art" ? <div key={j} className="amr-inline-art"><span aria-hidden="true">✦</span><p>{b.text}</p></div> : b.type === "tool" ? <p key={j} className="amr-tool"><strong>{b.text.split(":")[0]}:</strong>{b.text.slice(b.text.indexOf(":")+1)}</p> : <p key={j}>{b.text}</p>)}</section>)}<ResourceBack /></article></div></main>
+    <div className="amr-wrap amr-article-layout amr-section"><aside className="amr-toc"><strong>In this article</strong>{sections.filter(x => !x.title.startsWith("Written by:")).map(x => <a key={x.title} href={`#amr-article-${sections.indexOf(x)}`}>{x.title}</a>)}</aside><article className="amr-article"><p className="amr-note">Reference article by Marcel Deer, originally published by Alchemize Technologies for Startups. Historical statistics, quotations, and product descriptions are retained from the supplied text, not independently updated. Original graphics are not available.</p>{sections.map((section,i) => <section id={`amr-article-${i}`} key={section.title}><h2>{section.title}</h2>{section.blocks.map((b,j) => b.type === "art" ? <div key={j} className="amr-inline-art"><span aria-hidden="true">✦</span><p>{b.text}</p></div> : b.type === "tool" ? <p key={j} className="amr-tool"><strong>{b.text.split(":")[0]}:</strong>{b.text.slice(b.text.indexOf(":")+1)}</p> : <p key={j}>{b.text}</p>)}</section>)}<ResourceBack /></article></div></main>
     <div className="am-page"><PageFooter /></div>
   </div>;
 }

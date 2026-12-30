@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import MarketingFooter from "../shared/MarketingFooter";
 
 const quoteCapabilities = [
-  ["AI-generated quotes", "Generate quotes with HubSpot AI based on deal and line item information."],
+  ["AI-generated quotes", "Generate quotes with Alchemize Technologies AI based on deal and line item information."],
   ["Branding", "Customize fonts, colors, layout, and styling."],
   ["Templates", "Create and edit reusable quote templates with standard cover letters, line items, terms, payment options, and acceptance methods."],
   ["Quote editor", "Update a quote in a single-page editor with cover letters, executive summaries, terms, and customizable modules."],
@@ -10,7 +10,7 @@ const quoteCapabilities = [
   ["Attachments", "Add attachments to the signing envelope so buyers can review supporting documents during the acceptance process."],
   ["Closing agent (BETA)", "Let buyers ask the agent questions based on the quote, its attachments, and documents uploaded to settings."],
   ["Acceptance", "Choose print and sign, e-sign, or click to accept. Add organization countersigners when required."],
-  ["Billing and payments", "Adjust payment terms, manage invoices and subscriptions, and accept online payments through HubSpot Payments or Stripe."],
+  ["Billing and payments", "Adjust payment terms, manage invoices and subscriptions, and accept online payments through Alchemize Technologies Payments or Stripe."],
   ["Engagement tracking", "Track quote views, downloads, prints, and related activity in the quote activity log."]
 ];
 
@@ -35,7 +35,7 @@ function QuoteTracking() {
         <header className="dl-article-header">
           <div className="pa-container">
             <p className="pa-eyebrow">KNOWLEDGE BASE · REVENUE · CPQ</p>
-            <h1>Understand HubSpot CPQ</h1>
+            <h1>Understand Alchemize Technologies CPQ</h1>
             <p className="dl-article-deck">
               Configure products and services and create, manage, track, and
               approve quotes throughout the sales process.
@@ -51,11 +51,11 @@ function QuoteTracking() {
         <div className="pa-container dl-article-layout pricing-product-layout">
           <article className="dl-article">
             <p className="dl-article-lead">
-              HubSpot CPQ, or Configure, Price, Quote, is a set of tools for
+              Alchemize Technologies CPQ, or Configure, Price, Quote, is a set of tools for
               configuring products and services and creating, managing, and
               approving quotes. Your sales team can build standardized quotes
               and send them to buyers for review, acceptance, and payment within
-              HubSpot.
+              Alchemize Technologies.
             </p>
 
             <div className="dl-callout">
@@ -83,7 +83,7 @@ function QuoteTracking() {
             </section>
 
             <section id="cpq-tools">
-              <p className="pa-eyebrow">HUBSPOT CPQ TOOLS</p>
+              <p className="pa-eyebrow">Alchemize Technologies CPQ TOOLS</p>
               <h2>Product library</h2>
               <div className="dl-callout">
                 <strong>Subscription required</strong>
@@ -147,7 +147,7 @@ function QuoteTracking() {
               </p>
               <p>
                 Use quote approvals and rules to standardize pricing and terms.
-                Approval workflows can be triggered by HubSpot users:
+                Approval workflows can be triggered by Alchemize Technologies users:
               </p>
               <div className="dl-choice-grid">
                 <article>
@@ -169,7 +169,7 @@ function QuoteTracking() {
             </section>
 
             <section id="cpq-use-case">
-              <p className="pa-eyebrow">HUBSPOT CPQ USE CASE</p>
+              <p className="pa-eyebrow">Alchemize Technologies CPQ USE CASE</p>
               <h2>Deal and quote management for sales teams</h2>
               <p>
                 Growing sales organizations can experience friction from manual
@@ -188,7 +188,7 @@ function QuoteTracking() {
                 ))}
               </div>
 
-              <h3>How HubSpot CPQ can help</h3>
+              <h3>How Alchemize Technologies CPQ can help</h3>
               <div className="dl-capability-list">
                 {cpqBenefits.map(([title, description], index) => (
                   <article key={title}>

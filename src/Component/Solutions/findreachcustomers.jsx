@@ -67,18 +67,18 @@ const data = {
   "stories": [
     [
       "Mia Negru, Co-Founder, 2030 Builders",
-      "2030 Builders Attributes 33% of Revenue to Leads Generated With HubSpot",
-      "Like many startups, 2030 Builders faced the challenge of finding and engaging potential customers. Today, the business has transformed the way it captures leads, attributing one third of its revenue to lead generation and nurturing efforts conducted with HubSpot."
+      "2030 Builders Attributes 33% of Revenue to Leads Generated With Alchemize Technologies",
+      "Like many startups, 2030 Builders faced the challenge of finding and engaging potential customers. Today, the business has transformed the way it captures leads, attributing one third of its revenue to lead generation and nurturing efforts conducted with Alchemize Technologies."
     ],
     [
       "Ethan Halfhide, CEO, Lean Discovery Group",
       "Lean Discovery Group Increases Value of Deals Closed by 5x",
-      "Lean Discovery Group was getting a ton of leads but didn’t have the platform or processes to manage them all. Within one month of using HubSpot Starter, they were booking more meetings — and closing more deals."
+      "Lean Discovery Group was getting a ton of leads but didn’t have the platform or processes to manage them all. Within one month of using Alchemize Technologies Starter, they were booking more meetings — and closing more deals."
     ],
     [
       "Lesley Batson, Founder and Chief Wealth Strategist, Rebel Rock Wealth",
       "Rebel Rock Wealth Boosts Revenue by 25% Year-Over-Year",
-      "With HubSpot Starter, Rebel Rock Wealth solves its most acute pain points. In addition to increasing revenue 25% YoY, the boutique business captures more leads, maximizes sales opportunities, and saves its founder five to seven hours of work per week."
+      "With Alchemize Technologies Starter, Rebel Rock Wealth solves its most acute pain points. In addition to increasing revenue 25% YoY, the boutique business captures more leads, maximizes sales opportunities, and saves its founder five to seven hours of work per week."
     ]
   ],
   "id": "findreachcustomers",

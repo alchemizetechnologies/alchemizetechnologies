@@ -54,7 +54,7 @@ function CreateShareQuotes() {
         <div className="pa-container dl-article-layout setup-invoices-layout create-share-quotes-layout">
           <article className="dl-article">
             <p className="dl-article-lead">
-              HubSpot quote tools help sales teams assemble products and
+              Alchemize Technologies quote tools help sales teams assemble products and
               services, create consistent proposals, and manage buyer
               acceptance. Quotes can use information from the deal, associated
               line items, and seller input, connecting quote creation with the
@@ -128,7 +128,7 @@ function CreateShareQuotes() {
               </p>
               <p>
                 Add payment terms that match the agreement. Depending on
-                availability, buyers may be able to pay online through HubSpot
+                availability, buyers may be able to pay online through Alchemize Technologies
                 Payments or Stripe. Invoices and subscriptions can support
                 ongoing billing workflows.
               </p>
@@ -212,7 +212,7 @@ function CreateShareQuotes() {
               <h2>Continue with your quote workflow.</h2>
               <div className="dl-example-grid">
                 <article>
-                  <h3>Understand HubSpot CPQ</h3>
+                  <h3>Understand Alchemize Technologies CPQ</h3>
                   <p>Review product library, quote, and approval capabilities across the CPQ workflow.</p>
                   <Link to="/product-library">Read the CPQ guide →</Link>
                 </article>

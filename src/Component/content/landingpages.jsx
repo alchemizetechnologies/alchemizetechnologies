@@ -76,18 +76,7 @@ export default function LandingPages() {
   }
   return <div className={`lpb-page${contrast ? " lpb-contrast" : ""}`}>
     <a href="#lpb-main" className="lpb-skip">Skip to content</a>
-    <header className="lpb-header">
-      <div className="lpb-wrap lpb-topbar">
-        <div className="lpb-language"><button type="button" onClick={() => setLanguage(v => !v)} aria-expanded={language}>◎ English ▾</button>{language && <span>Select a language: English</span>}</div>
-        <label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label>
-        <div className="lpb-toplinks"><Link to="/service">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/">Log in</Link><Link to="/">About</Link></div>
-      </div>
-      <nav className="lpb-wrap lpb-nav" aria-label="Main navigation">
-        <Link className="lpb-logo" to="/">Alchemize Technologies</Link>
-        <div className="lpb-navlinks"><Link to="/">Products ▾</Link><Link to="/content">Solutions ▾</Link><Link to="/content">Pricing</Link><Link to="/freecontentresources">Resources ▾</Link></div>
-        <StartButton />
-      </nav>
-    </header>
+
     <main id="lpb-main">
       <div className="lpb-wrap lpb-crumb"><Link to="/content">Content Hub</Link><span>›</span><span>Free Landing Page Builder</span></div>
       <section className="lpb-hero"><div className="lpb-wrap lpb-two">

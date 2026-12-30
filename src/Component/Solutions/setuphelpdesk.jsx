@@ -82,7 +82,7 @@ const data = {
         ],
         [
           "notice",
-          "Please note: help desk is not yet available on the HubSpot mobile app (as stated in the supplied reference)."
+          "Please note: help desk is not yet available on the Alchemize Technologies mobile app (as stated in the supplied reference)."
         ],
         [
           "link",
@@ -257,7 +257,7 @@ const data = {
       "/aihelpdesk"
     ]
   ],
-  "note": "Adapted from the supplied HubSpot documentation. Subscription and interface instructions are reference content; actual Alchemize Technologies account functionality has not been verified. Unprovided documentation links are displayed as text."
+  "note": "Adapted from the supplied Alchemize Technologies documentation. Subscription and interface instructions are reference content; actual Alchemize Technologies account functionality has not been verified. Unprovided documentation links are displayed as text."
 };
 
 export default function SetupHelpDesk() {

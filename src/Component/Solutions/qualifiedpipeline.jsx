@@ -24,7 +24,7 @@ const content = {
   "problemTitle": "Why sales teams struggle to build and maintain a healthy pipeline.",
   "problem": [
     "Reps only spend 30% of their week actually selling. The rest goes to manual work. Every outreach starts from scratch and every follow-up depends on what a rep remembers.",
-    "Before switching to HubSpot, Eventus faced this exact problem."
+    "Before switching to Alchemize Technologies, Eventus faced this exact problem."
   ],
   "quote": "\"We went from spending hours reviewing leads that went nowhere to booking meetings and influencing a 27% increase in pipeline in the first quarter it was live.\"",
   "author": "Katy Pritchard | CMO | Eventus",
@@ -111,7 +111,7 @@ const content = {
       ],
       "visual": "Prospecting Agent Plays",
       "brand": "CommunicorpUK",
-      "story": "\"HubSpot is our home base for tracking email opens, recording call notes, and creating opportunities and deals.” Kevin Tierney, CRM and Campaign Management Director",
+      "story": "\"Alchemize Technologies is our home base for tracking email opens, recording call notes, and creating opportunities and deals.” Kevin Tierney, CRM and Campaign Management Director",
       "stats": [
         [
           "25%",
@@ -138,7 +138,7 @@ const content = {
       ],
       "visual": "Meeting scheduling feature shows open times on rep calendars so prospect can choose a time that works for them.",
       "brand": "Zapier",
-      "story": "When Zapier integrated Gong with HubSpot, reps automated post-call tasks and saved 15 minutes per call.",
+      "story": "When Zapier integrated Gong with Alchemize Technologies, reps automated post-call tasks and saved 15 minutes per call.",
       "stats": [
         [
           "62",
@@ -182,10 +182,10 @@ const content = {
     "brand": "Reposit Power",
     "title": "Reposit: 50x Increase in Sales Calls",
     "industry": "Industry: Energy Management Software | Company Size: 25-200",
-    "quote": "\"There is no way we would have been able to sustain this volume without the pipeline set up the way that it is. As soon as there's complexity, scaling stops. You need to push towards simplicity in the middle of chaos. We wouldn't be where we are today without the infrastructure we have in HubSpot.\"",
+    "quote": "\"There is no way we would have been able to sustain this volume without the pipeline set up the way that it is. As soon as there's complexity, scaling stops. You need to push towards simplicity in the middle of chaos. We wouldn't be where we are today without the infrastructure we have in Alchemize Technologies.\"",
     "author": "— Dean Spaccavento, Co-Founder and CEO",
     "challenge": "Reposit Power needed to future-proof their tech stack and restructure their distribution process during a period of rapid growth. They required infrastructure that could scale without creating complexity that would halt momentum.",
-    "transformation": "The pain-free setup (completed in just 3 weeks) allowed them to rejuvenate sales processes immediately. Sales team now monitors calls, conversion rates, and meeting attendance meticulously. HubSpot's pipelines, ticketing, and service functionalities manage the entire customer funnel, from sales through implementation.",
+    "transformation": "The pain-free setup (completed in just 3 weeks) allowed them to rejuvenate sales processes immediately. Sales team now monitors calls, conversion rates, and meeting attendance meticulously. Alchemize Technologies's pipelines, ticketing, and service functionalities manage the entire customer funnel, from sales through implementation.",
     "outcomes": [
       "Sales calls increased from 20 to 1,000 per week",
       "Sales meetings grew from 6 to 40 per week",

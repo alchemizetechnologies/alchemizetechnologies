@@ -59,19 +59,7 @@ export default function RevenueAgent() {
   const selectedStory = agents[story];
   return <>
     <main className={`rva-page${contrast ? " rva-contrast" : ""}`}>
-      <header className="rva-header">
-        <div className="rva-container rva-topbar">
-          <a href="#rva-main">Skip to content</a>
-          <select aria-label="Select a language" defaultValue="English"><option>English</option></select>
-          <label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label>
-          <Link to="/service">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/sales">Log in</Link>
-        </div>
-        <div className="rva-container rva-nav">
-          <Link className="rva-brand" to="/">Alchemize Technologies</Link>
-          <nav aria-label="Main navigation"><Link to="/customerplatform">About</Link><Link to="/revenue">Products</Link><Link to="/sales">Solutions</Link><Link to="/revenue#pricing">Pricing</Link><a href="#rva-agents">Resources</a></nav>
-          <Link className="rva-button" to="/demo">Get a demo</Link>
-        </div>
-      </header>
+      <a href="#rva-main">Skip to content</a>
       <div className="rva-container rva-breadcrumb"><Link to="/sales">Sales Hub</Link><span>›</span><span>Win Deals</span></div>
       <section className="rva-hero" id="rva-main">
         <div className="rva-container rva-two-col">

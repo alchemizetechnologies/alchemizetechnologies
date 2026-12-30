@@ -275,7 +275,7 @@ const data = {
       "features": [
         "Bespoke Dark Obsidian Architecture for Modern SaaS",
         "Dual Homepage Options with Dynamic Swiper Slider",
-        "Native HubSpot Form Sync with Dark Mode Styling"
+        "Native Alchemize Technologies Form Sync with Dark Mode Styling"
       ]
     },
     {

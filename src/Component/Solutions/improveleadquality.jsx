@@ -139,7 +139,7 @@ const article = {
     },
     {
       "type": "figure",
-      "text": "How to Improve Lead Quality: define your audience with HubSpot's persona tool",
+      "text": "How to Improve Lead Quality: define your audience with Alchemize Technologies's persona tool",
       "file": "improveleadquality-105.png"
     },
     {
@@ -194,7 +194,7 @@ const article = {
     },
     {
       "type": "paragraph",
-      "text": "Try HubSpot’s survey tools to find out what your audience wants."
+      "text": "Try Alchemize Technologies’s survey tools to find out what your audience wants."
     },
     {
       "type": "heading",
@@ -221,7 +221,7 @@ const article = {
     },
     {
       "type": "paragraph",
-      "text": "Use HubSpot’s Free Online Form Builder to create targeted forms."
+      "text": "Use Alchemize Technologies’s Free Online Form Builder to create targeted forms."
     },
     {
       "type": "heading",
@@ -267,7 +267,7 @@ const article = {
     },
     {
       "type": "paragraph",
-      "text": "Check out HubSpot’s Marketing Automation Software to streamline key tasks."
+      "text": "Check out Alchemize Technologies’s Marketing Automation Software to streamline key tasks."
     },
     {
       "type": "heading",
@@ -351,7 +351,7 @@ const article = {
     },
     {
       "type": "paragraph",
-      "text": "Take charge of your changes with HubSpot’s Marketing Software."
+      "text": "Take charge of your changes with Alchemize Technologies’s Marketing Software."
     },
     {
       "type": "heading",

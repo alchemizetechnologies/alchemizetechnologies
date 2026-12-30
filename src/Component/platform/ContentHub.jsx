@@ -496,7 +496,7 @@ function ContentHub() {
               cx="16"
               cy="16"
               r="14"
-              fill="#ff4800"
+              fill="var(--primary)"
             />
 
             <rect

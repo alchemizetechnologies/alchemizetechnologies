@@ -81,18 +81,7 @@ function KnowledgeBaseBeta() {
 
   return <div className={`kbb-page${contrast ? " kbb-contrast" : ""}`}>
     <a className="kbb-skip" href="#kbb-main">Skip to content</a>
-    <header className="kbb-header">
-      <div className="kbb-wrap kbb-topbar">
-        <button className="kbb-text-button" type="button" aria-expanded={language} onClick={() => setLanguage(v => !v)}>◎ English ▾</button>
-        {language && <span>Select a language: English</span>}
-        <label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)}/> High Contrast</label>
-        <div className="kbb-toplinks"><Link to="/service">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/">Log in</Link><Link to="/">About</Link></div>
-      </div>
-      <nav className="kbb-wrap kbb-nav" aria-label="Main navigation">
-        <Link to="/" className="kbb-logo">Alchemize Technologies</Link>
-        <div className="kbb-navlinks"><Link to="/">Products ▾</Link><Link to="/service">Solutions ▾</Link><a href="#kbb-pricing">Pricing</a><Link to="/knowledgebasesoftware">Resources ▾</Link></div><DemoButton/>
-      </nav>
-    </header>
+
     <main id="kbb-main">
       <div className="kbb-wrap kbb-breadcrumb"><Link to="/service">Service Hub</Link><span>›</span><span>Knowledge Base Agent</span></div>
       <section className="kbb-hero"><div className="kbb-wrap kbb-hero-grid">

@@ -23,7 +23,7 @@ const benefits = [
     image:
       "https://static.hsappstatic.net/academy-public-ui/static-1.13169/images/HS_Pictograms_Video_Player.svg",
     description:
-      "Creating a HubSpot Academy account is 100% free and gets you unlimited access to our complete library of education and free software tools. Create an account and never fill out a form for content again.",
+      "Creating a Alchemize Technologies Academy account is 100% free and gets you unlimited access to our complete library of education and free software tools. Create an account and never fill out a form for content again.",
   },
   {
     title: "It's personalized",
@@ -37,7 +37,7 @@ const benefits = [
     image:
       "https://static.hsappstatic.net/academy-public-ui/static-1.13169/images/HS_Pictograms_Global_Connection.svg",
     description:
-      "With our globally-recognized certifications across 5 languages, you can show off your skills and stand out to new or existing employers. Join over 250,000 other HubSpot Academy certified professionals now.",
+      "With our globally-recognized certifications across 5 languages, you can show off your skills and stand out to new or existing employers. Join over 250,000 other Alchemize Technologies Academy certified professionals now.",
   },
 ];
 
@@ -126,110 +126,9 @@ export default function ConversationCalling() {
     >
       {/* ================= TOP HEADER ================= */}
 
-      <div className="cc-top-header">
-        <div className="cc-container cc-top-inner">
-          <div className="cc-top-left">
-            <div className="cc-dropdown-wrapper">
-              <button
-                type="button"
-                className="cc-language-button"
-                aria-expanded={languageMenu}
-                onClick={() => {
-                  setLanguageMenu(!languageMenu);
-                  setAcademyMenu(false);
-                }}
-              >
-                ◎ English ▾
-              </button>
-
-              {languageMenu && (
-                <div className="cc-dropdown">
-                  <button
-                    type="button"
-                    onClick={() => setLanguageMenu(false)}
-                  >
-                    English ✓
-                  </button>
-                </div>
-              )}
-            </div>
-
-            <label className="cc-contrast-control">
-              High contrast
-
-              <input
-                type="checkbox"
-                checked={highContrast}
-                onChange={(e) =>
-                  setHighContrast(e.target.checked)
-                }
-              />
-
-              <span className="cc-switch" />
-            </label>
-          </div>
-
-          <div className="cc-top-right">
-            <a href={loginUrl}>Log in</a>
-
-            <a
-              href={signupUrl}
-              className="cc-top-signup"
-            >
-              Sign up for free courses
-            </a>
-          </div>
-        </div>
-      </div>
 
       {/* ================= ACADEMY NAVBAR ================= */}
 
-      <header className="cc-navbar">
-        <div className="cc-container cc-nav-inner">
-          <a href="https://academy.hubspot.com/">
-            <img
-              src={academyLogo}
-              alt="HubSpot Academy"
-              className="cc-logo"
-            />
-          </a>
-
-          <nav className="cc-nav-links">
-            <div className="cc-dropdown-wrapper">
-              <button
-                type="button"
-                aria-expanded={academyMenu}
-                onClick={() => {
-                  setAcademyMenu(!academyMenu);
-                  setLanguageMenu(false);
-                }}
-              >
-                Explore Academy ▾
-              </button>
-
-              {academyMenu && (
-                <div className="cc-dropdown cc-academy-menu">
-                  <a href="https://academy.hubspot.com/courses">
-                    Course Library
-                  </a>
-
-                  <a href="https://academy.hubspot.com/certification-overview">
-                    Certifications
-                  </a>
-
-                  <a href="https://academy.hubspot.com/">
-                    HubSpot Academy
-                  </a>
-                </div>
-              )}
-            </div>
-
-            <a href="https://academy.hubspot.com/what-is-hubspot-academy">
-              About
-            </a>
-          </nav>
-        </div>
-      </header>
 
       {/* ================= BREADCRUMB ================= */}
 
@@ -254,7 +153,7 @@ export default function ConversationCalling() {
       <section className="cc-hero">
         <div className="cc-container cc-hero-content">
           <p className="cc-eyebrow">
-            HubSpot Sales Calling Feature:
+            Alchemize Technologies Sales Calling Feature:
           </p>
 
           <h1>
@@ -262,7 +161,7 @@ export default function ConversationCalling() {
           </h1>
 
           <p className="cc-hero-description">
-            Learn how to connect your phone to HubSpot CRM
+            Learn how to connect your phone to Alchemize Technologies CRM
             and make calls from a contact record
           </p>
 
@@ -298,7 +197,7 @@ export default function ConversationCalling() {
 
             <p>
               A brief overview of how to set up and use
-              the calling feature inside HubSpot CRM
+              the calling feature inside Alchemize Technologies CRM
             </p>
           </div>
         </div>
@@ -323,7 +222,7 @@ export default function ConversationCalling() {
               <div className="cc-video-placeholder">
                 <img
                   src={academyLogo}
-                  alt="HubSpot Academy"
+                  alt="Alchemize Technologies Academy"
                   className="cc-video-logo"
                 />
 
@@ -385,13 +284,13 @@ export default function ConversationCalling() {
                 rel="noopener noreferrer"
                 className="cc-company-link"
               >
-                HubSpot ↗
+                Alchemize Technologies ↗
               </a>
 
               <p className="cc-instructor-description">
-                Kyle teaches sales and CRM courses at HubSpot
+                Kyle teaches sales and CRM courses at Alchemize Technologies
                 Academy. He is best known for his work on the
-                HubSpot Sales Software Certification and the
+                Alchemize Technologies Sales Software Certification and the
                 Sales Enablement Certification. He is the father
                 of three children, the lucky husband of an
                 equally lucky woman, and aspires to be the
@@ -462,11 +361,11 @@ export default function ConversationCalling() {
         <div className="cc-container">
           <img
             src={academyLogo}
-            alt="HubSpot Academy"
+            alt="Alchemize Technologies Academy"
             className="cc-footer-logo"
           />
 
-          <p>Copyright © 2026 HubSpot, Inc.</p>
+          <p>Copyright © 2026 Alchemize Technologies, Inc.</p>
 
           <div className="cc-footer-links">
             <a href="https://legal.hubspot.com/legal-stuff">
@@ -553,7 +452,7 @@ export default function ConversationCalling() {
       {chatOpen && (
         <section className="cc-chat-panel">
           <div className="cc-chat-header">
-            <strong>HubSpot Academy</strong>
+            <strong>Alchemize Technologies Academy</strong>
 
             <button
               type="button"
@@ -566,7 +465,7 @@ export default function ConversationCalling() {
 
           <div className="cc-chat-body">
             <div className="cc-chat-message">
-              Hi! 👋 Welcome to HubSpot Academy.
+              Hi! 👋 Welcome to Alchemize Technologies Academy.
               How can we help you today?
             </div>
 

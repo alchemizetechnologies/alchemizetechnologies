@@ -6,7 +6,7 @@ import MarketingFooter from "../shared/MarketingFooter";
 
 const benefits = [
   "Stay inside your CRM instead of switching tools",
-  "Make a to-do list and take action directly within HubSpot",
+  "Make a to-do list and take action directly within Alchemize Technologies",
   "Review upcoming meetings and easily build customer relationships"
 ];
 
@@ -27,14 +27,14 @@ const features = [
   {
     title: "Stay in sync without slowing down.",
     description:
-      "HubSpot’s task management software makes seeing all your prospect details in one place easy. Sync your calendar and connect to meetings quickly and directly from HubSpot. See a live feed of prospects as they open emails, browse web pages, or browse sales collateral.",
+      "Alchemize Technologies’s task management software makes seeing all your prospect details in one place easy. Sync your calendar and connect to meetings quickly and directly from Alchemize Technologies. See a live feed of prospects as they open emails, browse web pages, or browse sales collateral.",
     image: "Sync calendar with task",
     reverse: false
   },
   {
     title: "Optimize your process for faster selling.",
     description:
-      "Flow from one task to the next with all the information you need in your task queue. Add new tasks from HubSpot workflows, your email inbox, or your to-do list. Call and email prospects, or connect over social, all without leaving HubSpot.",
+      "Flow from one task to the next with all the information you need in your task queue. Add new tasks from Alchemize Technologies workflows, your email inbox, or your to-do list. Call and email prospects, or connect over social, all without leaving Alchemize Technologies.",
     image: "Prioritizing tasks using queues",
     reverse: true
   },
@@ -82,8 +82,8 @@ const faqs = [
     "Popular features include task lists, reminders, due dates, task queues, activity tracking, calendar integration, team assignments, workflow automation, and reporting."
   ],
   [
-    "How much does HubSpot’s task management software cost?",
-    "HubSpot offers task management capabilities within its free CRM tools. Additional automation, reporting, and advanced features may depend on your subscription."
+    "How much does Alchemize Technologies’s task management software cost?",
+    "Alchemize Technologies offers task management capabilities within its free CRM tools. Additional automation, reporting, and advanced features may depend on your subscription."
   ],
   [
     "Can I access tasks on my mobile device?",
@@ -271,119 +271,7 @@ export default function TaskActivities() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="ta-header">
 
-        <div className="ta-wrap ta-topbar">
-
-          <select
-            className="ta-language"
-            aria-label="Select a language"
-            value={language}
-            onChange={event => {
-              const selected = event.target.value;
-
-              setLanguage(selected);
-
-              if (selected !== "English") {
-                setModal({
-                  title: selected,
-                  text: "Translation is not available yet. This page currently displays English content."
-                });
-              }
-            }}
-          >
-
-            <option value="English">English</option>
-            <option value="Deutsch">Deutsch</option>
-            <option value="Español">Español</option>
-            <option value="Français">Français</option>
-            <option value="日本語">日本語</option>
-            <option value="Português">Português</option>
-
-          </select>
-
-          <button
-            type="button"
-            aria-pressed={contrast}
-            onClick={() =>
-              setContrast(value => !value)
-            }
-          >
-            High Contrast
-          </button>
-
-          <button
-            type="button"
-            onClick={() =>
-              unavailable("Customer Support")
-            }
-          >
-            Customer Support
-          </button>
-
-          <button
-            type="button"
-            onClick={() =>
-              unavailable("Contact Sales")
-            }
-          >
-            Contact Sales
-          </button>
-
-          <button
-            type="button"
-            onClick={() => unavailable("Log in")}
-          >
-            Log in
-          </button>
-
-        </div>
-
-        {/* ================= MAIN NAVIGATION ================= */}
-
-        <nav className="ta-wrap ta-nav">
-
-          <Link to="/" className="ta-logo">
-            Alchemize
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => unavailable("About")}
-          >
-            About
-          </button>
-
-          <Link to="/fullyintegratedsmartcrm">
-            Products
-          </Link>
-
-          <Link to="/customerplatform">
-            Solutions
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => unavailable("Pricing")}
-          >
-            Pricing
-          </button>
-
-          <a href="#ta-resources">
-            Resources
-          </a>
-
-          <div className="ta-nav-actions">
-
-            {freeButton}
-
-            {demoButton}
-
-          </div>
-
-        </nav>
-
-      </header>
 
       <main id="ta-main">
 
@@ -501,7 +389,7 @@ export default function TaskActivities() {
 
               <p>
                 Rather than juggling tabs, keep track of
-                all your to-dos in one place. HubSpot’s
+                all your to-dos in one place. Alchemize Technologies’s
                 task dashboard gives you a personalized
                 command center with all your tasks,
                 meetings, and contact details in one place.
@@ -823,11 +711,11 @@ export default function TaskActivities() {
 
             <div className="ta-heading">
 
-              <h2>Popular Features in HubSpot</h2>
+              <h2>Popular Features in Alchemize Technologies</h2>
 
               <p>
                 Task management software is available
-                for free. Explore additional HubSpot
+                for free. Explore additional Alchemize Technologies
                 features below.
               </p>
 

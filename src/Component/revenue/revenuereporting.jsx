@@ -95,10 +95,7 @@ export default function RevenueReporting() {
   }
   return (
     <div className="rr-page">
-      <header className="rr-header">
-        <div className="rr-container rr-topbar"><a href="#rr-main">Skip to content</a><label><span className="rr-sr">Select a language</span><select defaultValue="English"><option>English</option></select></label><form className="rr-header-search" onSubmit={e => {e.preventDefault(); matches[current]?.scrollIntoView({behavior:"smooth",block:"center"});}}><input aria-label="Search the Knowledge Base (this article)" placeholder="Search the Knowledge Base" value={query} onChange={e => setQuery(e.target.value)} /></form><Link to="/revenue">Go to my account</Link><Link className="rr-btn rr-outline" to="/demo">Get a demo</Link><Link className="rr-btn" to="/signup">Get started free</Link></div>
-        <div className="rr-container rr-brandbar"><Link to="/knowledgebasebeta" className="rr-brand">Alchemize Technologies <span>Knowledge Base</span></Link><nav aria-label="Knowledge Base navigation"><Link to="/service">Help Center</Link><Link to="/knowledgebasebeta">Documentation</Link><Link to="/knowledgebasetutorials">Training</Link><Link to="/knowledgebasearticles">Community</Link><Link to="/billingmodel">Blogs</Link></nav></div>
-      </header>
+      <a href="#rr-main">Skip to content</a>
       <main id="rr-main" className="rr-container">
         <div className="rr-breadcrumb"><Link to="/knowledgebasebeta">Knowledge Base</Link><span>›</span><Link to="/revenue">Reporting &amp; Data</Link><span>›</span><a href="#rr-types">Reports</a><span>›</span><span>Create reports in the revenue analytics suite</span></div>
         <div className="rr-layout">

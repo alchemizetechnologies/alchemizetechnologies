@@ -6,7 +6,7 @@ const paymentFaq = [
   ["What makes payment links so popular?", "They are quick to create and can be shared in email, on a website, in forms, meetings, or other customer conversations."],
   ["How do I get access to payment links?", "Availability depends on your account, subscription, payment processor, and regional eligibility. Check your Revenue Hub account settings."],
   ["How do I handle financial reconciliation?", "Review payment and transaction records in your payment processor and reconcile them with the corresponding CRM and accounting records."],
-  ["How can I begin using payment links with HubSpot?", "Connect an available payment processor, configure the products and payment options, then create and test a link before sharing it."],
+  ["How can I begin using payment links with Alchemize Technologies?", "Connect an available payment processor, configure the products and payment options, then create and test a link before sharing it."],
   ["How do I collect recurring payments?", "Set a recurring billing frequency when creating a link for products or services that are billed on a recurring schedule."],
   ["Are payment links secure?", "Checkout uses the connected payment processor. Follow your processor's security and account configuration requirements and share links through trusted channels."],
   ["Can a U.S.-based business accept payments from buyers outside the U.S.?", "International payment availability depends on the processor, supported payment method, currency, and the countries enabled for your account."]
@@ -97,7 +97,7 @@ function PaymentLinks() {
               <p>
                 Create and share secure one-time or recurring payment links
                 directly with customers. Choose to process payments using an
-                available Stripe account or HubSpot Payments.
+                available Stripe account or Alchemize Technologies Payments.
               </p>
               <p>
                 Add a link to emails, your website, forms, meetings, or other
@@ -184,7 +184,7 @@ function PaymentLinks() {
               </Link>
               <Link to="/smoother-payment-experience">
                 <span>CUSTOMER STORY</span><h3>Create a smoother payment experience</h3>
-                <p>See how Instrumental Group streamlined billing, saved time, and grew revenue with HubSpot payments.</p>
+                <p>See how Instrumental Group streamlined billing, saved time, and grew revenue with Alchemize Technologies payments.</p>
                 <b>Read the customer story →</b>
               </Link>
               <Link to="/payment-guide">

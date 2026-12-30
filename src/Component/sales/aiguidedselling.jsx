@@ -86,7 +86,7 @@ const resources = [
     image: "https://www.hubspot.com/hubfs/DO%20NOT%20USE-%202025%20Rebrand%20Feature%20B%20%5Bcontact%20Teenie%20Rose%5D/DO%20NOT%20USE-%20Related%20Resources%20Pictograms-%20contact%20Teenie%20Rose%20for%20usage/HS_Pictograms_Generate%20Leads.svg",
     imageAlt: "Lead generation pictogram",
     label: "PROSPECTING COURSE",
-    title: "Prospecting in HubSpot course",
+    title: "Prospecting in Alchemize Technologies course",
     description:
       "Learn a practical approach to identifying prospects that fit your business.",
     href: "/sales-prospecting-course",

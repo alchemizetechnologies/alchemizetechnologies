@@ -26,7 +26,7 @@ const features = [
   {
     title: "Keep tools connected",
     description:
-      "Stop juggling disconnected systems that create data gaps and manual work. Set up integrations between HubSpot and your essential tools in minutes, with no coding or technical expertise required. Your customer data flows seamlessly between platforms, eliminating the silos that slow down your teams.",
+      "Stop juggling disconnected systems that create data gaps and manual work. Set up integrations between Alchemize Technologies and your essential tools in minutes, with no coding or technical expertise required. Your customer data flows seamlessly between platforms, eliminating the silos that slow down your teams.",
     image: "",
     label: "App Integrations",
     reverse: false
@@ -55,7 +55,7 @@ const resources = [
   {
     title: "What is Data Sync?",
     description:
-      "Learn more about setting up data sync in HubSpot.",
+      "Learn more about setting up data sync in Alchemize Technologies.",
     action: "Read the data sync article",
     image: "",
     path: "/whatdatasync"
@@ -82,11 +82,11 @@ const resources = [
 
 const faqs = [
   [
-    "What data can I sync between HubSpot and other apps?",
+    "What data can I sync between Alchemize Technologies and other apps?",
     "Depending on the integration, you can synchronize supported customer records such as contacts, companies, deals, products, and other business information between connected applications."
   ],
   [
-    "What HubSpot subscription do I need for data sync?",
+    "What Alchemize Technologies subscription do I need for data sync?",
     "Data sync availability depends on the integration and your subscription. Advanced field mappings and additional functionality may require a paid plan."
   ],
   [
@@ -266,111 +266,7 @@ export default function DataSync() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="ds-header">
 
-        <div className="ds-wrap ds-topbar">
-
-          <select
-            aria-label="Select a language"
-            value={language}
-            onChange={event => {
-              setLanguage(event.target.value);
-
-              if (event.target.value !== "English") {
-                setModal({
-                  title: "Language selection",
-                  text:
-                    "Translation is not available yet. This page currently displays English content."
-                });
-              }
-            }}
-          >
-            <option>English</option>
-            <option>Deutsch</option>
-            <option>Español</option>
-            <option>Français</option>
-            <option>Português</option>
-            <option>日本語</option>
-          </select>
-
-          <button
-            type="button"
-            aria-pressed={contrast}
-            onClick={() =>
-              setContrast(previous => !previous)
-            }
-          >
-            High Contrast
-          </button>
-
-          <button
-            type="button"
-            onClick={() =>
-              unavailable("Customer Support")
-            }
-          >
-            Customer Support
-          </button>
-
-          <button
-            type="button"
-            onClick={() =>
-              unavailable("Contact Sales")
-            }
-          >
-            Contact Sales
-          </button>
-
-          <button
-            type="button"
-            onClick={() => unavailable("Log in")}
-          >
-            Log in
-          </button>
-
-        </div>
-
-        {/* ================= MAIN NAVIGATION ================= */}
-
-        <nav className="ds-wrap ds-nav">
-
-          <Link to="/" className="ds-logo">
-            Alchemize
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => unavailable("About")}
-          >
-            About
-          </button>
-
-          <Link to="/fullyintegratedsmartcrm">
-            Products
-          </Link>
-
-          <Link to="/customerplatform">
-            Solutions
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => unavailable("Pricing")}
-          >
-            Pricing
-          </button>
-
-          <a href="#ds-resources">
-            Resources
-          </a>
-
-          <div className="ds-nav-actions">
-            {freeButton}
-          </div>
-
-        </nav>
-
-      </header>
 
       <main id="ds-main">
 

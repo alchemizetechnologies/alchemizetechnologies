@@ -25,7 +25,7 @@ const limitations = [
 
 const generalSettings = [
   ["Set up invoice permissions", "Control who can view, create, and edit invoices. A core or hub seat is required to create or edit invoices."],
-  ["Add a logo and brand colors", "The invoice can use the logo and colors from the HubSpot brand default settings."],
+  ["Add a logo and brand colors", "The invoice can use the logo and colors from the Alchemize Technologies brand default settings."],
   ["Set default payment options", "Choose the payment methods invoices accept by default in payments settings."],
   ["Connect a domain", "Invoices use the primary connected domain by default, or a connected domain selected when creating an invoice."]
 ];
@@ -50,7 +50,7 @@ function SetupInvoices() {
             <h1>Set up invoices for your buyers</h1>
             <p className="dl-article-deck">
               Send invoices, track receivables, and collect payments through
-              HubSpot Payments, Stripe, or a manual paid status.
+              Alchemize Technologies Payments, Stripe, or a manual paid status.
             </p>
             <div className="dl-article-meta">
               <span>Last updated: October 28, 2026</span>
@@ -68,8 +68,8 @@ function SetupInvoices() {
             </div>
 
             <p className="dl-article-lead">
-              HubSpot invoices let you send invoices, track receivables, and
-              collect payments from buyers using HubSpot Payments, Stripe
+              Alchemize Technologies invoices let you send invoices, track receivables, and
+              collect payments from buyers using Alchemize Technologies Payments, Stripe
               payment processing, or a manually recorded paid status.
             </p>
 
@@ -130,7 +130,7 @@ function SetupInvoices() {
               <p className="pa-eyebrow">SETUP · INVOICE NUMBERS</p>
               <h2>Customize the invoice prefix and starting number</h2>
               <p>
-                HubSpot invoices use the prefix INV and start at 1001 by default.
+                Alchemize Technologies invoices use the prefix INV and start at 1001 by default.
                 Customize these values to prevent invoice numbers from overlapping
                 with your existing accounting system.
               </p>

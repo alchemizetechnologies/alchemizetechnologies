@@ -79,7 +79,7 @@ function ArticleContent() {
         <li>Click <strong>Get Started.</strong></li>
         <li>Enter a <strong>Portal name.</strong> This is the title that'll appear in the browser tab when customers are logged into the support portal.</li>
         <li>Click the <strong>Portal domain</strong> dropdown menu and select a domain. In the <strong>Slug</strong> field, enter the slug that'll appear at the end of your URL.
-          <ul><li>If you don't have a domain connected, learn how to connect a domain to Alchemize Technologies.</li><li>Support portals hosted on a Alchemize Technologies provided system domain (e.g., hs-sites or hubspotpagebuilder) will not send membership emails to a membership access group.</li><li>The support portal will appear in the primary language set for your domain.<ul><li>If you change your domain's language in your Domains &amp; URLs settings, the support portal language will also update. Learn more about managing your domain languages.</li><li>To translate your support portal into other languages, learn how to translate the support portal.</li></ul></li></ul>
+          <ul><li>If you don't have a domain connected, learn how to connect a domain to Alchemize Technologies.</li><li>Support portals hosted on a Alchemize Technologies provided system domain (e.g., hs-sites or Alchemize Technologiespagebuilder) will not send membership emails to a membership access group.</li><li>The support portal will appear in the primary language set for your domain.<ul><li>If you change your domain's language in your Domains &amp; URLs settings, the support portal language will also update. Learn more about managing your domain languages.</li><li>To translate your support portal into other languages, learn how to translate the support portal.</li></ul></li></ul>
           <ArticleImage file="customer-portal-domain-name" />
         </li>
         <li>Click <strong>Next: Select form.</strong><ul><li>If you don't want to connect a form to your support portal, click <strong>No support form.</strong></li><li>To create and connect a support form, click <strong>Create a basic support form</strong> and enter the following fields:<ul><li><strong>Button text to open form:</strong> the text users click to open the support form.</li><li><strong>Form title:</strong> the name of the support form shown at the top of the form.</li></ul></li></ul><ArticleImage file="customer-portal-support-form" form /></li>
@@ -119,14 +119,7 @@ export function CustomerPortalArticle() {
   }
   return <div className="scp-page">
     <a className="scp-skip" href="#scp-article">Skip to content</a>
-    <header className="scp-header">
-      <div className="scp-wrap scp-topbar">
-        <div className="scp-language"><button type="button" onClick={() => setLanguage(v => !v)} aria-expanded={language}>◎ English : Select a language ▾</button>{language && <div className="scp-language-menu">English ✓</div>}</div>
-        <form className="scp-top-search" onSubmit={e => { e.preventDefault(); search.current?.focus(); search.current?.scrollIntoView({ block: "center" }); }}><input aria-label="Search the Knowledge Base" placeholder="Search the Knowledge Base" value={query} onChange={e => setQuery(e.target.value)} /><button type="submit" aria-label="Find in this article">⌕</button></form>
-        <div className="scp-top-actions"><Link to="/">Go to my account</Link><Link className="scp-button scp-outline" to="/demo">Get a demo</Link><Link className="scp-button" to="/signup">Get started free</Link></div>
-      </div>
-      <div className="scp-wrap scp-nav"><Link to="/knowledgebasesoftware" className="scp-logo">Alchemize Technologies <span>Knowledge Base</span></Link><nav aria-label="Knowledge Base navigation"><Link to="/knowledgebasesoftware">Help Center</Link><Link to="/knowledgebasearticles">Documentation ▾</Link><Link to="/academy-course">Training</Link><Link to="/service">Community</Link><Link to="/marketing">Blogs</Link></nav></div>
-    </header>
+
     <div className="scp-wrap scp-breadcrumb"><Link to="/knowledgebasesoftware">Knowledge Base</Link><span>›</span><Link to="/smartcrm">CRM</Link><span>›</span><Link to="/deskworkspace">Inbox</Link><span>›</span><span>Set up a support portal</span></div>
     <main className="scp-wrap scp-layout">
       <article className="scp-article" id="scp-article" ref={article}>{highlight(ArticleContent(), query.trim())}

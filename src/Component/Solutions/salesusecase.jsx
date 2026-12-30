@@ -43,7 +43,7 @@ function CasePanel({ item }) {
     <h4>The Challenge</h4><p>{item.challenge}</p>
     <h4>The Transformation</h4><p>{item.transformation}</p>
     <h4>Key Outcomes</h4><ul>{item.outcomes.map(x => <li key={x}>{x}</li>)}</ul>
-    <p className="su-note">Original HubSpot customer case study supplied in the reference. Full external case-study URL not supplied.</p>
+    <p className="su-note">Original Alchemize Technologies customer case study supplied in the reference. Full external case-study URL not supplied.</p>
   </article>;
 }
 
@@ -52,14 +52,14 @@ export default function SalesUseCase({ content: c }) {
   const [contrast, setContrast] = useState(false);
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return <main className={`su-page ${contrast ? "su-contrast" : ""}`}>
-    <div className="su-utility"><div className="su-wrap su-utility-inner"><a href="#su-main">Skip to content</a><span>English</span><label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label><Link to="/sales">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/">Log in</Link></div></div>
+    <a href="#su-main">Skip to content</a>
     <header className="su-hero" id="su-main"><div className="su-wrap su-split">
       <div><div className="su-breadcrumb"><Link to="/generateleads">Home</Link> / <Link to="/sales">Sales Hub</Link></div><h1>{c.title}</h1>{c.subtitle && <h2>{c.subtitle}</h2>}<p>{c.intro}</p><Actions /></div>
       <Visual title={c.hero} rows={c.steps.map(s => s.title)} />
     </div></header>
-    <section className="su-section su-roi"><div className="su-wrap"><h2>{c.roiTitle}</h2><p>{c.roiIntro}</p><details className="su-roi-details"><summary>Download ROI report — source information</summary><p>Original report file or download URL was not supplied. The figures below reproduce the supplied HubSpot reference and are not verified Alchemize Technologies results.</p></details><Stats values={c.stats}/><p className="su-note">Source: supplied HubSpot Sales Hub reference. Figures are not Alchemize Technologies customer outcomes.</p></div></section>
+    <section className="su-section su-roi"><div className="su-wrap"><h2>{c.roiTitle}</h2><p>{c.roiIntro}</p><details className="su-roi-details"><summary>Download ROI report — source information</summary><p>Original report file or download URL was not supplied. The figures below reproduce the supplied Alchemize Technologies reference and are not verified Alchemize Technologies results.</p></details><Stats values={c.stats}/><p className="su-note">Source: supplied Alchemize Technologies Sales Hub reference. Figures are not Alchemize Technologies customer outcomes.</p></div></section>
     <nav className="su-anchor-nav" aria-label="Page sections"><div className="su-wrap">{[["problem","Problem"],["solution","Solution"],["cases","Case Studies"],["faq","FAQs"]].map(([id,label]) => <a key={id} href={`#su-${id}`}>{label}</a>)}</div></nav>
-    <section className="su-section" id="su-problem"><div className="su-wrap su-narrow"><h2>{c.problemTitle}</h2>{c.problem.map(p => <p key={p}>{p}</p>)}<blockquote>{c.quote}<cite>{c.author}</cite><small>Original customer testimonial from supplied HubSpot material.</small></blockquote>{c.problemEnd.map(p => <p key={p}>{p}</p>)}</div></section>
+    <section className="su-section" id="su-problem"><div className="su-wrap su-narrow"><h2>{c.problemTitle}</h2>{c.problem.map(p => <p key={p}>{p}</p>)}<blockquote>{c.quote}<cite>{c.author}</cite><small>Original customer testimonial from supplied Alchemize Technologies material.</small></blockquote>{c.problemEnd.map(p => <p key={p}>{p}</p>)}</div></section>
     <section className="su-section su-solution" id="su-solution"><div className="su-wrap"><div className="su-center"><h2>{c.solutionTitle}</h2><p>{c.solutionIntro}</p></div><Comparison rows={c.table}/>
       <div className="su-steps">{c.steps.map((step,index) => <article className="su-step" key={step.title}>
         <div className={`su-split ${index % 2 ? "su-reverse" : ""}`}><div><span className="su-kicker">{step.title}</span><h3>{step.question}</h3><p>{step.description}</p><ul>{step.points.map((point,i) => <li key={point}>{step.links[i] ? <Link to={step.links[i]}>{point}</Link> : point}</li>)}</ul></div><Visual title={step.visual} rows={step.points}/></div>

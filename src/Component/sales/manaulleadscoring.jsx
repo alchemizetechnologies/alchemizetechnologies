@@ -183,7 +183,7 @@ function LeadScoreCalculator() {
 export default function ManualLeadScoring() {
   return (
     <CustomerBlogLayout
-      title="How to Use Manual Lead Scoring in HubSpot"
+      title="How to Use Manual Lead Scoring in Alchemize Technologies"
       author="Kyle Jepson"
       authorImage="kyle-jepson.webp"
       date="April 04, 2025"
@@ -236,18 +236,18 @@ export default function ManualLeadScoring() {
         Product availability may change.
       </div>
 
-      <h2>The HubSpot Score Property</h2>
+      <h2>The Alchemize Technologies Score Property</h2>
 
       <p>
         The manual lead scoring model described in this article uses a
-        contact property called HubSpot Score. You can configure the
+        contact property called Alchemize Technologies Score. You can configure the
         property through your account's property settings.
       </p>
 
       <figure className="cbl-figure">
         <BlogImage
           file="score-property.webp"
-          alt="HubSpot Score property settings"
+          alt="Alchemize Technologies Score property settings"
         />
       </figure>
 
@@ -436,7 +436,7 @@ export default function ManualLeadScoring() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          HubSpot Community
+          Alchemize Technologies Community
         </a>{" "}
         to explore tips, discussions, and product updates.
       </p>
@@ -444,7 +444,7 @@ export default function ManualLeadScoring() {
       <p>
         Recommended article:{" "}
         <Link to="/user-permissions">
-          Granting User Permissions to HubSpot Using Roles
+          Granting User Permissions to Alchemize Technologies Using Roles
         </Link>
       </p>
     </CustomerBlogLayout>

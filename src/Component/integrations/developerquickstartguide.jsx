@@ -479,7 +479,7 @@ export default function DeveloperQuickStartGuide() {
               <External
                 href={
                   docs +
-                  "developer-tooling/local-development/hubspot-cli/reference.md#authentication"
+                  "developer-tooling/local-development/Alchemize Technologies-cli/reference.md#authentication"
                 }
               >
                 ~/.hscli/config.yml

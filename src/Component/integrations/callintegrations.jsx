@@ -32,7 +32,7 @@ const integrations = [
     description: "Manage customer calls and build more personal business conversations."
   },
   {
-    name: "Zoom Phone for HubSpot",
+    name: "Zoom Phone for Alchemize Technologies",
     provider: "Zoom Video Communications",
     installs: "5K",
     category: "Calling",
@@ -144,7 +144,7 @@ const integrations = [
     description: "Connect Vonage communications with your CRM processes."
   },
   {
-    name: "8x8 for HubSpot",
+    name: "8x8 for Alchemize Technologies",
     provider: "8x8",
     installs: "700+",
     category: "Calling",
@@ -187,7 +187,7 @@ const integrations = [
   },
   {
     name: "PhoneBurner Data Sync",
-    provider: "HubSpot",
+    provider: "Alchemize Technologies",
     installs: "500+",
     category: "CRM sync",
     description: "Synchronize supported PhoneBurner data with your CRM."
@@ -299,7 +299,7 @@ const integrations = [
   },
   {
     name: "How to Make Phone Calls More Effectively",
-    provider: "HubSpot",
+    provider: "Alchemize Technologies",
     installs: "300+",
     category: "Calling",
     description: "Learn approaches for preparing and managing sales calls."
@@ -340,7 +340,7 @@ const integrations = [
     description: "Connect contact center calling and AI-assisted workflows."
   },
   {
-    name: "MiiTel Phone for HubSpot",
+    name: "MiiTel Phone for Alchemize Technologies",
     provider: "RevComm",
     installs: "200+",
     category: "Conversation intelligence",

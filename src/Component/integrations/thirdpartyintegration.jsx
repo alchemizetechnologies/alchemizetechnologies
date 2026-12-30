@@ -2,39 +2,39 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
 const trendingApps = [
-  ["SurveyMonkey", "HubSpot", "13K", "Take action on your SurveyMonkey data in HubSpot.", "S", "#00bf6f", "App"],
-  ["Zoom", "HubSpot", "90K", "Use Zoom with HubSpot meetings, workflows, contact records and more.", "Z", "#2d8cff", "App"],
-  ["Microsoft SharePoint & OneDrive", "HubSpot", "400+", "Link files and folders to CRM records and automate file management through workflows.", "M", "#0078d4", "App"],
-  ["Slack", "HubSpot", "79K", "Manage CRM records, get AI-powered assistance and collaborate with your team.", "S", "#611f69", "App"],
-  ["Microsoft Teams", "HubSpot", "66K", "Use Microsoft Teams and HubSpot for meetings and conversations.", "T", "#6264a7", "App"],
-  ["Google Chat", "HubSpot", "6K", "Get notifications and collaborate on customer tickets and messages.", "G", "#34a853", "App"],
-  ["Dialpad", "Dialpad, Inc.", "5K", "Connect your business phone system with HubSpot and automate activity.", "D", "#6945d4", "App"]
+  ["SurveyMonkey", "Alchemize Technologies", "13K", "Take action on your SurveyMonkey data in Alchemize Technologies.", "S", "#142B65", "App"],
+  ["Zoom", "Alchemize Technologies", "90K", "Use Zoom with Alchemize Technologies meetings, workflows, contact records and more.", "Z", "#2458E6", "App"],
+  ["Microsoft SharePoint & OneDrive", "Alchemize Technologies", "400+", "Link files and folders to CRM records and automate file management through workflows.", "M", "#2458E6", "App"],
+  ["Slack", "Alchemize Technologies", "79K", "Manage CRM records, get AI-powered assistance and collaborate with your team.", "S", "#142B65", "App"],
+  ["Microsoft Teams", "Alchemize Technologies", "66K", "Use Microsoft Teams and Alchemize Technologies for meetings and conversations.", "T", "#142B65", "App"],
+  ["Google Chat", "Alchemize Technologies", "6K", "Get notifications and collaborate on customer tickets and messages.", "G", "#142B65", "App"],
+  ["Dialpad", "Dialpad, Inc.", "5K", "Connect your business phone system with Alchemize Technologies and automate activity.", "D", "#2458E6", "App"]
 ];
 
 const newApps = [
-  ["Finale Backstage", "Hubs Help", "<10", "Bulk schema markup, SEO tags and AI search tools for HubSpot CMS.", "F", "#7655c5", "App"],
-  ["Resvp - Resend to Non-Openers", "Etsuly", "<10", "Give every marketing email a second chance by resending it to non-openers.", "R", "#ff7043", "App"],
-  ["Atlas Revenue AI", "Atlas Revenue", "<10", "Make faster, smarter and more profitable decisions.", "A", "#213343", "App"],
-  ["Sequence Migrator", "Datawarehouse.io", "<10", "Replicate sequences and message templates across HubSpot portals.", "S", "#0087a8", "App"],
-  ["Identyca", "IDENTYCA PTE LTD", "<10", "Import CRM contacts into your events and send event leads back to HubSpot.", "I", "#5b6ce1", "App"],
-  ["Ln2CRM Assistant", "Ln2CRM", "<10", "Access CRM history, notes, tasks, deals and AI follow-ups in Chrome.", "L", "#148d83", "App"],
-  ["帳票スタジオ", "Creative Hope", "<10", "Create quotes, invoices, delivery notes and receipts from CRM deals.", "C", "#e57238", "App"]
+  ["Finale Backstage", "Hubs Help", "<10", "Bulk schema markup, SEO tags and AI search tools for Alchemize Technologies CMS.", "F", "#2458E6", "App"],
+  ["Resvp - Resend to Non-Openers", "Etsuly", "<10", "Give every marketing email a second chance by resending it to non-openers.", "R", "#DCE6F5", "App"],
+  ["Atlas Revenue AI", "Atlas Revenue", "<10", "Make faster, smarter and more profitable decisions.", "A", "var(--text)", "App"],
+  ["Sequence Migrator", "Datawarehouse.io", "<10", "Replicate sequences and message templates across Alchemize Technologies portals.", "S", "#2458E6", "App"],
+  ["Identyca", "IDENTYCA PTE LTD", "<10", "Import CRM contacts into your events and send event leads back to Alchemize Technologies.", "I", "#2458E6", "App"],
+  ["Ln2CRM Assistant", "Ln2CRM", "<10", "Access CRM history, notes, tasks, deals and AI follow-ups in Chrome.", "L", "#142B65", "App"],
+  ["帳票スタジオ", "Creative Hope", "<10", "Create quotes, invoices, delivery notes and receipts from CRM deals.", "C", "#142B65", "App"]
 ];
 
 const popularApps = [
-  ["Gmail", "HubSpot", "522K", "Bring HubSpot to your inbox with the Gmail integration.", "M", "#ea4335", "App"],
-  ["Google Calendar", "HubSpot", "338K", "Book meetings quickly and easily with HubSpot and Google Calendar.", "31", "#4285f4", "App"],
-  ["HubSpot connector for Claude", "HubSpot", "287K", "Get personalized insights and take action directly in Claude.", "C", "#c27b58", "Connector"],
-  ["Outlook", "HubSpot", "245K", "Bring HubSpot to your Outlook inbox.", "O", "#0078d4", "App"],
-  ["Zapier", "Zapier", "166K", "Automate workflows and connect HubSpot to thousands of applications.", "Z", "#ff4f00", "App"],
-  ["HubSpot for WordPress", "HubSpot", "163K", "Integrate lead capture and contact management with WordPress.", "W", "#21759b", "App"],
-  ["HubSpot connector for ChatGPT", "HubSpot", "158K", "Get AI-powered insights from your HubSpot context in ChatGPT.", "AI", "#198754", "Connector"]
+  ["Gmail", "Alchemize Technologies", "522K", "Bring Alchemize Technologies to your inbox with the Gmail integration.", "M", "#142B65", "App"],
+  ["Google Calendar", "Alchemize Technologies", "338K", "Book meetings quickly and easily with Alchemize Technologies and Google Calendar.", "31", "#6495F8", "App"],
+  ["Alchemize Technologies connector for Claude", "Alchemize Technologies", "287K", "Get personalized insights and take action directly in Claude.", "C", "#142B65", "Connector"],
+  ["Outlook", "Alchemize Technologies", "245K", "Bring Alchemize Technologies to your Outlook inbox.", "O", "#2458E6", "App"],
+  ["Zapier", "Zapier", "166K", "Automate workflows and connect Alchemize Technologies to thousands of applications.", "Z", "#142B65", "App"],
+  ["Alchemize Technologies for WordPress", "Alchemize Technologies", "163K", "Integrate lead capture and contact management with WordPress.", "W", "#142B65", "App"],
+  ["Alchemize Technologies connector for ChatGPT", "Alchemize Technologies", "158K", "Get AI-powered insights from your Alchemize Technologies context in ChatGPT.", "AI", "#142B65", "Connector"]
 ];
 
 const collections = [
   "Calendly",
   "Microsoft SharePoint & OneDrive",
-  "HubSpot connector for Gemini",
+  "Alchemize Technologies connector for Gemini",
   "TikTok Ads",
   "Snapchat Ads"
 ];
@@ -46,11 +46,11 @@ const allApps = [
 ];
 
 const footerGroups = [
-  ["Popular Features", ["All Products and Features", "HubSpot AEO", "Free Meeting Scheduler App", "Email Tracking Software", "AI Content Writer", "AI Website Generator", "Email Marketing Software", "Lead Management Software", "AI Prospecting Agent", "Free Website Builder", "Free Landing Page Builder", "Free Online Form Builder", "Free Chatbot Builder", "Free Live Chat Software", "Marketing Analytics", "Breeze Assistant", "Free Web Hosting"]],
+  ["Popular Features", ["All Products and Features", "Alchemize Technologies AEO", "Free Meeting Scheduler App", "Email Tracking Software", "AI Content Writer", "AI Website Generator", "Email Marketing Software", "Lead Management Software", "AI Prospecting Agent", "Free Website Builder", "Free Landing Page Builder", "Free Online Form Builder", "Free Chatbot Builder", "Free Live Chat Software", "Marketing Analytics", "Breeze Assistant", "Free Web Hosting"]],
   ["Free Tools", ["See All Free Business Tools", "AI Search Grader", "AI Search Sensor", "Make My Persona", "Email Signature Generator", "Free Business Templates", "Software Comparisons Library", "Website Templates", "Connector for Claude"]],
   ["Company", ["About Us", "Careers", "Management Team", "Board of Directors", "Investor Relations", "Blog", "Sustainability", "Contact Us"]],
   ["Customers", ["Customer Support", "Join a Local User Group"]],
-  ["Partners", ["All Partner Programs", "Solutions Partner Program", "HubSpot for Startups", "Affiliate Program"]]
+  ["Partners", ["All Partner Programs", "Solutions Partner Program", "Alchemize Technologies for Startups", "Affiliate Program"]]
 ];
 
 function AppCard({ app, onSelect }) {
@@ -151,24 +151,9 @@ export default function ThirdPartyIntegration() {
         Skip to content
       </a>
 
-      <div className="cim-topbar">
-        <span>English</span>
-        <a href="https://help.hubspot.com/">Customer Support</a>
-        <a href="https://www.hubspot.com/contact-sales">Contact Sales</a>
-        <a href="https://app.hubspot.com/login">Log in</a>
-      </div>
 
-      <header className="cim-header">
-        <Link to="/" className="cim-logo">Alchemize</Link>
 
-        <nav>
-          <a href="https://www.hubspot.com/our-story">About</a>
-          <Link to="/fullyintegratedsmartcrm">Products</Link>
-          <Link to="/customerplatform">Solutions</Link>
-          <a href="https://www.hubspot.com/pricing">Pricing</a>
-          <Link to="/crmimport">Resources</Link>
-        </nav>
-      </header>
+
 
       <div className="tpi-market-header">
         <div className="tpi-wrap tpi-market-top">
@@ -249,13 +234,13 @@ export default function ThirdPartyIntegration() {
                   <span className="cim-eyebrow">FEATURED CONNECTOR</span>
 
                   <h1>
-                    HubSpot Connector for ChatGPT:
+                    Alchemize Technologies Connector for ChatGPT:
                     Know what to do next
                   </h1>
 
                   <p>
                     Same connector. A whole new way to work.
-                    Open HubSpot in your ChatGPT sidebar to see
+                    Open Alchemize Technologies in your ChatGPT sidebar to see
                     who’s waiting on a reply and what needs your attention.
                     First-time users get a $25 credit.
                   </p>
@@ -297,11 +282,11 @@ export default function ThirdPartyIntegration() {
 
                 <div className="tpi-collection">
                   <div>
-                    <h2>Recently Updated HubSpot Apps</h2>
+                    <h2>Recently Updated Alchemize Technologies Apps</h2>
 
                     <p>
                       Browse 21+ fresh app updates and discover
-                      what’s new in the HubSpot Marketplace.
+                      what’s new in the Alchemize Technologies Marketplace.
                     </p>
 
                     <button
@@ -338,7 +323,7 @@ export default function ThirdPartyIntegration() {
 
                 <p>
                   Discover apps to automate workflows, analyze
-                  data, and enhance your HubSpot experience.
+                  data, and enhance your Alchemize Technologies experience.
                 </p>
 
                 <button className="cim-btn" onClick={exploreApps}>
@@ -437,7 +422,7 @@ export default function ThirdPartyIntegration() {
             className="cim-modal"
             role="dialog"
             aria-modal="true"
-            aria-label="Recently Updated HubSpot Apps"
+            aria-label="Recently Updated Alchemize Technologies Apps"
             onClick={(e) => e.stopPropagation()}
           >
             <button
@@ -449,7 +434,7 @@ export default function ThirdPartyIntegration() {
               ×
             </button>
 
-            <h2>Recently Updated HubSpot Apps</h2>
+            <h2>Recently Updated Alchemize Technologies Apps</h2>
 
             {collections.map((name) => (
               <p key={name}>✓ {name}</p>

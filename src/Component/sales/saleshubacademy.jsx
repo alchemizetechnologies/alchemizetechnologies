@@ -24,7 +24,7 @@ const lessons = [
       "https://137828.fs1.hubspotusercontent-na1.net/hub/137828/hubfs/square-Thumbnail_Connecting%20with%20Customers%20(1).png?length=100"
   },
   {
-    title: "Closing Deals in HubSpot",
+    title: "Closing Deals in Alchemize Technologies",
     duration: "19 min",
     image:
       "https://137828.fs1.hubspotusercontent-na1.net/hub/137828/hubfs/square-Thumbnail_Closing%20Deals%20with%20HubSpot%20(1).png?length=100"
@@ -174,7 +174,7 @@ function SalesHubAcademy() {
               <p className="pa-eyebrow">COURSE INSTRUCTOR</p>
               <h2>Learn from sales enablement experience.</h2>
               <p>
-                Nick Decoulos is a HubSpot Academy professor who creates
+                Nick Decoulos is a Alchemize Technologies Academy professor who creates
                 learning experiences for sales teams. His work draws on
                 experience across sales, customer success, enablement, and
                 professional education.

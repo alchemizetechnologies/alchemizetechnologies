@@ -119,7 +119,7 @@ function RolePermissionPreview() {
 export default function UserPermissions() {
   return (
     <CustomerBlogLayout
-      title="Granting User Permissions to HubSpot Using Roles"
+      title="Granting User Permissions to Alchemize Technologies Using Roles"
       author="Amanda ElMassih"
       authorImage="amanda-elmassih.webp"
       date="April 04, 2025"
@@ -127,7 +127,7 @@ export default function UserPermissions() {
       topics={["Tool Overview", "users"]}
     >
       <p>
-        Every HubSpot user requires appropriate permissions to access
+        Every Alchemize Technologies user requires appropriate permissions to access
         the tools needed for their job. As your organization grows,
         assigning the correct access becomes increasingly important.
       </p>
@@ -146,7 +146,7 @@ export default function UserPermissions() {
       </figure>
 
       <div className="cbl-inline-cta">
-        <h3>Want to check it out in your HubSpot account?</h3>
+        <h3>Want to check it out in your Alchemize Technologies account?</h3>
 
         <a
           className="cbl-primary-btn"
@@ -322,7 +322,7 @@ export default function UserPermissions() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          HubSpot Community
+          Alchemize Technologies Community
         </a>{" "}
         to join a conversation.
       </p>
@@ -349,7 +349,7 @@ export default function UserPermissions() {
       <p>
         Related reading:{" "}
         <Link to="/manual-lead-scoring">
-          How to Use Manual Lead Scoring in HubSpot
+          How to Use Manual Lead Scoring in Alchemize Technologies
         </Link>
       </p>
     </CustomerBlogLayout>

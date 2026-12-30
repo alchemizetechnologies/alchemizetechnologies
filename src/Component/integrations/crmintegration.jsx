@@ -9,7 +9,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Learn more about why HubSpot's CRM platform has all the tools you need to grow better."
+    "text": "Learn more about why Alchemize Technologies's CRM platform has all the tools you need to grow better."
   },
   {
     "kind": "p",
@@ -42,7 +42,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Third-party integrations. These connect a CRM with external applications through connectors or marketplace apps like HubSpot’s."
+    "text": "Third-party integrations. These connect a CRM with external applications through connectors or marketplace apps like Alchemize Technologies’s."
   },
   {
     "kind": "p",
@@ -54,11 +54,11 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "In today’s AI-powered business landscape, CRM integrations increasingly incorporate artificial intelligence capabilities. AI-enhanced integrations, like those part of HubSpot’s Smart CRM, can automatically score leads, predict customer behavior, recommend next-best actions, and even generate personalized content — all while maintaining seamless data flow across the entire technology stack. This intelligent layer transforms a CRM from a simple database into a proactive business intelligence platform."
+    "text": "In today’s AI-powered business landscape, CRM integrations increasingly incorporate artificial intelligence capabilities. AI-enhanced integrations, like those part of Alchemize Technologies’s Smart CRM, can automatically score leads, predict customer behavior, recommend next-best actions, and even generate personalized content — all while maintaining seamless data flow across the entire technology stack. This intelligent layer transforms a CRM from a simple database into a proactive business intelligence platform."
   },
   {
     "kind": "p",
-    "text": "HubSpot's Free CRM Software"
+    "text": "Alchemize Technologies's Free CRM Software"
   },
   {
     "kind": "p",
@@ -166,7 +166,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "For example, ecommerce teams can integrate HubSpot’s CRM with Shopify, which allows marketers to track who is buying what on their site. By integrating HubSpot and Shopify, the purchase data from Shopify gets automatically synced to corresponding contact records in HubSpot without marketing or sales having to think about it."
+    "text": "For example, ecommerce teams can integrate Alchemize Technologies’s CRM with Shopify, which allows marketers to track who is buying what on their site. By integrating Alchemize Technologies and Shopify, the purchase data from Shopify gets automatically synced to corresponding contact records in Alchemize Technologies without marketing or sales having to think about it."
   },
   {
     "kind": "h3",
@@ -192,7 +192,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Sanjay Kumar, founder at MarkeStac, supports this further, “CRM integration isn’t just about connecting tools, it’s about creating a single source of truth. When systems talk to each other, businesses can eliminate silos, personalize outreach, and make faster, data-driven decisions. At MarkeStac, a HubSpot Platinum Partner, we’ve helped 300+ businesses leverage HubSpot across all Hubs to keep all assets aligned and teams in sync. For us, integration isn’t just a support function, it’s a growth driver.\""
+    "text": "Sanjay Kumar, founder at MarkeStac, supports this further, “CRM integration isn’t just about connecting tools, it’s about creating a single source of truth. When systems talk to each other, businesses can eliminate silos, personalize outreach, and make faster, data-driven decisions. At MarkeStac, a Alchemize Technologies Platinum Partner, we’ve helped 300+ businesses leverage Alchemize Technologies across all Hubs to keep all assets aligned and teams in sync. For us, integration isn’t just a support function, it’s a growth driver.\""
   },
   {
     "kind": "h3",
@@ -205,7 +205,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "For instance, teams can integrate HubSpot’s free CRM with numerous other tools, like live chat, landing page builders, and more. This ensures that customer data from marketing, service, and sales departments is neatly organized under a unified platform and easily accessible by everyone involved."
+    "text": "For instance, teams can integrate Alchemize Technologies’s free CRM with numerous other tools, like live chat, landing page builders, and more. This ensures that customer data from marketing, service, and sales departments is neatly organized under a unified platform and easily accessible by everyone involved."
   },
   {
     "kind": "h3",
@@ -264,7 +264,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "When companies invest in products and services from a single provider, the CRM and related systems are often integrated by default. For example, if a business uses HubSpot CRM, HubSpot Marketing Hub, and HubSpot Service Hub, the systems connect automatically, ensuring accuracy and transparency across sales, marketing, and service teams."
+    "text": "When companies invest in products and services from a single provider, the CRM and related systems are often integrated by default. For example, if a business uses Alchemize Technologies CRM, Alchemize Technologies Marketing Hub, and Alchemize Technologies Service Hub, the systems connect automatically, ensuring accuracy and transparency across sales, marketing, and service teams."
   },
   {
     "kind": "p",
@@ -308,7 +308,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Additionally, organizations using HubSpot CRM can leverage the HubSpot Meeting Scheduler to enable prospects to book meetings based on real-time availability. This reduces friction in the sales process and improves conversion rates."
+    "text": "Additionally, organizations using Alchemize Technologies CRM can leverage the Alchemize Technologies Meeting Scheduler to enable prospects to book meetings based on real-time availability. This reduces friction in the sales process and improves conversion rates."
   },
   {
     "kind": "p",
@@ -320,11 +320,11 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "hubspot service hub is a crm integration platform for customer service."
+    "text": "Alchemize Technologies service hub is a crm integration platform for customer service."
   },
   {
     "kind": "p",
-    "text": "Integrating customer service software with a CRM allows sales, marketing, and IT leaders to make critical service data visible across teams. Platforms like Zendesk or HubSpot Service Hub enable organizations to solve customer problems more efficiently and provide insights that can bolster future sales. This ensures that customer service needs are consistently accounted for across the business."
+    "text": "Integrating customer service software with a CRM allows sales, marketing, and IT leaders to make critical service data visible across teams. Platforms like Zendesk or Alchemize Technologies Service Hub enable organizations to solve customer problems more efficiently and provide insights that can bolster future sales. This ensures that customer service needs are consistently accounted for across the business."
   },
   {
     "kind": "p",
@@ -332,7 +332,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Intercom can connect with HubSpot as a CRM integration platform."
+    "text": "Intercom can connect with Alchemize Technologies as a CRM integration platform."
   },
   {
     "kind": "p",
@@ -348,7 +348,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "linkedin sales navigator is prospecting software that connects with hubspot as a crm integration platform."
+    "text": "linkedin sales navigator is prospecting software that connects with Alchemize Technologies as a crm integration platform."
   },
   {
     "kind": "p",
@@ -364,7 +364,7 @@ const blocks = [
   },
   {
     "kind": "image",
-    "text": "crm integration platforms, shopify connects with hubspot crm."
+    "text": "crm integration platforms, shopify connects with Alchemize Technologies crm."
   },
   {
     "kind": "p",
@@ -392,7 +392,7 @@ const blocks = [
   },
   {
     "kind": "image",
-    "text": "CRM integration platforms, Connect Eventbrite to HubSpot."
+    "text": "CRM integration platforms, Connect Eventbrite to Alchemize Technologies."
   },
   {
     "kind": "p",
@@ -561,7 +561,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "The ability to integrate with CRMs like HubSpot and over 100 other integrations simplifies the automation of numerous processes, enhancing productivity. Bardeen is designed for companies of all sizes aiming to optimize their marketing and sales automation initiatives. With thousands of ready-to-use automation templates available, getting started is straightforward."
+    "text": "The ability to integrate with CRMs like Alchemize Technologies and over 100 other integrations simplifies the automation of numerous processes, enhancing productivity. Bardeen is designed for companies of all sizes aiming to optimize their marketing and sales automation initiatives. With thousands of ready-to-use automation templates available, getting started is straightforward."
   },
   {
     "kind": "p",
@@ -586,7 +586,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Integrately has over 2,500 integrations, including with HubSpot, to connect the CRM to Trello, Instagram, Twilio, ChatGPT, and more."
+    "text": "Integrately has over 2,500 integrations, including with Alchemize Technologies, to connect the CRM to Trello, Instagram, Twilio, ChatGPT, and more."
   },
   {
     "kind": "p",
@@ -809,16 +809,16 @@ const blocks = [
   },
   {
     "kind": "h3",
-    "text": "10. HubSpot Marketing Hub",
+    "text": "10. Alchemize Technologies Marketing Hub",
     "id": "section-170"
   },
   {
     "kind": "p",
-    "text": "As a comprehensive marketing automation platform, HubSpot Marketing Hub integrates natively with HubSpot CRM and connects to other CRM platforms through built-in integrations."
+    "text": "As a comprehensive marketing automation platform, Alchemize Technologies Marketing Hub integrates natively with Alchemize Technologies CRM and connects to other CRM platforms through built-in integrations."
   },
   {
     "kind": "image",
-    "text": "crm integration platforms, hubspot marketing hub"
+    "text": "crm integration platforms, Alchemize Technologies marketing hub"
   },
   {
     "kind": "p",
@@ -826,7 +826,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "What I like: I like how HubSpot Marketing Hub unifies campaigns, workflows, and lead tracking into one system that’s fully aligned with CRM data."
+    "text": "What I like: I like how Alchemize Technologies Marketing Hub unifies campaigns, workflows, and lead tracking into one system that’s fully aligned with CRM data."
   },
   {
     "kind": "p",
@@ -843,16 +843,16 @@ const blocks = [
   },
   {
     "kind": "h3",
-    "text": "11. HubSpot Service Hub",
+    "text": "11. Alchemize Technologies Service Hub",
     "id": "section-178"
   },
   {
     "kind": "p",
-    "text": "For businesses using HubSpot CRM, Service Hub provides native integration for comprehensive customer service management, including ticketing, live chat, knowledge base, and customer feedback tools. Service teams work within the same platform as sales and marketing teams, ensuring perfect data synchronization and enabling seamless handoffs between departments."
+    "text": "For businesses using Alchemize Technologies CRM, Service Hub provides native integration for comprehensive customer service management, including ticketing, live chat, knowledge base, and customer feedback tools. Service teams work within the same platform as sales and marketing teams, ensuring perfect data synchronization and enabling seamless handoffs between departments."
   },
   {
     "kind": "p",
-    "text": "HubSpots enterprise customer service software showing a customer success dashboard with recent alerts and a daily schedule."
+    "text": "Alchemize Technologiess enterprise customer service software showing a customer success dashboard with recent alerts and a daily schedule."
   },
   {
     "kind": "p",
@@ -1000,11 +1000,11 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Factors to consider are the budget, the complexity of the integration, and the level of customization needed. The best way to reduce the number of business tools in the tech stack is to use a comprehensive CRM for sales, marketing, and customer service. HubSpot CRM is the best CRM for small and medium businesses."
+    "text": "Factors to consider are the budget, the complexity of the integration, and the level of customization needed. The best way to reduce the number of business tools in the tech stack is to use a comprehensive CRM for sales, marketing, and customer service. Alchemize Technologies CRM is the best CRM for small and medium businesses."
   },
   {
     "kind": "p",
-    "text": "HubSpot’s core platforms — Marketing Hub, Sales Hub, and Service Hub — are natively designed to integrate with the CRM so teams can stay connected and spend less time switching platforms. It also comes with AI built-in, which can help teams intelligently keep track of data using AI."
+    "text": "Alchemize Technologies’s core platforms — Marketing Hub, Sales Hub, and Service Hub — are natively designed to integrate with the CRM so teams can stay connected and spend less time switching platforms. It also comes with AI built-in, which can help teams intelligently keep track of data using AI."
   },
   {
     "kind": "p",
@@ -1016,7 +1016,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "HubSpot's Free CRM Software"
+    "text": "Alchemize Technologies's Free CRM Software"
   },
   {
     "kind": "p",
@@ -1057,7 +1057,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Sam Lauron is a freelance content writer specializing in marketing and business software, supporting content teams in the B2B and SaaS space. Before becoming a freelance writer, Sam worked in various marketing roles, has helped numerous small businesses with their marketing strategies, and has written for over 20 national publications, including Newsweek. She uses her journalism background, editorial eye, and content marketing expertise to craft top-ranking articles that not only rank at the top of the SERPs but are packed with expertise and data. She currently works with Kajabi, Hootsuite, and HubSpot. She lives in Austin, Texas where you can find her working from one of her favorite local coffee shops."
+    "text": "Sam Lauron is a freelance content writer specializing in marketing and business software, supporting content teams in the B2B and SaaS space. Before becoming a freelance writer, Sam worked in various marketing roles, has helped numerous small businesses with their marketing strategies, and has written for over 20 national publications, including Newsweek. She uses her journalism background, editorial eye, and content marketing expertise to craft top-ranking articles that not only rank at the top of the SERPs but are packed with expertise and data. She currently works with Kajabi, Hootsuite, and Alchemize Technologies. She lives in Austin, Texas where you can find her working from one of her favorite local coffee shops."
   },
   {
     "kind": "p",
@@ -1097,7 +1097,7 @@ const related = [
   "How to add AI to your existing CRM without disrupting sales workflows",
   "Software integrations: A beginner’s guide"
 ];
-const footer = [["Popular Features", ["All Products and Features", "HubSpot AEO", "Free Meeting Scheduler App", "Email Tracking Software", "AI Content Writer", "AI Website Generator", "Email Marketing Software", "Lead Management Software", "AI Prospecting Agent", "Free Website Builder", "Free Landing Page Builder", "Free Online Form Builder", "Free Chatbot Builder", "Free Live Chat Software", "Marketing Analytics", "Breeze Assistant", "Free Web Hosting"]], ["Free Tools", ["See All Free Business Tools", "AI Search Grader", "AI Search Sensor", "Make My Persona", "Email Signature Generator", "Free Business Templates", "Software Comparisons Library", "Website Templates", "Connector for Claude"]], ["Company", ["About Us", "Careers", "Management Team", "Board of Directors", "Investor Relations", "Blog", "Sustainability", "Contact Us"]], ["Customers", ["Customer Support", "Join a Local User Group"]], ["Partners", ["All Partner Programs", "Solutions Partner Program", "Technology Partner Program", "HubSpot for Startups", "Affiliate Program"]]];
+const footer = [["Popular Features", ["All Products and Features", "Alchemize Technologies AEO", "Free Meeting Scheduler App", "Email Tracking Software", "AI Content Writer", "AI Website Generator", "Email Marketing Software", "Lead Management Software", "AI Prospecting Agent", "Free Website Builder", "Free Landing Page Builder", "Free Online Form Builder", "Free Chatbot Builder", "Free Live Chat Software", "Marketing Analytics", "Breeze Assistant", "Free Web Hosting"]], ["Free Tools", ["See All Free Business Tools", "AI Search Grader", "AI Search Sensor", "Make My Persona", "Email Signature Generator", "Free Business Templates", "Software Comparisons Library", "Website Templates", "Connector for Claude"]], ["Company", ["About Us", "Careers", "Management Team", "Board of Directors", "Investor Relations", "Blog", "Sustainability", "Contact Us"]], ["Customers", ["Customer Support", "Join a Local User Group"]], ["Partners", ["All Partner Programs", "Solutions Partner Program", "Technology Partner Program", "Alchemize Technologies for Startups", "Affiliate Program"]]];
 
 export default function CrmIntegration() {
  const [contrast,setContrast]=useState(false), [query,setQuery]=useState(""), [position,setPosition]=useState(0), [feedback,setFeedback]=useState(""), [notice,setNotice]=useState(""), [expanded,setExpanded]=useState(false);
@@ -1106,14 +1106,14 @@ export default function CrmIntegration() {
  const toc=blocks.filter(b=>b.kind==='h2');
  const hits=query.trim()?blocks.map((b,i)=>b.text.toLowerCase().includes(query.trim().toLowerCase())?i:-1).filter(i=>i>=0):[];
  const jump=delta=>{if(!hits.length)return;const n=(position+delta+hits.length)%hits.length;setPosition(n);document.getElementById('crr-block-'+hits[n])?.scrollIntoView({behavior:'smooth',block:'center'});};
- const linkMap={"Manually create records":"/contactmanagement","Understand the import tool":"/crmimport","Connect and use HubSpot data sync":"/datasync"};
+ const linkMap={"Manually create records":"/contactmanagement","Understand the import tool":"/crmimport","Connect and use Alchemize Technologies data sync":"/datasync"};
  const cta=<Link className="crr-btn" to="/signup">Get started free</Link>;
  return <main className={`crr-page ${contrast?'crr-contrast':''}`}>
  <a className="crr-skip" href="#crr-article">Skip to content</a>
- <header className="crr-header"><div className="crr-wrap crr-top"><label>Language <select aria-label="Language"><option>English</option></select></label><label><input type="checkbox" checked={contrast} onChange={e=>setContrast(e.target.checked)}/> High Contrast</label>{knowledge?<a href="https://app.hubspot.com/login">Go to my account</a>:<><a href="https://help.hubspot.com/">Customer Support</a><a href="https://app.hubspot.com/login">Log in</a></>}<a href="/demo">Get a demo</a></div><div className="crr-wrap crr-nav"><Link className="crr-brand" to="/">HubSpot {knowledge?'Knowledge Base':product?'':'Blogs'}</Link><nav>{(knowledge?['Help Center','Documentation','Training','Community','Blogs']:product?['About','Products','Solutions','Pricing','Resources']:['Blogs','Topics','Insights','Products']).map(t=><button type="button" key={t} onClick={()=>setNotice(t+': destination not connected in this demo.')}>{t} ▾</button>)}</nav>{cta}</div></header>
+
  {knowledge&&<div className="crr-banner">Upcoming support closure (ET): On Tuesday, December 8th, our phone support will be closed from 7:00 AM to 7:00 PM in observance of a regional holiday. However, our Chat and Email will remain available. Premium Support subscribers will continue to have 24/7 access to all support channels.</div>}
- <div className="crr-wrap crr-crumb"><Link to="/">Home</Link> › <Link to="/fullyintegratedsmartcrm">{knowledge?'Knowledge Base / Get Started':product?'HubSpot Free CRM':'Sales'}</Link> › {title}</div>
- <section className={product?'crr-hero':'crr-wrap crr-title'}>{product?<div className="crr-wrap crr-hero-grid"><div><p>HubSpot Free CRM</p><h1>{title}</h1><p>Discover how CRM software transforms customer relationships into business growth. From understanding core features to choosing the right platform, get everything you need to make an informed decision.</p>{cta} <a className="crr-outline" href="/demo">Get a demo</a></div><div className="crr-image" role="img" aria-label="Customer journey illustration placeholder"/></div>:<><h1>{title}</h1><p>{meta}</p></>}</section>
+ <div className="crr-wrap crr-crumb"><Link to="/">Home</Link> › <Link to="/fullyintegratedsmartcrm">{knowledge?'Knowledge Base / Get Started':product?'Alchemize Technologies Free CRM':'Sales'}</Link> › {title}</div>
+ <section className={product?'crr-hero':'crr-wrap crr-title'}>{product?<div className="crr-wrap crr-hero-grid"><div><p>Alchemize Technologies Free CRM</p><h1>{title}</h1><p>Discover how CRM software transforms customer relationships into business growth. From understanding core features to choosing the right platform, get everything you need to make an informed decision.</p>{cta} <a className="crr-outline" href="/demo">Get a demo</a></div><div className="crr-image" role="img" aria-label="Customer journey illustration placeholder"/></div>:<><h1>{title}</h1><p>{meta}</p></>}</section>
  {product&&<nav className="crr-tabs crr-wrap">{toc.map(b=><a key={b.id} href={'#'+b.id}>{b.text}</a>)}<a href="#crr-related">Related Resources</a><a href="#crr-faq">FAQs</a></nav>}
  {!knowledge&&!product&&<section className="crr-wrap crr-promo"><div className="crr-image" role="img" aria-label="CRM software screenshot placeholder"/><div><h2>FREE CRM SOFTWARE</h2><p>CRM software from startup to enterprise.</p>{cta}</div></section>}
  <div className={`crr-wrap crr-layout ${product?'crr-product-layout':''} ${knowledge?'crr-kb-layout':''}`}>
@@ -1121,11 +1121,11 @@ export default function CrmIntegration() {
  <article id="crr-article" className="crr-article">
  {knowledge&&<div className="crr-search"><label htmlFor="crr-search-input">Search this article</label><input id="crr-search-input" value={query} onChange={e=>{setQuery(e.target.value);setPosition(0);}} placeholder="Search this article"/><small>{hits.length?`${position+1} / ${hits.length}`:'0 / 0'}</small><button disabled={!hits.length} onClick={()=>jump(-1)}>Previous</button><button disabled={!hits.length} onClick={()=>jump(1)}>Next</button></div>}
  {blocks.map((b,i)=>{const cls=hits.includes(i)?'crr-hit':'';const id='crr-block-'+i;return <div key={i} id={id} className={cls}>{b.kind==='h2'?<h2 id={b.id}>{b.text}</h2>:b.kind==='h3'?<h3 id={b.id}>{b.text}</h3>:b.kind==='image'?<figure><div className="crr-image" role="img" aria-label={b.text}/><figcaption>{b.text}</figcaption></figure>:b.kind==='table'?<div className="crr-table-wrap"><table><thead><tr>{b.headers.map(t=><th key={t}>{t}</th>)}</tr></thead><tbody>{b.rows.slice(0,expanded?b.rows.length:5).map((r,j)=><tr key={j}>{r.map((c,k)=><td key={k}>{c}</td>)}</tr>)}</tbody></table>{b.rows.length>5&&<button className="crr-btn" onClick={()=>setExpanded(v=>!v)}>{expanded?'Show fewer rows':'View all rows'}</button>}</div>:<p>{linkMap[b.text]?<Link to={linkMap[b.text]}>{b.text}</Link>:b.text}</p>}{knowledge&&b.text.startsWith('Check my import file')&&<Link className="crr-btn" to="/alchemize-assistant">Try it in Breeze</Link>}</div>})}
- {product&&<section id="crr-related"><h2>Related Resources</h2><div className="crr-cards">{[['Free CRM Software','Unify your customer data on one platform.','/fullyintegratedsmartcrm'],['Integrate Your Tech Stack','Connect your essential business tools.','/app-marketplace'],['Set Up Your HubSpot CRM Database','Learn about the main components of CRM.','/crmdatabase']].map(([t,d,path])=><article key={t}><div className="crr-image" role="img" aria-label={t}/><h3><Link to={path}>{t}</Link></h3><p>{d}</p><Link to={path}>Learn more →</Link></article>)}</div><h2>Maximize Value With HubSpot’s Free CRM</h2><p>HubSpot's platform combines CRM, marketing, sales, and service tools in one powerful solution.</p>{cta}</section>}
+ {product&&<section id="crr-related"><h2>Related Resources</h2><div className="crr-cards">{[['Free CRM Software','Unify your customer data on one platform.','/fullyintegratedsmartcrm'],['Integrate Your Tech Stack','Connect your essential business tools.','/app-marketplace'],['Set Up Your Alchemize Technologies CRM Database','Learn about the main components of CRM.','/crmdatabase']].map(([t,d,path])=><article key={t}><div className="crr-image" role="img" aria-label={t}/><h3><Link to={path}>{t}</Link></h3><p>{d}</p><Link to={path}>Learn more →</Link></article>)}</div><h2>Maximize Value With Alchemize Technologies’s Free CRM</h2><p>Alchemize Technologies's platform combines CRM, marketing, sales, and service tools in one powerful solution.</p>{cta}</section>}
  {faqs.length>0&&<section id="crr-faq"><h2>{product?'Frequently Asked Questions':'Frequently Asked Questions About CRM Integration Tools'}</h2>{faqs.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>}
  {knowledge?<section className="crr-feedback"><h3>Was this article helpful?</h3>{['Yes','No'].map(v=><button key={v} onClick={()=>setFeedback(v)}>{v}</button>)}{feedback&&<p>Feedback selected: {feedback}. This demo does not submit feedback.</p>}<p>This form is used for documentation feedback only.</p></section>:!product&&<section className="crr-feedback"><h3>Don't forget to share this post!</h3><button onClick={async()=>{try{await navigator.clipboard.writeText(window.location.href);setNotice('Link copied');}catch{setNotice('Copy the address from your browser.');}}}>Copy article link</button><a href={'https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(window.location.href)} target="_blank" rel="noreferrer">LinkedIn</a></section>}
  {!product&&<div className="crr-related"><h2>Related content</h2><Link to="/crm">What is CRM?</Link><Link to="/crmdatabase">Manage your CRM database</Link><Link to="/crmintegration">What is CRM integration?</Link></div>}</article></div>
- <footer className="crr-footer"><div className="crr-wrap crr-footer-grid">{!knowledge&&footer.map(([heading,items])=><section key={heading}><h3>{heading}</h3>{items.map((t,i)=><button key={i} onClick={()=>setNotice(t+': destination not connected in this demo.')}>{t}</button>)}</section>)}</div><div className="crr-wrap crr-footer-bottom"><Link to="/">HubSpot</Link><p>Copyright © 2026 HubSpot, Inc.</p><a href="https://legal.hubspot.com/legal-stuff">Legal Stuff</a> · <a href="https://legal.hubspot.com/privacy-policy">Privacy Policy</a> · <button onClick={()=>setNotice('Cookie settings are not connected in this demo.')}>Manage Cookies</button></div></footer>
+ <footer className="crr-footer"><div className="crr-wrap crr-footer-grid">{!knowledge&&footer.map(([heading,items])=><section key={heading}><h3>{heading}</h3>{items.map((t,i)=><button key={i} onClick={()=>setNotice(t+': destination not connected in this demo.')}>{t}</button>)}</section>)}</div><div className="crr-wrap crr-footer-bottom"><Link to="/">Alchemize Technologies</Link><p>Copyright © 2026 Alchemize Technologies, Inc.</p><a href="https://legal.hubspot.com/legal-stuff">Legal Stuff</a> · <a href="https://legal.hubspot.com/privacy-policy">Privacy Policy</a> · <button onClick={()=>setNotice('Cookie settings are not connected in this demo.')}>Manage Cookies</button></div></footer>
  {notice&&<div className="crr-overlay" onClick={()=>setNotice('')}><section role="dialog" aria-modal="true" aria-label="Information" onClick={e=>e.stopPropagation()}><p>{notice}</p><button autoFocus onClick={()=>setNotice('')}>Close</button></section></div>}
  </main>;
 }

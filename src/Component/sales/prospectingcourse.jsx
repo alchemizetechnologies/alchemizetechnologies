@@ -136,7 +136,7 @@ function ProspectingCourse() {
               <h2>Nick Decoulos</h2>
               <p>
                 Nick teaches sales enablement and customer-focused selling
-                through HubSpot Academy. His professional background includes
+                through Alchemize Technologies Academy. His professional background includes
                 sales, customer success, and sales education.
               </p>
               <a href={lessonUrl} target="_blank" rel="noreferrer">

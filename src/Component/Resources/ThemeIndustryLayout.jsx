@@ -64,7 +64,7 @@ export default function ThemeIndustryLayout({ data }) {
       <section ref={resultsRef} className="rt-wrap rt-section tic-catalog">
         <h2>The Best {data.title} Website Themes &amp; Templates</h2>
         <p>Build then customize your website from these free or premium website themes and templates. The supplied {data.title.toLowerCase()} CMS templates are designed by professionals for your company or organization.</p>
-        <p className="tic-source">Reference catalog from the supplied HubSpot marketplace snapshot. Prices, ratings, installs and provider claims are source information, not verified Alchemize offerings. Original thumbnails and live preview URLs were not supplied.</p>
+        <p className="tic-source">Reference catalog from the supplied Alchemize Technologies marketplace snapshot. Prices, ratings, installs and provider claims are source information, not verified Alchemize offerings. Original thumbnails and live preview URLs were not supplied.</p>
         <nav className="tic-industries" aria-label="Theme industries">{industryRoutes.map(({name,path})=><Link key={path} to={path} aria-current={path===active?"page":undefined}>{name}</Link>)}</nav>
         <div className="tic-toolbar"><div><strong role="status">{results.length?`${offset+1}–${offset+visible.length} of ${results.length} supplied matches`:"No matching themes"}</strong><small>Original marketplace: {data.total} results · {data.items.length} listings supplied</small></div>
           <div className="tic-controls"><label>Price<select value={price} onChange={e=>{setPrice(e.target.value);setPage(1);}}><option value="all">All prices</option><option value="free">Free</option><option value="paid">Premium</option></select></label>

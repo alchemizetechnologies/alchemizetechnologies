@@ -124,27 +124,7 @@ export default function DataQualityOverview() {
   return (
     <div className={`dqo-page ${contrast ? "dqo-contrast" : ""}`}>
       <a href="#dqo-main" className="dqo-skip">Skip to content</a>
-      <header className="dqo-header">
-        <div className="dqo-container dqo-top">
-          <select aria-label="Select a language"><option>English</option></select>
-          <button aria-pressed={contrast} onClick={() => setContrast(v => !v)}>High Contrast</button>
-          {["Customer Support", "Contact Sales", "Log in"].map(name => <button key={name} onClick={() => open(name)}>{name}</button>)}
-        </div>
-        <nav className="dqo-container dqo-nav" aria-label="Main navigation">
-          <Link className="dqo-brand" to="/">{brand}</Link>
-          <button onClick={() => open("About")}>About</button>
-          <details>
-            <summary>Products</summary>
-            <div className="dqo-dropdown">
-              {[["Data Hub", "/data"], ["Content Hub", "/content"], ["Marketing Hub", "/marketing"], ["Sales Hub", "/sales"], ["Service Hub", "/service"], ["Smart CRM", "/smartcrm"]].map(([name, path]) => <Link key={path} to={path}>{name}</Link>)}
-            </div>
-          </details>
-          <Link to="/smallbuisness">Solutions</Link>
-          <Link to="/data">Pricing</Link>
-          <a href="#dqo-resources">Resources</a>
-          {actions}
-        </nav>
-      </header>
+
 
       <main id="dqo-main">
         <section className="dqo-hero">

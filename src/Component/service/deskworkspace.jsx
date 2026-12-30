@@ -42,7 +42,7 @@ const features = [
     paragraphs: [
       "Connect with customers wherever they are — email, live chat, phone, SMS, WhatsApp, and more — all from one unified workspace.",
       "Get complete customer context so your team can deliver seamlessly personalized experiences every time.",
-      "With HubSpot's channel APIs and extensive app marketplace integrations, you can connect to messaging or voice platforms your customers use. No more toggling between tools or losing conversation history — just seamless, integrated support.",
+      "With Alchemize Technologies's channel APIs and extensive app marketplace integrations, you can connect to messaging or voice platforms your customers use. No more toggling between tools or losing conversation history — just seamless, integrated support.",
     ],
   },
 ];
@@ -51,7 +51,7 @@ const resources = [
   {
     title: "Understanding the Help Desk Tool",
     description:
-      "In this HubSpot Academy lesson, learn how to set up and create a frictionless customer experience using the help desk tool.",
+      "In this Alchemize Technologies Academy lesson, learn how to set up and create a frictionless customer experience using the help desk tool.",
     image: "helpdesk-lesson.webp",
     linkText: "Watch the lesson",
     url: "/helpdesktool",
@@ -84,12 +84,12 @@ const faqs = [
       "A help desk is a centralized workspace that helps customer service teams manage customer inquiries, organize support tickets, track issues, and resolve customer requests efficiently.",
   },
   {
-    question: "What makes HubSpot’s help desk popular?",
+    question: "What makes Alchemize Technologies’s help desk popular?",
     answer:
-      "HubSpot's help desk connects customer support tools with CRM data, giving agents access to customer history, conversations, automation, and reporting in one workspace.",
+      "Alchemize Technologies's help desk connects customer support tools with CRM data, giving agents access to customer history, conversations, automation, and reporting in one workspace.",
   },
   {
-    question: "How much do HubSpot’s help desk tools cost?",
+    question: "How much do Alchemize Technologies’s help desk tools cost?",
     answer:
       "Pricing depends on the selected Service Hub subscription and the features required by your business. Visit the pricing page for available plans.",
   },
@@ -104,12 +104,12 @@ const faqs = [
       "AI can assist support teams with suggested replies, ticket summaries, automated workflows, customer insights, and routine customer inquiries.",
   },
   {
-    question: "What integrations are available with HubSpot's help desk software?",
+    question: "What integrations are available with Alchemize Technologies's help desk software?",
     answer:
       "Help desk software supports integrations with communication channels, CRM tools, messaging platforms, and applications available through the app marketplace.",
   },
   {
-    question: "Does HubSpot's help desk support multiple languages?",
+    question: "Does Alchemize Technologies's help desk support multiple languages?",
     answer:
       "Help desk tools can support multilingual customer service operations. Language availability depends on the specific feature and connected channel.",
   },
@@ -331,7 +331,7 @@ function DeskWorkspace() {
         <div className="dw-container">
           <h2>
             311,000+ customers in over 135 countries
-            grow their businesses with HubSpot
+            grow their businesses with Alchemize Technologies
           </h2>
 
           <div className="dw-logo-grid">
@@ -392,7 +392,7 @@ function DeskWorkspace() {
             <h2>Looking for enterprise features?</h2>
 
             <p>
-              HubSpot’s customer platform offers enterprise
+              Alchemize Technologies’s customer platform offers enterprise
               software for marketing, sales, customer service,
               content management, and operations. Get premium
               versions of all our free features — and much more!
@@ -468,7 +468,7 @@ function DeskWorkspace() {
           <div className="dw-section-heading">
             <h2>Frequently Asked Questions</h2>
             <p>
-              Get answers about HubSpot's help desk software
+              Get answers about Alchemize Technologies's help desk software
               features, pricing, and implementation
             </p>
           </div>

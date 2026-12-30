@@ -58,7 +58,7 @@ const data = {
     ],
     [
       "57%",
-      "higher deal close rate with HubSpot payments compared to other payment solutions"
+      "higher deal close rate with Alchemize Technologies payments compared to other payment solutions"
     ],
     [
       "33%",
@@ -69,17 +69,17 @@ const data = {
     [
       "Mia Negru, Co-Founder, 2030 Builders",
       "2030 Builders Generates 80% ROI and Revolutionizes Sales Outreach",
-      "Startup 2030 Builders wanted to drive sales growth and knew implementing a robust CRM was crucial. With HubSpot’s platform, they’re now closing more deals faster, and for every $100 they invest in the platform, they generate $800 in revenue."
+      "Startup 2030 Builders wanted to drive sales growth and knew implementing a robust CRM was crucial. With Alchemize Technologies’s platform, they’re now closing more deals faster, and for every $100 they invest in the platform, they generate $800 in revenue."
     ],
     [
       "LJ Finney, CEO & Co-Founder, IN-18",
       "IN-18 Consolidates Payment Tools & Gets Paid Faster",
-      "IN-18 had accumulated a very large tech stack and found it difficult to understand customer data. With HubSpot Starter, they consolidated their 5 payment platforms into one, got paid faster, and clarified who their ideal customer is."
+      "IN-18 had accumulated a very large tech stack and found it difficult to understand customer data. With Alchemize Technologies Starter, they consolidated their 5 payment platforms into one, got paid faster, and clarified who their ideal customer is."
     ],
     [
       "Ethan Halfhide, CEO, Lean Discovery Group",
       "Lean Discovery Group Increases Value of Deals Closed by 5x",
-      "Lean Discovery Group was getting a ton of leads but didn’t have the platform or processes to manage them all. Within one month of using HubSpot Starter, they were booking more meetings — and closing more deals."
+      "Lean Discovery Group was getting a ton of leads but didn’t have the platform or processes to manage them all. Within one month of using Alchemize Technologies Starter, they were booking more meetings — and closing more deals."
     ]
   ],
   "id": "growsales",

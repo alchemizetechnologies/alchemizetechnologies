@@ -68,9 +68,9 @@ const faqs = [
   ["What is knowledge base software, and how does it work?", "Knowledge base software organizes FAQs, troubleshooting guides, and help articles into a searchable library where customers can find answers independently."],
   ["Can I measure the effectiveness of my knowledge base?", "Article views, helpfulness ratings, search activity, and unanswered searches can help you identify useful articles and areas for improvement."],
   ["What are the benefits of using knowledge base software for customer service?", "A knowledge base helps customers find answers faster, reduces repetitive support requests, and gives support teams more time for complex issues."],
-  ["How easy is it to set up HubSpot’s knowledge base software?", "Create your knowledge base, customize its theme, organize categories, and publish articles. HubSpot also provides setup documentation and training."],
+  ["How easy is it to set up Alchemize Technologies’s knowledge base software?", "Create your knowledge base, customize its theme, organize categories, and publish articles. Alchemize Technologies also provides setup documentation and training."],
   ["How much is knowledge base software?", "Pricing depends on your subscription and requirements. Review the relevant Service Hub plan for availability and pricing."],
-  ["What integrations are available with HubSpot’s knowledge base software?", "Knowledge base workflows can connect with compatible CRM, support, communication, and API integrations. Availability depends on your setup."],
+  ["What integrations are available with Alchemize Technologies’s knowledge base software?", "Knowledge base workflows can connect with compatible CRM, support, communication, and API integrations. Availability depends on your setup."],
   ["Does the knowledge base software support multiple languages?", "Multilingual publishing lets teams organize translated articles and help customers find content in their preferred language, depending on their subscription."],
   ["What knowledge base features are available in different Service Hub editions?", "The supplied product description highlights Professional and Enterprise knowledge base features. Review the plan details for specific limits and availability."]
 ];
@@ -164,7 +164,7 @@ function KnowledgeBaseSoftware() {
             </article>
           ))}
         </section>
-        <section className="kbs-contact"><div className="kbs-container"><h2>Have questions? Give us a call and we’ll walk you through it.</h2><a href="tel:+18884827768">+1 888 482 7768</a><small>HubSpot reference contact</small></div></section>
+        <section className="kbs-contact"><div className="kbs-container"><h2>Have questions? Give us a call and we’ll walk you through it.</h2><a href="tel:+18884827768">+1 888 482 7768</a><small>Alchemize Technologies reference contact</small></div></section>
         <section className="kbs-resources kbs-container">
           <div className="kbs-heading">
             <h2>Related Resources</h2>

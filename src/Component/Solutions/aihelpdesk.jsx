@@ -26,7 +26,7 @@ const data = {
         ],
         [
           "p",
-          "One AI tool that I've used a lot is HubSpot’s free help desk & ticketing software which streamlines the most difficult parts of help desk management."
+          "One AI tool that I've used a lot is Alchemize Technologies’s free help desk & ticketing software which streamlines the most difficult parts of help desk management."
         ],
         [
           "visual",
@@ -47,7 +47,7 @@ const data = {
         ],
         [
           "p",
-          "For example, when my colleague, Clint Fontanella, worked in customer support at HubSpot, he used an AI-powered help desk to assign tickets to his queue."
+          "For example, when my colleague, Clint Fontanella, worked in customer support at Alchemize Technologies, he used an AI-powered help desk to assign tickets to his queue."
         ],
         [
           "p",
@@ -223,7 +223,7 @@ const data = {
         ],
         [
           "p",
-          "For example, our customer support team at HubSpot handles tickets from users all over the world. AI allows our team to respond to customers in various locations by automatically translating text."
+          "For example, our customer support team at Alchemize Technologies handles tickets from users all over the world. AI allows our team to respond to customers in various locations by automatically translating text."
         ],
         [
           "p",
@@ -284,7 +284,7 @@ const data = {
       "blocks": [
         [
           "p",
-          "Madhu Murali writes for the HubSpot website blog and is an amateur tech enthusiast with an eye for growing website presence and social media profiles. With previous experience as an in-house SEO content writer for early-stage tech startups, Madhu’s content offers web-building tips for developers working with limited resources. He has published over 20 articles on various aspects of web design. In his free time, you can catch Madhu hunting for the best outdoor basketball courts in San Jose, California."
+          "Madhu Murali writes for the Alchemize Technologies website blog and is an amateur tech enthusiast with an eye for growing website presence and social media profiles. With previous experience as an in-house SEO content writer for early-stage tech startups, Madhu’s content offers web-building tips for developers working with limited resources. He has published over 20 articles on various aspects of web design. In his free time, you can catch Madhu hunting for the best outdoor basketball courts in San Jose, California."
         ]
       ]
     }
@@ -313,7 +313,7 @@ const data = {
       "/customerserviceguide"
     ]
   ],
-  "note": "Adapted from the supplied HubSpot blog by Madhu Murali. Original first-person examples and author attribution are retained; they are not claims about Alchemize Technologies."
+  "note": "Adapted from the supplied Alchemize Technologies blog by Madhu Murali. Original first-person examples and author attribution are retained; they are not claims about Alchemize Technologies."
 };
 
 export default function AIHelpDesk() {

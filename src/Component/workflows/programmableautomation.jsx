@@ -212,51 +212,9 @@ const footerGroups = [
 
 export function PaHeader({ contrast, setContrast }) {
   return (
-    <header className="pa-header">
-      <div className="pa-container pa-topbar">
-        <a className="pa-skip" href="#pa-main">
+    <a className="pa-skip" href="#pa-main">
           Skip to content
         </a>
-
-        <label className="pa-language">
-          <span className="pa-sr-only">Select a language</span>
-          <select defaultValue="English">
-            <option value="English">English</option>
-          </select>
-        </label>
-
-        <label className="pa-contrast">
-          <input
-            type="checkbox"
-            checked={contrast}
-            onChange={(e) => setContrast(e.target.checked)}
-          />
-          High Contrast
-        </label>
-
-        <span>Customer Support</span>
-        <span>Contact Sales</span>
-        <span>Log in</span>
-      </div>
-
-      <nav className="pa-container pa-navbar">
-        <Link to="/" className="pa-logo">
-          Alchemize Technologies
-        </Link>
-
-        <div className="pa-navlinks">
-          <Link to="/customerplatform">About</Link>
-          <Link to="/data">Products</Link>
-          <Link to="/smallbuisness">Solutions</Link>
-          <Link to="/data">Pricing</Link>
-          <Link to="/programmableautomation">Resources</Link>
-        </div>
-
-        <Link to="/demo" className="pa-btn">
-          Start free or get a demo
-        </Link>
-      </nav>
-    </header>
   );
 }
 

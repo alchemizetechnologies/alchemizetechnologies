@@ -38,15 +38,13 @@ export default function LeadResourceLayout({ article }) {
     catch { setShare("Please copy the URL from your browser address bar."); }
   }
   return <main className={`glr-page${contrast ? " glr-contrast" : ""}`}>
-    <div className="glr-utility"><div className="glr-container glr-row"><a href="#glr-main">Skip to content</a><select defaultValue="English" aria-label="Select a language"><option>English</option></select><label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label><Link to="/">Log in</Link></div></div>
-    <header className="glr-header"><div className="glr-container glr-row"><Link className="glr-logo" to="/">Alchemize Technologies <span>Blog</span></Link><nav aria-label="Blog navigation"><Link to="/generateleads">Blogs</Link><a href="#glr-topics">Topics</a><a href="#glr-related">Insights</a><Link to="/marketing">Products</Link></nav><button className="glr-search-toggle" type="button" onClick={() => setSearchOpen(v => !v)} aria-expanded={searchOpen}>Search blog</button><Link className="glr-btn" to="/signup">Get started free</Link></div>
-      {searchOpen && <div className="glr-container glr-search"><input value={query} onChange={e => setQuery(e.target.value)} placeholder="Search lead generation articles" aria-label="Search lead generation articles" />{matches.length ? matches.map(([slug,title]) => <Link key={slug} to={`/${slug}`} onClick={() => setSearchOpen(false)}>{title}</Link>) : <p>No matching articles.</p>}</div>}
-    </header>
+    <a href="#glr-main">Skip to content</a>
+
     <div className="glr-container glr-breadcrumb"><Link to="/">Home</Link><span>›</span><Link to="/marketing">Marketing</Link><span>›</span><Link to="/generateleads">Generate Leads</Link></div>
     <section className="glr-hero"><div className="glr-container glr-hero-grid"><div><h1>{article.title}</h1><p>Written by: {article.author}</p><small>{article.updated}</small></div><Offer article={article} compact /></div></section>
     <div className="glr-container glr-layout" id="glr-main">
       <aside className="glr-sidebar"><nav aria-label="Table of contents"><h2>Table of Contents</h2>{headings.map(b => <a key={b.id} href={`#${b.id}`}>{b.text}</a>)}</nav><Link to="/generateleads">← Back to Generate Leads</Link></aside>
-      <article className="glr-article"><ArticleImage file={`${article.slug}-hero.png`} caption={article.hero} /><p className="glr-source">Original article by {article.author}, published by HubSpot. Content reproduced from the supplied reference; Alchemize Technologies is the site branding.</p>
+      <article className="glr-article"><ArticleImage file={`${article.slug}-hero.png`} caption={article.hero} /><p className="glr-source">Original article by {article.author}, published by Alchemize Technologies. Content reproduced from the supplied reference; Alchemize Technologies is the site branding.</p>
         {article.blocks.map((block, i) => {
           if (block.type === "heading") { const Heading = block.level === 3 ? "h3" : "h2"; return <Heading key={i} id={block.id}>{block.text}</Heading>; }
           if (block.type === "list") return <ul key={i}>{block.items.map((item, j) => <li key={j}>{item}</li>)}</ul>;

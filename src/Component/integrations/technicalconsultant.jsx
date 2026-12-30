@@ -8,7 +8,7 @@ const projects = [
       "Review your Salesforce integration, assess data synchronization, identify mapping issues, and improve the connection between your CRM systems."
   },
   {
-    title: "HubSpot Design Training",
+    title: "Alchemize Technologies Design Training",
     description:
       "Work with a dedicated technical consultant to understand design tools, templates, website customization, and technical best practices."
   }
@@ -18,12 +18,12 @@ const services = [
   {
     title: "Technical Consulting Project",
     description:
-      "Work with a dedicated HubSpot Technical Consultant to achieve specific outcomes with the HubSpot software."
+      "Work with a dedicated Alchemize Technologies Technical Consultant to achieve specific outcomes with the Alchemize Technologies software."
   },
   {
     title: "Ongoing Consulting",
     description:
-      "Work with a dedicated HubSpot Consultant on an ongoing basis to help achieve long-term tool- or strategy-based goals."
+      "Work with a dedicated Alchemize Technologies Consultant on an ongoing basis to help achieve long-term tool- or strategy-based goals."
   }
 ];
 
@@ -38,11 +38,11 @@ const currencies = [
 ];
 
 const footerGroups = [
-  ["Popular Features", ["All Products and Features", "HubSpot AEO", "Free Meeting Scheduler App", "Email Tracking Software", "AI Content Writer", "AI Website Generator", "Email Marketing Software", "Lead Management Software", "AI Prospecting Agent", "Free Website Builder", "Free Landing Page Builder", "Free Online Form Builder", "Free Chatbot Builder", "Free Live Chat Software", "Marketing Analytics", "Breeze Assistant", "Free Web Hosting"]],
+  ["Popular Features", ["All Products and Features", "Alchemize Technologies AEO", "Free Meeting Scheduler App", "Email Tracking Software", "AI Content Writer", "AI Website Generator", "Email Marketing Software", "Lead Management Software", "AI Prospecting Agent", "Free Website Builder", "Free Landing Page Builder", "Free Online Form Builder", "Free Chatbot Builder", "Free Live Chat Software", "Marketing Analytics", "Breeze Assistant", "Free Web Hosting"]],
   ["Free Tools", ["See All Free Business Tools", "AI Search Grader", "AI Search Sensor", "Make My Persona", "Email Signature Generator", "Free Business Templates", "Software Comparisons Library", "Website Templates", "Connector for Claude"]],
   ["Company", ["About Us", "Careers", "Management Team", "Board of Directors", "Investor Relations", "Blog", "Sustainability", "AI Instructions", "Contact Us"]],
   ["Customers", ["Customer Support", "Join a Local User Group"]],
-  ["Partners", ["All Partner Programs", "Solutions Partner Program", "HubSpot for Startups", "Affiliate Program"]]
+  ["Partners", ["All Partner Programs", "Solutions Partner Program", "Alchemize Technologies for Startups", "Affiliate Program"]]
 ];
 
 export default function TechnicalConsultant() {
@@ -82,43 +82,9 @@ export default function TechnicalConsultant() {
         Skip to content
       </a>
 
-      <div className="cim-topbar">
-        <span>English</span>
 
-        <label className="cim-toggle">
-          <input
-            type="checkbox"
-            checked={contrast}
-            onChange={(e) => setContrast(e.target.checked)}
-          />
-          High Contrast
-        </label>
 
-        <a href="https://help.hubspot.com/">Customer Support</a>
-        <a href="https://www.hubspot.com/contact-sales">Contact Sales</a>
-        <a href="https://app.hubspot.com/login">Log in</a>
-      </div>
 
-      <header className="cim-header">
-        <Link className="cim-logo" to="/">
-          Alchemize
-        </Link>
-
-        <nav>
-          <a href="https://www.hubspot.com/our-story">About</a>
-          <Link to="/fullyintegratedsmartcrm">Products</Link>
-          <Link to="/customerplatform">Solutions</Link>
-          <a href="https://www.hubspot.com/pricing">Pricing</a>
-          <Link to="/crmimport">Resources</Link>
-        </nav>
-
-        <a
-          href="/demo"
-          className="cim-btn"
-        >
-          Start free or get a demo
-        </a>
-      </header>
 
       <main id="tc-main">
         <section className="tc-hero">
@@ -126,8 +92,8 @@ export default function TechnicalConsultant() {
             <h1>Onsite Technical Consulting</h1>
 
             <p>
-              Work with a dedicated HubSpot Technical Consultant
-              to achieve your goals using the HubSpot software.
+              Work with a dedicated Alchemize Technologies Technical Consultant
+              to achieve your goals using the Alchemize Technologies software.
             </p>
           </div>
         </section>
@@ -176,7 +142,7 @@ export default function TechnicalConsultant() {
 
               <p>
                 Our consultants can deliver technical guidance
-                related to any of the HubSpot products, or your
+                related to any of the Alchemize Technologies products, or your
                 broader tech stack.
               </p>
 
@@ -274,8 +240,8 @@ export default function TechnicalConsultant() {
                 <h3>Setting</h3>
 
                 <p>
-                  At your location, the HubSpot office in
-                  Cambridge, MA, or the HubSpot office in
+                  At your location, the Alchemize Technologies office in
+                  Cambridge, MA, or the Alchemize Technologies office in
                   Dublin, Ireland.
                 </p>
               </div>

@@ -141,20 +141,7 @@ export default function Payments() {
 
   return (
     <div className={`pay-page ${contrast ? "pay-contrast" : ""}`}>
-      <header className="pay-header">
-        <div className="pay-container pay-topbar">
-          <a href="#pay-main">Skip to content</a>
-          <select aria-label="Select a language" defaultValue="English"><option>English</option></select>
-          <label><input type="checkbox" checked={contrast} onChange={(e) => setContrast(e.target.checked)} /> High Contrast</label>
-          <a href="#pay-contact">Customer Support</a><a href="#pay-contact">Contact Sales</a>
-          <button type="button" className="pay-text-button" onClick={account}>Log in</button>
-        </div>
-        <nav className="pay-container pay-nav" aria-label="Payment page navigation">
-          <Link className="pay-logo" to="/">Alchemize Technologies</Link>
-          <div className="pay-navlinks"><Link to="/customerplatform">About</Link><Link to="/revenue">Products</Link><Link to="/smallbuisness">Solutions</Link><Link to="/revenue#pricing">Pricing</Link><a href="#pay-resources">Resources</a></div>
-          {actions()}
-        </nav>
-      </header>
+      <a href="#pay-main">Skip to content</a>
       <main id="pay-main">
         <div className="pay-container pay-breadcrumb"><Link to="/revenue">Revenue Hub</Link><span>›</span><span>Payment Processing Software</span></div>
         <section className="pay-hero">

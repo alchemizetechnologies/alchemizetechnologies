@@ -168,178 +168,7 @@ export default function AcademyCourse() {
 
       {/* ================= TOP HEADER ================= */}
 
-      <header className="acd-header">
-        <div className="acd-container acd-topbar">
 
-          <div className="acd-top-left">
-
-            <select
-              aria-label="Select language"
-              value={language}
-              onChange={(e) => {
-                setLanguage(e.target.value);
-
-                if (e.target.value !== "English") {
-                  setInfo({
-                    title: "Language",
-                    description:
-                      "This lesson page is currently available in English."
-                  });
-                }
-              }}
-            >
-              <option>English</option>
-              <option>Deutsch</option>
-              <option>Español</option>
-              <option>Français</option>
-              <option>Português</option>
-            </select>
-
-            <label className="acd-contrast-control">
-
-              <input
-                type="checkbox"
-                checked={contrast}
-                onChange={(e) =>
-                  setContrast(e.target.checked)
-                }
-              />
-
-              <span className="acd-switch" />
-
-              High contrast
-
-            </label>
-
-          </div>
-
-          <div className="acd-top-right">
-
-            <a
-              href={loginUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="acd-login"
-            >
-              Log in
-            </a>
-
-            <a
-              href={signupUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="acd-btn acd-btn-orange"
-            >
-              Sign up for free courses
-            </a>
-
-          </div>
-        </div>
-
-        {/* ================= NAVIGATION ================= */}
-
-        <div className="acd-nav-border">
-
-          <nav className="acd-container acd-navbar">
-
-            <Link to="/" className="acd-brand">
-
-              <span className="acd-brand-name">
-                Alchemize<span>✦</span>
-              </span>
-
-              <span className="acd-brand-divider" />
-
-              <span className="acd-academy-name">
-                Academy
-              </span>
-
-            </Link>
-
-            <div className="acd-nav-links">
-
-              <div className="acd-dropdown">
-
-                <button
-                  type="button"
-                  aria-expanded={menuOpen}
-                  onClick={() =>
-                    setMenuOpen((previous) => !previous)
-                  }
-                >
-                  Explore Academy
-
-                  <span
-                    className={
-                      menuOpen ? "acd-arrow acd-rotate" : "acd-arrow"
-                    }
-                  >
-                    ⌄
-                  </span>
-
-                </button>
-
-                {menuOpen && (
-
-                  <div className="acd-dropdown-menu">
-
-                    <a
-                      href="https://academy.hubspot.com/courses"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Course Library
-                    </a>
-
-                    <Link
-                      to="/sales-hub-academy"
-                      onClick={() => setMenuOpen(false)}
-                    >
-                      Sales Courses
-                    </Link>
-
-                    <Link
-                      to="/sales-prospecting-course"
-                      onClick={() => setMenuOpen(false)}
-                    >
-                      Sales Prospecting
-                    </Link>
-
-                    <Link
-                      to="/reporting-certification"
-                      onClick={() => setMenuOpen(false)}
-                    >
-                      Certifications
-                    </Link>
-
-                    <Link
-                      to="/academy-course"
-                      onClick={() => setMenuOpen(false)}
-                    >
-                      Calling Lessons
-                    </Link>
-
-                  </div>
-
-                )}
-
-              </div>
-
-              <a
-                href="https://academy.hubspot.com/what-is-hubspot-academy"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                About
-              </a>
-
-            </div>
-
-          </nav>
-
-        </div>
-
-      </header>
 
       <main id="acd-main">
 
@@ -417,8 +246,8 @@ export default function AcademyCourse() {
                     width="96"
                     height="65"
                     rx="8"
-                    fill="#ffffff"
-                    stroke="#213343"
+                    fill="var(--surface)"
+                    stroke="var(--text)"
                     strokeWidth="3"
                   />
 
@@ -428,24 +257,24 @@ export default function AcademyCourse() {
                     width="76"
                     height="44"
                     rx="4"
-                    fill="#ffded2"
+                    fill="#F8FAFF"
                   />
 
                   <circle
                     cx="60"
                     cy="50"
                     r="15"
-                    fill="#ff4800"
+                    fill="var(--primary)"
                   />
 
                   <path
                     d="M56 42L69 50L56 58Z"
-                    fill="#ffffff"
+                    fill="var(--surface)"
                   />
 
                   <path
                     d="M46 98H74M60 83V98"
-                    stroke="#213343"
+                    stroke="var(--text)"
                     strokeWidth="3"
                     strokeLinecap="round"
                   />
@@ -495,7 +324,7 @@ export default function AcademyCourse() {
 
           <p>
             A brief overview of how to set up and use
-            the calling feature inside HubSpot CRM.
+            the calling feature inside Alchemize Technologies CRM.
           </p>
 
         </section>
@@ -613,7 +442,7 @@ export default function AcademyCourse() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                HubSpot ↗
+                Alchemize Technologies ↗
               </a>
 
             </div>
@@ -621,9 +450,9 @@ export default function AcademyCourse() {
             <div className="acd-instructor-about">
 
               <p>
-                Kyle teaches sales and CRM courses at HubSpot
+                Kyle teaches sales and CRM courses at Alchemize Technologies
                 Academy. He is best known for his work on the
-                HubSpot Sales Software Certification and the
+                Alchemize Technologies Sales Software Certification and the
                 Sales Enablement Certification.
               </p>
 

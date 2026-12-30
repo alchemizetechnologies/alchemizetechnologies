@@ -39,58 +39,8 @@ const CreateContacts = () => {
 
   return (
     <div className={`cc-page ${highContrast ? "cm-contrast" : ""}`}>
-      <div className="cm-topbar">
-        <select aria-label="Language">
-          <option>English</option>
-          <option>Deutsch</option>
-          <option>Español</option>
-          <option>Français</option>
-        </select>
 
-        <label>
-          <input
-            type="checkbox"
-            checked={highContrast}
-            onChange={(e) => setHighContrast(e.target.checked)}
-          />
-          High Contrast
-        </label>
 
-        <a href="https://app.hubspot.com/login">
-          Go to my account
-        </a>
-      </div>
-
-      <header className="cc-header">
-        <Link to="/contactmanagement" className="cm-logo">
-          Hub<span>Spot</span>
-        </Link>
-
-        <strong>Knowledge Base</strong>
-
-        <div className="cm-header-actions">
-          <a
-            className="cm-btn cm-btn-outline"
-            href="/demo"
-          >
-            Get a demo
-          </a>
-          <a
-            className="cm-btn"
-            href="/signup"
-          >
-            Get started free
-          </a>
-        </div>
-      </header>
-
-      <nav className="cc-nav">
-        <a href="https://help.hubspot.com/">Help Center</a>
-        <a href="https://knowledge.hubspot.com/">Documentation</a>
-        <Link to="/contactdatabase">Training</Link>
-        <a href="https://community.hubspot.com/">Community</a>
-        <Link to="/guidecontactmanagement">Blogs</Link>
-      </nav>
 
       <div className="cc-search-banner">
         <h2>How can we help you?</h2>
@@ -156,7 +106,7 @@ const CreateContacts = () => {
 
             <ol>
               <li>
-                In your HubSpot account, navigate to
+                In your Alchemize Technologies account, navigate to
                 <strong> CRM &gt; Contacts.</strong>
               </li>
               <li>
@@ -301,7 +251,7 @@ const CreateContacts = () => {
           <section id="next-steps">
             <h2>Next steps</h2>
 
-            <p>There are other ways to create records in HubSpot:</p>
+            <p>There are other ways to create records in Alchemize Technologies:</p>
 
             <ul>
               <li>
@@ -391,8 +341,8 @@ const CreateContacts = () => {
       </div>
 
       <footer className="cm-footer">
-        <h2>HubSpot</h2>
-        <p>Copyright © 2026 HubSpot, Inc.</p>
+        <h2>Alchemize Technologies</h2>
+        <p>Copyright © 2026 Alchemize Technologies, Inc.</p>
         <a href="https://legal.hubspot.com/legal-stuff">Legal Stuff</a>
         <a href="https://legal.hubspot.com/privacy-policy">Privacy Policy</a>
       </footer>

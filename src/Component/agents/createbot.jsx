@@ -37,7 +37,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "See the full HubSpot Academy lesson: Setting up Conversations"
+    "text": "See the full Alchemize Technologies Academy lesson: Setting up Conversations"
   },
   {
     "kind": "h2",
@@ -63,7 +63,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Before you can create a bot, connect a chat channel to the conversations inbox or help desk. The chat channel is where you can customize your team's availability and the appearance of the widget. In addition, if you're adding the bot to a website that is not hosted with HubSpot, you need to add the tracking code to your external pages before you create a bot. The bot will not appear if the tracking code is not installed."
+    "text": "Before you can create a bot, connect a chat channel to the conversations inbox or help desk. The chat channel is where you can customize your team's availability and the appearance of the widget. In addition, if you're adding the bot to a website that is not hosted with Alchemize Technologies, you need to add the tracking code to your external pages before you create a bot. The bot will not appear if the tracking code is not installed."
   },
   {
     "kind": "h2",
@@ -76,7 +76,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "In your HubSpot account, click More, then navigate to Service > Chatflows. If More doesn't appear in your account, navigate to Service > Chatflows directly."
+    "text": "In your Alchemize Technologies account, click More, then navigate to Service > Chatflows. If More doesn't appear in your account, navigate to Service > Chatflows directly."
   },
   {
     "kind": "p",
@@ -164,7 +164,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Click Publish, or if you're using the chat widget on an external website, you'll need to add the HubSpot tracking code to your website pages."
+    "text": "Click Publish, or if you're using the chat widget on an external website, you'll need to add the Alchemize Technologies tracking code to your website pages."
   },
   {
     "kind": "h2",
@@ -173,7 +173,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "In your HubSpot account, click More, then navigate to Service > Chatflows. If More doesn't appear in your account, navigate to Service > Chatflows directly."
+    "text": "In your Alchemize Technologies account, click More, then navigate to Service > Chatflows. If More doesn't appear in your account, navigate to Service > Chatflows directly."
   },
   {
     "kind": "p",
@@ -421,7 +421,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "To create a knowledge base, click Add a knowledge base and follow the steps. Learn more about creating a knowledge base in HubSpot."
+    "text": "To create a knowledge base, click Add a knowledge base and follow the steps. Learn more about creating a knowledge base in Alchemize Technologies."
   },
   {
     "kind": "p",
@@ -595,7 +595,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Please note: for a faster page load, HubSpot recommends a delay of 5 seconds or more. Learn more about your site's page load time."
+    "text": "Please note: for a faster page load, Alchemize Technologies recommends a delay of 5 seconds or more. Learn more about your site's page load time."
   },
   {
     "kind": "p",
@@ -700,7 +700,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Please note: data privacy settings for consent to collect cookies will not show within the chat widget to visitors who have been identified through the Visitor Identification API. This is because HubSpot will not drop the messagesUtk cookie. The analytics cookie banner will not be impacted. Learn more about the Visitor Identification API in HubSpot's developer documentation."
+    "text": "Please note: data privacy settings for consent to collect cookies will not show within the chat widget to visitors who have been identified through the Visitor Identification API. This is because Alchemize Technologies will not drop the messagesUtk cookie. The analytics cookie banner will not be impacted. Learn more about the Visitor Identification API in Alchemize Technologies's developer documentation."
   },
   {
     "kind": "p",
@@ -720,7 +720,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "In the Process consent text field, HubSpot's default text will appear. You can edit the text to explain why you need to store and process the visitor's personal information and add a link to your Privacy Policy. To revert to the default text, click Reset to default text provided by HubSpot."
+    "text": "In the Process consent text field, Alchemize Technologies's default text will appear. You can edit the text to explain why you need to store and process the visitor's personal information and add a link to your Privacy Policy. To revert to the default text, click Reset to default text provided by Alchemize Technologies."
   },
   {
     "kind": "image",
@@ -728,7 +728,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Please note: while these features live in HubSpot, your legal team is the best resource to give you compliance advice for your specific situation."
+    "text": "Please note: while these features live in Alchemize Technologies, your legal team is the best resource to give you compliance advice for your specific situation."
   },
   {
     "kind": "h3",
@@ -792,7 +792,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "In your HubSpot account, click More, then navigate to Service > Chatflows. If More doesn't appear in your account, navigate to Service > Chatflows directly."
+    "text": "In your Alchemize Technologies account, click More, then navigate to Service > Chatflows. If More doesn't appear in your account, navigate to Service > Chatflows directly."
   },
   {
     "kind": "p",
@@ -842,7 +842,7 @@ export default function CreateBot() {
  const share=()=>{if(navigator.clipboard) navigator.clipboard.writeText(window.location.href).then(()=>setNotice("Link copied"),()=>setNotice("Copy failed"));else setNotice("Copy the address from your browser.");};
  return <main className={`cbr-page ${contrast?"cbr-contrast":""}`}>
  <a className="cbr-skip" href="#cbr-article">Skip to content</a>
- <header className="cbr-header"><div className="cbr-wrap cbr-top"><span>English ▾</span><label><input type="checkbox" checked={contrast} onChange={e=>setContrast(e.target.checked)}/> High Contrast</label><a href="https://app.hubspot.com/login">Log in</a></div><div className="cbr-wrap cbr-nav"><Link className="cbr-brand" to="/">HubSpot {knowledge?"Knowledge Base":"Blogs"}</Link><nav>{(knowledge?["Help Center","Documentation","Training","Community","Blogs"]:["Blogs","Topics","Insights","Products"]).map(t=><button key={t} onClick={()=>setNotice(t+": destination not connected")}>{t}</button>)}</nav><Link className="cbr-btn" to="/signup">Get started free</Link></div></header>
+
  {knowledge&&<div className="cbr-banner">Upcoming support closure (ET): On Tuesday, December 8th, phone support will be closed from 7:00 AM to 7:00 PM. Chat and Email remain available.</div>}
  <div className="cbr-wrap cbr-crumb"><Link to="/">Home</Link> › <Link to="/chatbotbuilder">{knowledge?"Knowledge Base / Service / Chatflows":"Chatbot Builder"}</Link> › {title}</div>
  <div className="cbr-wrap cbr-title"><h1>{title}</h1><p>{meta}</p></div>
@@ -852,7 +852,7 @@ export default function CreateBot() {
  {blocks.map((b,i)=>{const hit=query.trim()&&b.text?.toLowerCase().includes(query.trim().toLowerCase()); if(b.kind==='h2')return <h2 key={i} id={b.id} className={hit?'cbr-hit':''}>{b.text}</h2>;if(b.kind==='h3')return <h3 key={i} id={b.id} className={hit?'cbr-hit':''}>{b.text}</h3>;if(b.kind==='image')return <figure key={i}><div className="cbr-image" role="img" aria-label={b.text}/><figcaption>{b.text}</figcaption></figure>;if(b.kind==='table')return <div key={i} className="cbr-table-wrap"><table><thead><tr>{['Chatbot','Best for','Free option?','Pricing model','Key strength'].map(t=><th key={t}>{t}</th>)}</tr></thead><tbody>{b.rows.slice(0,expanded?undefined:5).map((r,j)=><tr key={j}>{r.map((c,k)=><td key={k}>{c}</td>)}</tr>)}</tbody></table><button className="cbr-btn" onClick={()=>setExpanded(!expanded)}>{expanded?'Show fewer rows':'View all rows'}</button></div>;return <p key={i} className={hit?'cbr-hit':''}>{b.text}</p>;})}
  {knowledge?<section className="cbr-feedback"><h3>Was this article helpful?</h3>{['Yes','No'].map(v=><button key={v} onClick={()=>setFeedback(v)}>{v}</button>)}{feedback&&<p>Feedback selected: {feedback}. This demo does not submit feedback.</p>}</section>:<section className="cbr-feedback"><h3>Don't forget to share this post!</h3><button onClick={share}>Copy article link</button><a href={'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href)} target="_blank" rel="noreferrer">Facebook</a><a href={'https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(window.location.href)} target="_blank" rel="noreferrer">LinkedIn</a></section>}
  <div className="cbr-related"><h2>Related content</h2><Link to="/livechat">What Is Live Chat?</Link><Link to="/chatbotmarketers">The Top Chatbots for Marketers</Link><Link to="/createbot">Create a rule-based chatbot</Link></div></article></div>
- <footer className="cbr-footer"><div className="cbr-wrap cbr-footer-grid">{footer.map(([heading,items])=><section key={heading}><h3>{heading}</h3>{items.map((t,i)=><span key={i}>{t}</span>)}</section>)}</div><div className="cbr-wrap cbr-footer-bottom"><Link to="/">HubSpot</Link><p>Copyright © 2026 HubSpot, Inc.</p><a href="https://legal.hubspot.com/legal-stuff">Legal Stuff</a> · <a href="https://legal.hubspot.com/privacy-policy">Privacy Policy</a> · <button onClick={()=>setNotice("Cookie settings are not connected in this demo.")}>Manage Cookies</button></div></footer>
+ <footer className="cbr-footer"><div className="cbr-wrap cbr-footer-grid">{footer.map(([heading,items])=><section key={heading}><h3>{heading}</h3>{items.map((t,i)=><span key={i}>{t}</span>)}</section>)}</div><div className="cbr-wrap cbr-footer-bottom"><Link to="/">Alchemize Technologies</Link><p>Copyright © 2026 Alchemize Technologies, Inc.</p><a href="https://legal.hubspot.com/legal-stuff">Legal Stuff</a> · <a href="https://legal.hubspot.com/privacy-policy">Privacy Policy</a> · <button onClick={()=>setNotice("Cookie settings are not connected in this demo.")}>Manage Cookies</button></div></footer>
  {notice&&<div className="cbr-overlay" onClick={()=>setNotice("")}><section role="dialog" aria-modal="true" aria-label="Information" onClick={e=>e.stopPropagation()}><p>{notice}</p><button autoFocus onClick={()=>setNotice("")}>Close</button></section></div>}
  </main>;
 }

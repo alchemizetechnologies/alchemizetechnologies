@@ -10,13 +10,13 @@ const articles = [
     path: "/auto-response-emails",
   },
   {
-    title: "How to Use Manual Lead Scoring in HubSpot",
+    title: "How to Use Manual Lead Scoring in Alchemize Technologies",
     date: "Apr 04, 2025",
     image: "lead-scoring.webp",
     path: "/manual-lead-scoring",
   },
   {
-    title: "Granting User Permissions to HubSpot Using Roles",
+    title: "Granting User Permissions to Alchemize Technologies Using Roles",
     date: "Apr 04, 2025",
     image: "user-permissions.webp",
     path: "/user-permissions",
@@ -257,122 +257,7 @@ export default function CustomerBlogLayout({
 
       {/* HEADER */}
 
-      <header className="cbl-header">
-        <div className="cbl-container cbl-topbar">
-          <div className="cbl-top-left">
-            <select
-              aria-label="Select a language"
-              value="English"
-              onChange={() =>
-                showInfo(
-                  "Language",
-                  "This article is currently available in English."
-                )
-              }
-            >
-              <option>English</option>
-              <option>Deutsch</option>
-              <option>Español</option>
-              <option>Français</option>
-              <option>Português</option>
-            </select>
 
-            <label className="cbl-toggle">
-              <input
-                type="checkbox"
-                checked={contrast}
-                onChange={(event) => setContrast(event.target.checked)}
-              />
-              <span className="cbl-switch"></span>
-              High Contrast
-            </label>
-          </div>
-
-          <button
-            onClick={() =>
-              showInfo("Log in", "Authentication is not connected yet.")
-            }
-          >
-            Log in
-          </button>
-        </div>
-
-        <div className="cbl-nav-border">
-          <nav className="cbl-container cbl-navbar">
-            <Link className="cbl-logo" to="/">
-              Alchemize<span>✦</span>
-            </Link>
-
-            <div className="cbl-nav-links">
-              {Object.entries(menus).map(([name, items]) => (
-                <div className="cbl-dropdown" key={name}>
-                  <button
-                    aria-expanded={menu === name}
-                    onClick={() => setMenu(menu === name ? null : name)}
-                  >
-                    {name} ⌄
-                  </button>
-
-                  {menu === name && (
-                    <div className="cbl-dropdown-menu">
-                      {items.map(([label, path]) => (
-                        <Link
-                          key={label}
-                          to={path}
-                          onClick={() => setMenu(null)}
-                        >
-                          {label}
-                        </Link>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
-
-            <div className="cbl-search">
-              <input
-                type="search"
-                placeholder="Search Alchemize's blog"
-                aria-label="Search blog"
-                value={search}
-                onChange={(event) => setSearch(event.target.value)}
-              />
-
-              {search.trim() && (
-                <div className="cbl-search-results">
-                  {searchResults.length ? (
-                    searchResults.map((article) =>
-                      article.path ? (
-                        <Link
-                          key={article.title}
-                          to={article.path}
-                          onClick={() => setSearch("")}
-                        >
-                          {article.title}
-                        </Link>
-                      ) : (
-                        <button
-                          key={article.title}
-                          onClick={() => showInfo(article.title)}
-                        >
-                          {article.title}
-                        </button>
-                      )
-                    )
-                  ) : (
-                    <p>No matching articles found.</p>
-                  )}
-                </div>
-              )}
-            </div>
-
-            <Link className="cbl-primary-btn" to="/signup">
-              Get started free
-            </Link>
-          </nav>
-        </div>
-      </header>
 
       {/* BREADCRUMB */}
 

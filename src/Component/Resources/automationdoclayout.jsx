@@ -38,7 +38,7 @@ export function DocImage({ src, alt }) {
   const [failed, setFailed] = useState(false);
   return <figure className="ad-figure">
     {!failed ? <img src={src} alt={alt} loading="lazy" onError={() => setFailed(true)} /> : <div className="ad-image-fallback">Screenshot unavailable. <a href={src} target="_blank" rel="noopener noreferrer">Open original image</a>.</div>}
-    <figcaption>{alt} (HubSpot reference)</figcaption>
+    <figcaption>{alt} (Alchemize Technologies reference)</figcaption>
   </figure>;
 }
 
@@ -71,7 +71,7 @@ export function AutomationDoc({ active, title, description, sections = [], child
       <div className="ad-container ad-layout">
         <aside className="ad-sidebar"><nav aria-label="Automation documentation"><p className="ad-sidebar-heading">Developer documentation</p><Link className="ad-back" to="/automatenext">← Automation overview</Link><h2>Core automation tools</h2>{pages.map(page => <Link key={page.id} className={`ad-nav-item${active === page.id ? " ad-nav-active" : ""}`} to={`/${page.id}`} aria-current={active === page.id ? "page" : undefined}>{page.label}</Link>)}</nav></aside>
         <article className="ad-article" id="ad-article">
-          <header id="ad-top"><p className="ad-eyebrow">Developer documentation</p><h1>{title}</h1>{description && <p className="ad-description">{description}</p>}<p className="ad-source">Reference: supplied HubSpot developer documentation. API names, versions, examples and platform restrictions refer to HubSpot, not verified Alchemize APIs.</p></header>
+          <header id="ad-top"><p className="ad-eyebrow">Developer documentation</p><h1>{title}</h1>{description && <p className="ad-description">{description}</p>}<p className="ad-source">Reference: supplied Alchemize Technologies developer documentation. API names, versions, examples and platform restrictions refer to Alchemize Technologies, not verified Alchemize APIs.</p></header>
           <details className="ad-mobile-toc"><summary>On this page</summary><nav aria-label="Mobile table of contents"><a href="#ad-top">Overview</a>{sections.map(section => <a className={section.level > 2 ? "ad-toc-sub" : ""} key={section.id} href={`#${section.id}`}>{section.label}</a>)}</nav></details>
           <div className="ad-content">{children}</div>
           <nav className="ad-pagination" aria-label="Previous and next documentation pages">{previous ? <Link to={`/${previous.id}`}><small>← Previous</small><strong>{previous.title}</strong></Link> : <Link to="/automatenext"><small>← Back</small><strong>Automation overview</strong></Link>}{next ? <Link to={`/${next.id}`}><small>Next →</small><strong>{next.title}</strong></Link> : <Link to="/automatenext"><small>Return →</small><strong>Automation overview</strong></Link>}</nav>

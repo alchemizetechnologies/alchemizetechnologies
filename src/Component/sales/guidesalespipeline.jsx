@@ -422,67 +422,7 @@ export default function GuideSalesPipeline() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="gsp-header">
-        <div className="gsp-wrap gsp-topbar">
-          <span>English</span>
 
-          <button
-            aria-pressed={contrast}
-            onClick={() => setContrast(value => !value)}
-          >
-            High Contrast
-          </button>
-
-          <button onClick={() => setNotice("Login page is not connected yet.")}>
-            Log in
-          </button>
-        </div>
-
-        <nav className="gsp-wrap gsp-nav">
-          <Link to="/" className="gsp-logo">Alchemize</Link>
-
-          <a href="#gsp-main">Blogs</a>
-          <a href="#gsp-definition">Topics</a>
-          <a href="#gsp-metrics">Insights</a>
-
-          <Link to="/fullyintegratedsmartcrm">Products</Link>
-
-          <div className="gsp-search">
-            <input
-              type="search"
-              placeholder="Search HubSpot's blog"
-              aria-label="Search article topics"
-              value={search}
-              onChange={event => setSearch(event.target.value)}
-            />
-
-            {search.trim() && (
-              <div className="gsp-search-results">
-                {searchResults.length ? (
-                  searchResults.map(([id, title]) => (
-                    <a
-                      key={id}
-                      href={`#${id}`}
-                      onClick={() => setSearch("")}
-                    >
-                      {title}
-                    </a>
-                  ))
-                ) : (
-                  <p>No matching article sections.</p>
-                )}
-              </div>
-            )}
-          </div>
-
-          <Link
-            to="/signup"
-            className="gsp-btn"
-          >
-            Get started free
-          </Link>
-        </nav>
-      </header>
 
       <main id="gsp-main">
         {/* ================= BREADCRUMB ================= */}

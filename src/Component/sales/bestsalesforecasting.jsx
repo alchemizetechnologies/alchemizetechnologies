@@ -16,12 +16,12 @@ const sections = [
 
 const tools = [
   {
-    name: "HubSpot Forecasting Software",
+    name: "Alchemize Technologies Forecasting Software",
     image: "hubspot-forecasting.webp",
     bestFor: "Sales teams wanting CRM-native forecasting",
     price: "$90/seat/month",
     description:
-      "HubSpot connects forecasting directly with Smart CRM and Sales Hub, allowing teams to create revenue projections using live pipeline data.",
+      "Alchemize Technologies connects forecasting directly with Smart CRM and Sales Hub, allowing teams to create revenue projections using live pipeline data.",
     features: [
       "Customizable forecast categories and models",
       "Team rollup views and individual rep performance",
@@ -804,131 +804,7 @@ export default function BestSalesForecasting() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="ugsf-header">
-        <div className="ugsf-container ugsf-topbar">
-          <div className="ugsf-top-left">
-            <select
-              aria-label="Select a language"
-              value="English"
-              onChange={() =>
-                showInfo(
-                  "Language",
-                  "This article is available in English."
-                )
-              }
-            >
-              {[
-                "English",
-                "Deutsch",
-                "Español",
-                "Français",
-                "Português",
-              ].map((language) => (
-                <option key={language}>{language}</option>
-              ))}
-            </select>
 
-            <label className="ugsf-contrast-control">
-              <input
-                type="checkbox"
-                checked={contrast}
-                onChange={(event) =>
-                  setContrast(event.target.checked)
-                }
-              />
-
-              <span className="ugsf-switch" />
-
-              High Contrast
-            </label>
-          </div>
-
-          <button
-            className="ugsf-login"
-            onClick={() =>
-              showInfo(
-                "Log in",
-                "Authentication has not been connected yet."
-              )
-            }
-          >
-            Log in
-          </button>
-        </div>
-
-        <div className="ugsf-nav-border">
-          <nav className="ugsf-container ugsf-navbar">
-            <Link className="ugsf-logo" to="/">
-              Alchemize<span>✦</span>
-            </Link>
-
-            <div className="ugsf-nav-links">
-              {Object.entries(menus).map(([name, items]) => (
-                <div className="ugsf-dropdown" key={name}>
-                  <button
-                    aria-expanded={menu === name}
-                    onClick={() =>
-                      setMenu(menu === name ? null : name)
-                    }
-                  >
-                    {name} ⌄
-                  </button>
-
-                  {menu === name && (
-                    <div className="ugsf-dropdown-menu">
-                      {items.map(([label, route]) => (
-                        <Link
-                          key={label}
-                          to={route}
-                          onClick={() => setMenu(null)}
-                        >
-                          {label}
-                        </Link>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
-
-            <div className="ugsf-search-wrapper">
-              <div className="ugsf-search">
-                <input
-                  type="search"
-                  placeholder="Search Alchemize's blog"
-                  aria-label="Search article"
-                  value={query}
-                  onChange={(event) => setQuery(event.target.value)}
-                />
-              </div>
-
-              {query.trim() && (
-                <div className="ugsf-search-results">
-                  {searchItems.length ? (
-                    searchItems.map((item) => (
-                      <button
-                        key={item.id}
-                        onClick={() => jump(item.id)}
-                      >
-                        {item.title}
-                      </button>
-                    ))
-                  ) : (
-                    <p>No matching results.</p>
-                  )}
-                </div>
-              )}
-            </div>
-
-            <Link
-              to="/signup"
-              className="ugsf-btn ugsf-btn-orange"
-            >
-              Get started free
-            </Link>
-          </nav>
-        </div>
-      </header>
 
       <main id="bsf-main">
         {/* ================= BREADCRUMB ================= */}
@@ -1083,7 +959,7 @@ export default function BestSalesForecasting() {
             </div>
 
             <p className="bsf-source-note">
-              Adapted from the supplied HubSpot article. Product
+              Adapted from the supplied Alchemize Technologies article. Product
               information and pricing reflect the supplied material
               and have not been independently verified.
             </p>
@@ -1237,7 +1113,7 @@ export default function BestSalesForecasting() {
 
               <small className="bsf-source-note">
                 Figures reported in the supplied article, including
-                HubSpot's 2026 State of Sales and 2025 ROI reports.
+                Alchemize Technologies's 2026 State of Sales and 2025 ROI reports.
                 These are not guaranteed product outcomes.
               </small>
 

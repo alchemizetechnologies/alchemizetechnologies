@@ -2,11 +2,11 @@ import { Link } from "react-router-dom";
 import MarketingFooter from "../shared/MarketingFooter";
 
 const cpqTools = [
-  ["AI-generated quotes", "Use HubSpot AI to draft quote content from deal and line item details."],
+  ["AI-generated quotes", "Use Alchemize Technologies AI to draft quote content from deal and line item details."],
   ["Branding and templates", "Customize appearance and standardize layouts, modules, terms, payment options, and acceptance methods."],
   ["Quote and line item editors", "Update quote modules, add or remove products, and configure discounts or billing terms."],
   ["Attachments and buyer acceptance", "Include supporting documents and choose supported acceptance methods such as e-signature or click to accept."],
-  ["Billing and payments", "Set payment terms and collect online payments using available HubSpot Payments or Stripe options."],
+  ["Billing and payments", "Set payment terms and collect online payments using available Alchemize Technologies Payments or Stripe options."],
   ["Engagement tracking", "Review quote views, downloads, prints, and related activity in the quote activity log."]
 ];
 
@@ -60,11 +60,11 @@ function ProductLibrary() {
         <div className="pa-container dl-article-layout setup-invoices-layout product-library-layout">
           <article className="dl-article">
             <p className="dl-article-lead">
-              HubSpot CPQ (Configure, Price, Quote) brings together tools for
+              Alchemize Technologies CPQ (Configure, Price, Quote) brings together tools for
               configuring products and services and creating, managing, and
               approving quotes. Sales teams can prepare standardized quotes and
               send them to buyers for review, acceptance, and payment within
-              HubSpot.
+              Alchemize Technologies.
             </p>
             <p>
               CPQ can connect quoting with deal management, billing, approvals,
@@ -104,7 +104,7 @@ function ProductLibrary() {
             </section>
 
             <section id="product-library">
-              <p className="pa-eyebrow">HUBSPOT CPQ TOOLS</p>
+              <p className="pa-eyebrow">Alchemize Technologies CPQ TOOLS</p>
               <h2>Product library</h2>
               <p>
                 The product library stores the products and services your
@@ -179,9 +179,9 @@ function ProductLibrary() {
               <h3>Billing and engagement</h3>
               <p>
                 Adjust payment terms and manage invoices or subscriptions for
-                ongoing payments. Online payment options can include HubSpot
+                ongoing payments. Online payment options can include Alchemize Technologies
                 Payments or Stripe. Accounting integrations, such as
-                QuickBooks, can sync payment information to HubSpot. Quote
+                QuickBooks, can sync payment information to Alchemize Technologies. Quote
                 activity can include views, downloads, and prints in the
                 activity log.
               </p>
@@ -209,7 +209,7 @@ function ProductLibrary() {
             </section>
 
             <section id="sales-workflow">
-              <p className="pa-eyebrow">HUBSPOT CPQ USE CASE</p>
+              <p className="pa-eyebrow">Alchemize Technologies CPQ USE CASE</p>
               <h2>Deal and quote management for sales teams</h2>
               <p>
                 Growing sales organizations can experience friction from manual

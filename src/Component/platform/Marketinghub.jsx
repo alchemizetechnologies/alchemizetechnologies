@@ -486,7 +486,7 @@ function MarketingHub() {
 
             <path
               d="M16 2 L19 12 L30 16 L19 20 L16 30 L12 20 L2 16 L12 12 Z"
-              fill="#ff4800"
+              fill="var(--primary)"
             />
 
           </svg>

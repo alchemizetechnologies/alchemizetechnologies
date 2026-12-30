@@ -15,7 +15,7 @@ const features = [
   ],
   [
     "Customize your sales pipeline.",
-    "Your sales process adapts to your prospects’ needs, and so should your tools. With HubSpot’s pipeline management software, you can customize your ideal pipeline without help from IT.",
+    "Your sales process adapts to your prospects’ needs, and so should your tools. With Alchemize Technologies’s pipeline management software, you can customize your ideal pipeline without help from IT.",
     "Organize deals by stage name",
     "Add, edit, and delete deal stages, and move deals forward by assigning tasks to your team. Then drag and drop deals between stages as they progress."
   ],
@@ -37,7 +37,7 @@ const features = [
 const resources = [
   [
     "Explore Customized Deal Pipelines",
-    "Read the knowledge base article to set up and customize your deal pipelines and deal stages in HubSpot.",
+    "Read the knowledge base article to set up and customize your deal pipelines and deal stages in Alchemize Technologies.",
     "Learn how to get started",
     "/deal-pipeline"
   ],
@@ -61,11 +61,11 @@ const faqs = [
     "A sales pipeline is a visual representation of the stages a prospect moves through during the sales process, from initial contact to a closed deal."
   ],
   [
-    "How much does HubSpot’s sales pipeline tools cost?",
-    "HubSpot provides free CRM and pipeline management tools. Additional features and limits depend on the selected subscription."
+    "How much does Alchemize Technologies’s sales pipeline tools cost?",
+    "Alchemize Technologies provides free CRM and pipeline management tools. Additional features and limits depend on the selected subscription."
   ],
   [
-    "What makes HubSpot’s sales pipeline software popular?",
+    "What makes Alchemize Technologies’s sales pipeline software popular?",
     "It combines deal tracking, contact management, sales activities, reporting, and automation within a connected CRM."
   ],
   [
@@ -73,7 +73,7 @@ const faqs = [
     "Implementation depends on your existing sales process, data volume, pipeline requirements, and integrations."
   ],
   [
-    "How does HubSpot's pipeline management help close more deals?",
+    "How does Alchemize Technologies's pipeline management help close more deals?",
     "Pipeline management helps sales teams prioritize opportunities, identify roadblocks, assign follow-up tasks, and monitor deal progress."
   ],
   [
@@ -136,7 +136,7 @@ const footerGroups = [
     "Popular Features",
     [
       ["All Products and Features", "/customerplatform"],
-      ["HubSpot AEO", "/aeo"],
+      ["Alchemize Technologies AEO", "/aeo"],
       ["Free Meeting Scheduler App", "/free-meeting-scheduler"],
       ["Email Tracking Software", "/free-email-tracking"],
       ["AI Content Writer", null],
@@ -195,7 +195,7 @@ const footerGroups = [
       ["All Partner Programs", null],
       ["Solutions Partner Program", null],
       ["Technology Partner Program", null],
-      ["HubSpot for Startups", null],
+      ["Alchemize Technologies for Startups", null],
       ["Affiliate Program", null]
     ]
   ]
@@ -295,80 +295,7 @@ export default function Deals() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="dl-header">
 
-        <div className="dl-wrap dl-topbar">
-
-          <span>English</span>
-
-          <button
-            type="button"
-            aria-pressed={contrast}
-            onClick={() => setContrast((v) => !v)}
-          >
-            High Contrast
-          </button>
-
-          <button
-            type="button"
-            onClick={() => unavailable("Customer Support")}
-          >
-            Customer Support
-          </button>
-
-          <button
-            type="button"
-            onClick={() => unavailable("Contact Sales")}
-          >
-            Contact Sales
-          </button>
-
-          <button
-            type="button"
-            onClick={() => unavailable("Log in")}
-          >
-            Log in
-          </button>
-
-        </div>
-
-        <nav className="dl-wrap dl-nav">
-
-          <Link to="/" className="dl-logo">
-            Alchemize
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => unavailable("About")}
-          >
-            About
-          </button>
-
-          <Link to="/fullyintegratedsmartcrm">
-            Products
-          </Link>
-
-          <Link to="/customerplatform">
-            Solutions
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => unavailable("Pricing")}
-          >
-            Pricing
-          </button>
-
-          <a href="#dl-resources">
-            Resources
-          </a>
-
-          {freeButton}
-
-        </nav>
-
-      </header>
 
       <main id="dl-main">
 
@@ -380,7 +307,7 @@ export default function Deals() {
         >
 
           <Link to="/fullyintegratedsmartcrm">
-            HubSpot CRM
+            Alchemize Technologies CRM
           </Link>
 
           <span>›</span>
@@ -478,7 +405,7 @@ export default function Deals() {
               </p>
 
               <p>
-                With HubSpot’s free pipeline management software,
+                With Alchemize Technologies’s free pipeline management software,
                 organize and track your entire sales cycle in one
                 place. Easily identify roadblocks, track performance,
                 and zero in on the most lucrative deals from the
@@ -726,7 +653,7 @@ export default function Deals() {
 
               <p>
                 Get answers to common questions about
-                HubSpot's free pipeline management software.
+                Alchemize Technologies's free pipeline management software.
               </p>
 
             </div>
@@ -784,12 +711,12 @@ export default function Deals() {
             <div className="dl-heading">
 
               <h2>
-                Popular Features in HubSpot's Smart CRM
+                Popular Features in Alchemize Technologies's Smart CRM
               </h2>
 
               <p>
                 Pipeline management software is available in
-                HubSpot's customer platform. Explore additional
+                Alchemize Technologies's customer platform. Explore additional
                 features below.
               </p>
 

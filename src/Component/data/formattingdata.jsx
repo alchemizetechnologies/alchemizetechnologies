@@ -90,118 +90,7 @@ export default function FormattingData() {
           HEADER
       ===================================== */}
 
-      <header className="fdt-header">
 
-        <div className="fdt-wrap fdt-top">
-
-          <select aria-label="Select a language">
-
-            <option>English</option>
-
-          </select>
-
-          <button
-            type="button"
-            aria-pressed={contrast}
-            onClick={() =>
-              setContrast(v => !v)
-            }
-          >
-
-            High contrast
-
-          </button>
-
-          <Link to="/dataclean">
-
-            Log in
-
-          </Link>
-
-          <button
-            type="button"
-            className="fdt-primary"
-            onClick={() =>
-              setDialog("Sign up for free courses")
-            }
-          >
-
-            Sign up for free courses
-
-          </button>
-
-        </div>
-
-        {/* =====================================
-            ACADEMY NAVIGATION
-        ===================================== */}
-
-        <nav
-          className="fdt-wrap fdt-nav"
-          aria-label="Academy navigation"
-        >
-
-          <Link
-            className="fdt-brand"
-            to="/"
-          >
-
-            Alchemize Technologies{" "}
-
-            <span>Academy</span>
-
-          </Link>
-
-          <details>
-
-            <summary>
-
-              Explore Academy
-
-            </summary>
-
-            <div className="fdt-menu">
-
-              {lessons.map(([title, path]) => (
-
-                <Link
-                  key={path}
-                  to={path}
-                >
-
-                  {title}
-
-                </Link>
-
-              ))}
-
-              <button
-                type="button"
-                onClick={() =>
-                  setDialog("Explore all lessons")
-                }
-              >
-
-                Explore all lessons
-
-              </button>
-
-            </div>
-
-          </details>
-
-          <button
-            type="button"
-            onClick={() => setDialog("About")}
-          >
-
-            About
-
-          </button>
-
-        </nav>
-
-      </header>
 
       {/* =====================================
           RETIRED LESSON SECTION
@@ -298,7 +187,7 @@ export default function FormattingData() {
                   width="410"
                   height="296"
                   rx="45"
-                  fill="#eaf4f6"
+                  fill="#F8FAFF"
                 />
 
                 <rect
@@ -307,8 +196,8 @@ export default function FormattingData() {
                   width="229"
                   height="206"
                   rx="12"
-                  fill="#fff"
-                  stroke="#8ca7ba"
+                  fill="var(--surface)"
+                  stroke="#6495F8"
                   strokeWidth="3"
                 />
 
@@ -318,21 +207,21 @@ export default function FormattingData() {
                   width="229"
                   height="39"
                   rx="12"
-                  fill="#213343"
+                  fill="var(--text)"
                 />
 
                 <circle
                   cx="117"
                   cy="96"
                   r="5"
-                  fill="#fff"
+                  fill="var(--surface)"
                 />
 
                 <circle
                   cx="134"
                   cy="96"
                   r="5"
-                  fill="#fff"
+                  fill="var(--surface)"
                 />
 
                 <rect
@@ -341,7 +230,7 @@ export default function FormattingData() {
                   width="170"
                   height="13"
                   rx="6"
-                  fill="#b4c8d6"
+                  fill="#DCE6F5"
                 />
 
                 <rect
@@ -350,7 +239,7 @@ export default function FormattingData() {
                   width="125"
                   height="10"
                   rx="5"
-                  fill="#d9e5ed"
+                  fill="#DCE6F5"
                 />
 
                 <rect
@@ -359,7 +248,7 @@ export default function FormattingData() {
                   width="150"
                   height="10"
                   rx="5"
-                  fill="#d9e5ed"
+                  fill="#DCE6F5"
                 />
 
                 <rect
@@ -368,21 +257,21 @@ export default function FormattingData() {
                   width="100"
                   height="10"
                   rx="5"
-                  fill="#d9e5ed"
+                  fill="#DCE6F5"
                 />
 
                 <circle
                   cx="325"
                   cy="231"
                   r="67"
-                  fill="#f9c7a9"
-                  stroke="#b94717"
+                  fill="#F8FAFF"
+                  stroke="var(--primary)"
                   strokeWidth="3"
                 />
 
                 <path
                   d="M295 223 L325 207 L355 223 L325 239 Z M306 233 V250 Q325 263 344 250 V233"
-                  stroke="#213343"
+                  stroke="var(--text)"
                   strokeWidth="5"
                   fill="none"
                   strokeLinejoin="round"
@@ -390,7 +279,7 @@ export default function FormattingData() {
 
                 <path
                   d="M355 224 V249"
-                  stroke="#213343"
+                  stroke="var(--text)"
                   strokeWidth="4"
                 />
 

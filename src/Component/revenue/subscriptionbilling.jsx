@@ -332,86 +332,9 @@ export default function SubscriptionBilling() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="sb-header">
-        <div className="sb-container sb-topbar">
-          <a href="#sb-main">
+      <a href="#sb-main">
             Skip to content
           </a>
-
-          <select
-            aria-label="Select a language"
-            defaultValue="English"
-          >
-            <option>English</option>
-          </select>
-
-          <label>
-            <input
-              type="checkbox"
-              checked={contrast}
-              onChange={(e) =>
-                setContrast(e.target.checked)
-              }
-            />
-
-            {" "}High Contrast
-          </label>
-
-          <a href="#sb-contact">
-            Customer Support
-          </a>
-
-          <a href="#sb-contact">
-            Contact Sales
-          </a>
-
-          <button
-            type="button"
-            className="sb-text-button"
-            onClick={account}
-          >
-            Log in
-          </button>
-        </div>
-
-        {/* ================= MAIN NAVIGATION ================= */}
-
-        <nav
-          className="sb-container sb-nav"
-          aria-label="Main navigation"
-        >
-          <Link
-            className="sb-logo"
-            to="/"
-          >
-            Alchemize Technologies
-          </Link>
-
-          <div className="sb-navlinks">
-            <Link to="/customerplatform">
-              About
-            </Link>
-
-            <Link to="/revenue">
-              Products
-            </Link>
-
-            <Link to="/smallbuisness">
-              Solutions
-            </Link>
-
-            <Link to="/revenue#pricing">
-              Pricing
-            </Link>
-
-            <a href="#sb-resources">
-              Resources
-            </a>
-          </div>
-
-          {actions()}
-        </nav>
-      </header>
 
       <main id="sb-main">
 

@@ -1,5 +1,5 @@
 .marketing-hub {
-  background-color: #f6f3ed;
+  background-color: var(--background);
   text-align: center;
   padding: 80px 20px 50px;
   width: 100%;
@@ -12,11 +12,11 @@
   justify-content: center;
   gap: 8px;
   font-size: 20px;
-  color: #292929;
+  color: var(--text);
 }
 
 .hub-icon {
-  color: #ff5c35;
+  color: var(--primary);
   font-size: 32px;
 }
 
@@ -24,13 +24,13 @@
   font-family: Georgia, serif;
   font-size: 52px;
   font-weight: 400;
-  color: #292929;
+  color: var(--text);
   margin: 15px 0 25px;
 }
 
 .marketing-hub p {
   font-size: 18px;
-  color: #292929;
+  color: var(--text);
   margin-bottom: 35px;
   line-height: 1.6;
 }
@@ -43,20 +43,21 @@
 }
 
 .demo-btn {
-  background-color: #ff5c00;
-  color: white;
-  border: 1px solid #ff5c00;
+  background: linear-gradient(135deg, #3975F6 0%, var(--primary) 55%, var(--primary-light) 100%);
+  color: var(--surface);
+  border: 1px solid var(--primary);
   padding: 16px 28px;
   border-radius: 6px;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
+  box-shadow: 0 8px 22px rgba(36, 88, 230, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.3);
 }
 
 .trial-btn {
-  background-color: white;
-  color: #e65300;
-  border: 1px solid #ff5c00;
+  background-color: var(--surface);
+  color: var(--primary);
+  border: 1px solid var(--primary);
   padding: 16px 28px;
   border-radius: 6px;
   font-size: 16px;
@@ -65,11 +66,13 @@
 }
 
 .demo-btn:hover {
-  background-color: #d94e00;
+  background: var(--gradient);
+  box-shadow: 0 12px 30px rgba(36, 88, 230, 0.34);
+  transform: translateY(-2px);
 }
 
 .trial-btn:hover {
-  background-color: #fff0e5;
+  background-color: var(--background);
 }
 
 /* Responsive design */

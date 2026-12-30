@@ -75,19 +75,7 @@ export default function AgentBuilder() {
   return (
     <>
       <main className={`agb-page${contrast ? " agb-contrast" : ""}`}>
-        <header className="agb-header">
-          <div className="agb-container agb-topbar">
-            <a href="#agb-main">Skip to content</a>
-            <select aria-label="Select a language" defaultValue="English"><option>English</option></select>
-            <label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label>
-            <Link to="/service">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/agent">Log in / Agent Hub</Link>
-          </div>
-          <div className="agb-container agb-nav">
-            <Link className="agb-brand" to="/">Alchemize Technologies</Link>
-            <nav aria-label="Main navigation"><Link to="/customerplatform">About</Link><Link to="/agent">Products</Link><Link to="/sales">Solutions</Link><a href="#agb-pricing">Pricing</a><a href="#agb-related">Resources</a></nav>
-            <a className="agb-button" href="#agb-pricing">Buy now for $7</a>
-          </div>
-        </header>
+        <a href="#agb-main">Skip to content</a>
         <div className="agb-container agb-breadcrumb"><Link to="/agent">Agent Hub</Link><span aria-hidden="true">›</span><span>Agent Builder</span></div>
         <section className="agb-hero" id="agb-main">
           <div className="agb-container agb-two-col">

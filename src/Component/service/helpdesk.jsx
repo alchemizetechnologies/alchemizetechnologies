@@ -20,7 +20,7 @@ const helpDeskSections = [
     title: "Connect channels to help desk",
     description:
       "Before you can start communicating with customers in help desk, connect channels to create tickets from incoming messages. When you connect a channel, new incoming messages will appear in your help desk. If you’ve chosen to migrate existing conversations over to help desk when connecting a channel, historical conversations will also appear.",
-    note: "Help desk is not yet available on the HubSpot mobile app.",
+    note: "Help desk is not yet available on the Alchemize Technologies mobile app.",
     links: [
       "Connect channels to help desk",
       "Migrate an existing inbox or chatflow to help desk",
@@ -100,7 +100,7 @@ const introduction = [
 ];
 
 const setupSteps = [
-  "In your HubSpot account, click More, then navigate to Service > Help Desk. If More doesn't appear in your account, navigate to Service > Help Desk directly.",
+  "In your Alchemize Technologies account, click More, then navigate to Service > Help Desk. If More doesn't appear in your account, navigate to Service > Help Desk directly.",
   "Click Set up help desk.",
   "Follow the prompts to answer questions about your support team, preferred channels, existing tools, and default layout.",
   "In the bottom right, click Create your help desk.",
@@ -244,7 +244,7 @@ function HelpDesk() {
   };
 
   // Documentation links open a search for the
-  // corresponding topic in the HubSpot Knowledge Base.
+  // corresponding topic in the Alchemize Technologies Knowledge Base.
 
   const documentationUrl = (title) =>
     `https://knowledge.hubspot.com/search?q=${encodeURIComponent(
@@ -268,118 +268,11 @@ function HelpDesk() {
           TOP HEADER
       ===================================== */}
 
-      <div className="hd-topbar">
-        <div className="hd-container hd-topbar-inner">
-
-          <div className="hd-language">
-            <span>◎</span>
-
-            <select
-              aria-label="Select a language"
-              defaultValue="English"
-            >
-              <option>English</option>
-              <option>Deutsch</option>
-              <option>Español</option>
-              <option>Français</option>
-            </select>
-          </div>
-
-          <div className="hd-topbar-links">
-            <a href="https://app.hubspot.com/">
-              Go to my account
-            </a>
-
-            <Link
-              to="/demo"
-              className="hd-header-demo"
-            >
-              Get a demo
-            </Link>
-
-            <Link
-              to="/signup"
-              className="hd-header-start"
-            >
-              Get started free
-            </Link>
-          </div>
-
-        </div>
-      </div>
-
-      {/* =====================================
-          KNOWLEDGE BASE HEADER
-      ===================================== */}
-
-      <header className="hd-header">
-        <div className="hd-container hd-header-inner">
-
-          <Link to="/" className="hd-brand">
-            Alchemize
-            <span className="hd-brand-dot">✳</span>
-            <span className="hd-brand-divider"></span>
-            <span className="hd-brand-label">
-              Knowledge Base
-            </span>
-          </Link>
-
-          <form
-            className="hd-knowledge-search"
-            onSubmit={handleKnowledgeSearch}
-          >
-            <span className="hd-search-icon">⌕</span>
-
-            <input
-              type="search"
-              placeholder="Search the Knowledge Base"
-              value={knowledgeSearch}
-              onChange={(event) =>
-                setKnowledgeSearch(event.target.value)
-              }
-              aria-label="Search the Knowledge Base"
-            />
-
-            <button type="submit">
-              Search
-            </button>
-          </form>
-
-        </div>
-      </header>
 
       {/* =====================================
           DOCUMENTATION NAVIGATION
       ===================================== */}
 
-      <nav className="hd-navbar">
-        <div className="hd-container hd-nav-inner">
-
-          <a href="https://help.hubspot.com/">
-            Help Center
-          </a>
-
-          <Link
-            to="/helpdesk"
-            className="hd-nav-active"
-          >
-            Documentation
-          </Link>
-
-          <a href="https://academy.hubspot.com/">
-            Training
-          </a>
-
-          <a href="https://community.hubspot.com/">
-            Community
-          </a>
-
-          <a href="https://blog.hubspot.com/">
-            Blogs
-          </a>
-
-        </div>
-      </nav>
 
       {/* =====================================
           BREADCRUMB

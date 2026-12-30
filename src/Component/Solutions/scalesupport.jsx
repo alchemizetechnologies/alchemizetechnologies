@@ -44,15 +44,15 @@ const data = {
   stats: [
     ["13x", "faster ticket resolution time", "Source: original reference; source URL not supplied."],
     ["32%", "increase in ticket close rate", "Source: original reference; source URL not supplied."],
-    ["76%", "of AI users say it saves time", "Original HubSpot global AI survey of 3,103 business professionals in March 2024."]
+    ["76%", "of AI users say it saves time", "Original Alchemize Technologies global AI survey of 3,103 business professionals in March 2024."]
   ],
   bannerTitle: "Service Hub — scale support and serve your customers faster.",
   bannerText: "Scale support and offer a delightful customer experience to drive customer retention with Alchemize Technologies’ AI-powered customer service software, Service Hub. Provide 24/7 availability with the tools customers need to self-serve, and empower reps with helpful insights so they can solve the deepest customer challenges.",
   storiesTitle: "Discover how companies are saving time and growing their business:",
   stories: [
-    { name: "Unific", title: "Unific's HubSpot Help Desk", description: "With the Service Hub-powered help desk, Unific offered self-service options to their smaller customers while giving custom and high-touch service to larger customers.", action: "Read Unific story" },
+    { name: "Unific", title: "Unific's Alchemize Technologies Help Desk", description: "With the Service Hub-powered help desk, Unific offered self-service options to their smaller customers while giving custom and high-touch service to larger customers.", action: "Read Unific story" },
     { name: "Boyd Corporation", title: "Boyd Switches from Pardot and Captures 82% More Quality Leads", description: "Boyd saw five-times faster service ticket time-to-close, improved lead quality, and increased productivity without adding headcount by using Service Hub.", action: "Read Boyd story" },
-    { name: "eXp Realty", title: "eXp Realty Communicates With 90,000+ Agents through HubSpot", description: "With HubSpot, eXp Realty can communicate with over 90,000 reps in a single location while also tracking the customer lifecycle and their most important metrics.", action: "Read eXp Realty story" }
+    { name: "eXp Realty", title: "eXp Realty Communicates With 90,000+ Agents through Alchemize Technologies", description: "With Alchemize Technologies, eXp Realty can communicate with over 90,000 reps in a single location while also tracking the customer lifecycle and their most important metrics.", action: "Read eXp Realty story" }
   ],
   resources: [
     { title: "9 Ways You Can Use AI to Improve Help Desk Management", description: "Read about nine ways AI can make help desk management easier, faster, and more effective for your team and customers.", action: "Read the blog", path: "/aihelpdesk" },

@@ -1,184 +1,436 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import "../pages/dashboard/styles/dashboard.css";
+import "./AlchemizeNav.css";
 
-const menus = {
-  Products: ["Marketing Hub", "Sales Hub", "Service Hub", "Content Hub", "Data Hub", "Revenue Hub", "Smart CRM", "Agent Hub", "Small Business", "AEO"],
-  Solutions: ["Marketing teams", "Sales teams", "Service teams", "Small Business & Startups"],
-  Resources: ["Services", "Education", "Tools", "Partners"],
-  About: ["About Us", "Careers", "Contact Us", "Investor Relations", "Management Team"],
-  English: ["English", "Deutsch", "Español", "Français", "日本語", "Português"],
+const MENU = [
+  {
+    label: "Products",
+    items: [
+      { sym: "Mk", name: "Marketing Hub", text: "Bring in leads and run your campaigns.", href: "/marketing" },
+      { sym: "Sa", name: "Sales Hub", text: "Work your pipeline and win deals.", href: "/sales" },
+      { sym: "Sv", name: "Service Hub", text: "Support customers and keep them happy.", href: "/service" },
+      { sym: "Co", name: "Content Hub", text: "Create and manage your content.", href: "/content" },
+      { sym: "Da", name: "Data Hub", text: "Connect and clean your customer data.", href: "/data" },
+      { sym: "Re", name: "Revenue Hub", text: "Handle quotes, billing and payments.", href: "/revenue" },
+      { sym: "Cr", name: "Smart CRM", text: "One customer record for every team.", href: "/smartcrm" },
+      { sym: "Ag", name: "Agent Hub", text: "Put AI agents to work for your teams.", href: "/agent" },
+      { sym: "Sb", name: "Small Business", text: "The essentials for a growing team.", href: "/smallbuisness" },
+      { sym: "Ae", name: "AEO", text: "Get found in AI answers.", href: "/aeo" },
+    ],
+  },
+  {
+    label: "Solutions",
+    items: [
+      { sym: "Mt", name: "Marketing teams", text: "Plan, launch and measure in one place.", href: "/generateleads" },
+      { sym: "St", name: "Sales teams", text: "Know who to call and what to say.", href: "/sales" },
+      { sym: "Su", name: "Support teams", text: "Every conversation, with full context.", href: "/service" },
+      { sym: "Op", name: "Operations", text: "Keep tools and data in step.", href: "/automation" },
+      { sym: "Sp", name: "Startups", text: "Start small and add as you grow.", href: "/smallbuisness" },
+      { sym: "En", name: "Enterprise", text: "Controls and scale for large teams.", href: "/customerplatform" },
+    ],
+  },
+  { label: "Pricing", href: "/pricing" },
+  {
+    label: "Resources",
+    items: [
+      {
+        sym: "Se",
+        name: "Services",
+        text: "Get setup help and expert support.",
+        children: [
+          { name: "Onboarding", href: "/onboarding" },
+          { name: "Premium Support", href: "/premium-support" },
+          { name: "Hire a Solution Partner", href: "/hire-a-solution-partner" },
+        ],
+      },
+      {
+        sym: "Ed",
+        name: "Education",
+        text: "Learn with guides, courses, and articles.",
+        children: [
+          { name: "The Loop Marketing Playbook", href: "/marketingplaybook" },
+          { name: "What is Inbound Marketing?", href: "/inboundmarketing" },
+          { name: "Alchemize Blogs", href: "/alchemizeblogs" },
+          { name: "Free Courses & Certification", href: "/freecourses" },
+          { name: "Ebooks, Guides & More", href: "/resourcelibrary" },
+          { name: "Knowledge Base", href: "/knowledgebasearticles" },
+        ],
+      },
+      {
+        sym: "To",
+        name: "Tools",
+        text: "Explore templates and developer tools.",
+        children: [
+          { name: "Website Templates", href: "/websitetemplates" },
+          { name: "Developer Tools", href: "/developertools" },
+        ],
+      },
+      {
+        sym: "Pa",
+        name: "Partners",
+        text: "Find the right Alchemize partner program.",
+        children: [
+          { name: "Solution Partner Program", href: "/solution-partner-program" },
+          { name: "Technology Partner Program", href: "/technology-partner-program" },
+          { name: "Affiliate Partner Program", href: "/affiliate-partner-program" },
+          { name: "Education Partner Program", href: "/education-partner-program" },
+          { name: "Startup Partner Program", href: "/startup-partner-program" },
+        ],
+      },
+    ],
+  },
+];
+
+const isPhone = () => window.matchMedia("(max-width: 900px)").matches;
+const utilityRoutes = {
+  "About Us": "/about-us",
+  Careers: "/careers",
+  "Contact Us": "/contact-us",
+  "Investor Relations": "/investor-relations",
+  "Management Team": "/management-team",
 };
-const I = (props) => <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props} />;
-const GlobeIcon = () => <I><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></I>;
-const SupportIcon = () => <I><path d="M4 5h16v11H11l-5 4v-4H4z" /></I>;
-const PersonIcon = () => <I><circle cx="12" cy="8" r="3.5" /><path d="M5 20c0-4 3-6 7-6s7 2 7 6" /></I>;
-const SearchIcon = () => <I width="20" height="20"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></I>;
 
-function Dropdown({ name, icon, open, setOpen, align, onNavigate }) {
+function UtilityIcon({ children, width = 16, height = 16 }) {
+  return (
+    <svg
+      width={width}
+      height={height}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      {children}
+    </svg>
+  );
+}
+
+function UtilityDropdown({ name, icon, items, open, setOpen, align, onNavigate }) {
   const isOpen = open === name;
-  const [marketingSubmenuOpen, setMarketingSubmenuOpen] = useState(false);
-  const [salesSubmenuOpen, setSalesSubmenuOpen] = useState(false);
-  const [serviceSubmenuOpen, setServiceSubmenuOpen] = useState(false);
-  const [smallBusinessSubmenuOpen, setSmallBusinessSubmenuOpen] = useState(false);
-  const [toolsSubmenuOpen, setToolsSubmenuOpen] = useState(false);
-  const [educationSubmenuOpen, setEducationSubmenuOpen] = useState(false);
-  const [partnersSubmenuOpen, setPartnersSubmenuOpen] = useState(false);
-  const routes = {
-    "Marketing Hub": "/marketing",
-    "Sales Hub": "/sales",
-    "Service Hub": "/service",
-    "Content Hub": "/content",
-    "Data Hub": "/data",
-    "Revenue Hub": "/revenue",
-    "Smart CRM": "/smartcrm",
-    "Agent Hub": "/agent",
-    "Small Business": "/smallbuisness",
-    AEO: "/aeo",
-    "Marketing teams": "/generateleads",
-    "Sales teams": "/sales",
-    "Service teams": "/service",
-    "Small Business & Startups": "/smallbuisness",
-    "About Us": "/about-us",
-    Careers: "/careers",
-    "Contact Us": "/contact-us",
-    "Investor Relations": "/investor-relations",
-    "Management Team": "/management-team",
-    "Customer Support": "/customer-support",
-    Pricing: "/pricing-product",
+
+  return (
+    <div className="dd">
+      <button
+        type="button"
+        className="dd-btn"
+        aria-expanded={isOpen}
+        aria-haspopup="true"
+        onClick={() => setOpen(isOpen ? null : name)}
+      >
+        {icon}
+        {name}
+        <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true">
+          <path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
+      {isOpen && (
+        <ul className={`dd-menu${align === "right" ? " right" : ""}`}>
+          {items.map((item) => (
+            <li key={item}>
+              <Link
+                to={utilityRoutes[item] || `/${item.toLowerCase()}`}
+                onClick={onNavigate}
+              >
+                {item}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+function Panel({ id, items, open, onPick }) {
+  const ref = useRef(null);
+  const [active, setActive] = useState(-1);
+  const [turn, setTurn] = useState(-20);
+  const [shift, setShift] = useState(0);
+  const item = items[Math.max(active, 0)];
+
+  const pick = (index) => {
+    if (index === active) return;
+    setActive(index);
+    if (!isPhone()) setTurn((value) => value + 180);
   };
-  const linkFor = (item) => routes[item] || `/${item.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
-  return <div className="dd">
-    <button type="button" className="dd-btn" aria-expanded={isOpen} aria-haspopup="true" onClick={() => {setMarketingSubmenuOpen(false); setSalesSubmenuOpen(false); setServiceSubmenuOpen(false); setSmallBusinessSubmenuOpen(false); setToolsSubmenuOpen(false); setEducationSubmenuOpen(false); setPartnersSubmenuOpen(false); setOpen(isOpen ? null : name);}}>{icon}{name}<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg></button>
-    {isOpen && <ul className={"dd-menu" + (align === "right" ? " right" : "")}>{menus[name].map(item => item === "Services" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setServiceSubmenuOpen(true)} onMouseLeave={() => setServiceSubmenuOpen(false)}>
-      <button type="button" aria-haspopup="true" aria-expanded={serviceSubmenuOpen} onClick={() => setServiceSubmenuOpen(value => !value)} onFocus={() => setServiceSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
-        Services<span aria-hidden="true">›</span>
-      </button>
-      {serviceSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 220, margin: 0 }}>
-        <li><Link to="/onboarding" onClick={() => {setOpen(null); onNavigate?.();}}>Onboarding</Link></li>
-        <li><Link to="/premium-support" onClick={() => {setOpen(null); onNavigate?.();}}>Premium Support</Link></li>
-        <li><Link to="/hire-a-solution-partner" onClick={() => {setOpen(null); onNavigate?.();}}>Hire a Solution Partner</Link></li>
-      </ul>}
-    </li> : item === "Tools" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setToolsSubmenuOpen(true)} onMouseLeave={() => setToolsSubmenuOpen(false)}>
-      <button type="button" aria-haspopup="true" aria-expanded={toolsSubmenuOpen} onClick={() => setToolsSubmenuOpen(value => !value)} onFocus={() => setToolsSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
-        Tools<span aria-hidden="true">›</span>
-      </button>
-      {toolsSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 220, margin: 0 }}>
-        <li><Link to="/websitetemplates" onClick={() => {setOpen(null); onNavigate?.();}}>Website Templates</Link></li>
-        <li><Link to="/developertools" onClick={() => {setOpen(null); onNavigate?.();}}>Developer Tools</Link></li>
-      </ul>}
-    </li> : item === "Education" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setEducationSubmenuOpen(true)} onMouseLeave={() => setEducationSubmenuOpen(false)}>
-      <button type="button" aria-haspopup="true" aria-expanded={educationSubmenuOpen} onClick={() => setEducationSubmenuOpen(value => !value)} onFocus={() => setEducationSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
-        Education<span aria-hidden="true">›</span>
-      </button>
-      {educationSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 260, margin: 0 }}>
-        <li><Link to="/marketingplaybook" onClick={() => {setOpen(null); onNavigate?.();}}>The Loop Marketing Playbook</Link></li>
-        <li><Link to="/inboundmarketing" onClick={() => {setOpen(null); onNavigate?.();}}>What is Inbound Marketing?</Link></li>
-        <li><Link to="/alchemizeblogs" onClick={() => {setOpen(null); onNavigate?.();}}>Alchemize Blogs</Link></li>
-        <li><Link to="/freecourses" onClick={() => {setOpen(null); onNavigate?.();}}>Free Courses &amp; Certification</Link></li>
-        <li><Link to="/resourcelibrary" onClick={() => {setOpen(null); onNavigate?.();}}>Ebooks, Guides &amp; More</Link></li>
-        <li><Link to="/knowledgebasearticles" onClick={() => {setOpen(null); onNavigate?.();}}>Knowledge Base</Link></li>
-      </ul>}
-    </li> : item === "Partners" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setPartnersSubmenuOpen(true)} onMouseLeave={() => setPartnersSubmenuOpen(false)}>
-      <button type="button" aria-haspopup="true" aria-expanded={partnersSubmenuOpen} onClick={() => setPartnersSubmenuOpen(value => !value)} onFocus={() => setPartnersSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
-        Partners<span aria-hidden="true">›</span>
-      </button>
-      {partnersSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 250, margin: 0 }}>
-        <li><Link to="/solution-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Solution Partner Program</Link></li>
-        <li><Link to="/technology-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Technology Partner Program</Link></li>
-        <li><Link to="/affiliate-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Affiliate Partner Program</Link></li>
-        <li><Link to="/education-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Education Partner Program</Link></li>
-        <li><Link to="/startup-partner-program" onClick={() => {setOpen(null); onNavigate?.();}}>Startup Partner Program</Link></li>
-      </ul>}
-    </li> : item === "Marketing teams" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setMarketingSubmenuOpen(true)} onMouseLeave={() => setMarketingSubmenuOpen(false)}>
-      <button type="button" aria-haspopup="true" aria-expanded={marketingSubmenuOpen} onClick={() => setMarketingSubmenuOpen(value => !value)} onFocus={() => setMarketingSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
-        Marketing teams<span aria-hidden="true">›</span>
-      </button>
-      {marketingSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 220, margin: 0 }}>
-        <li><Link to="/generateleads" onClick={() => {setOpen(null); onNavigate?.();}}>Generate leads</Link></li>
-        <li><Link to="/automatemarketing" onClick={() => {setOpen(null); onNavigate?.();}}>Automate marketing</Link></li>
-      </ul>}
-    </li> : item === "Service teams" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setServiceSubmenuOpen(true)} onMouseLeave={() => setServiceSubmenuOpen(false)}>
-      <button type="button" aria-haspopup="true" aria-expanded={serviceSubmenuOpen} onClick={() => setServiceSubmenuOpen(value => !value)} onFocus={() => setServiceSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
-        Service teams<span aria-hidden="true">›</span>
-      </button>
-      {serviceSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 220, margin: 0 }}>
-        <li><Link to="/scalesupport" onClick={() => {setOpen(null); onNavigate?.();}}>Scale Support</Link></li>
-        <li><Link to="/driveretention" onClick={() => {setOpen(null); onNavigate?.();}}>Drive Retention</Link></li>
-      </ul>}
-    </li> : item === "Small Business & Startups" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setSmallBusinessSubmenuOpen(true)} onMouseLeave={() => setSmallBusinessSubmenuOpen(false)}>
-      <button type="button" aria-haspopup="true" aria-expanded={smallBusinessSubmenuOpen} onClick={() => setSmallBusinessSubmenuOpen(value => !value)} onFocus={() => setSmallBusinessSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
-        Small Business &amp; Startups<span aria-hidden="true">›</span>
-      </button>
-      {smallBusinessSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 240, margin: 0 }}>
-        <li><Link to="/findreachcustomers" onClick={() => {setOpen(null); onNavigate?.();}}>Find and reach customers</Link></li>
-        <li><Link to="/growsales" onClick={() => {setOpen(null); onNavigate?.();}}>Grow sales and get paid</Link></li>
-        <li><Link to="/organizecustomerdata" onClick={() => {setOpen(null); onNavigate?.();}}>Organize customer data</Link></li>
-      </ul>}
-    </li> : item === "Sales teams" ? <li key={item} style={{ position: "relative" }} onMouseEnter={() => setSalesSubmenuOpen(true)} onMouseLeave={() => setSalesSubmenuOpen(false)}>
-      <button type="button" aria-haspopup="true" aria-expanded={salesSubmenuOpen} onClick={() => setSalesSubmenuOpen(value => !value)} onFocus={() => setSalesSubmenuOpen(true)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", padding: "10px 12px", border: 0, borderRadius: 6, background: "transparent", color: "inherit", font: "inherit", textAlign: "left", cursor: "pointer" }}>
-        Sales teams<span aria-hidden="true">›</span>
-      </button>
-      {salesSubmenuOpen && <ul className="dd-menu" style={{ position: "absolute", top: 0, left: "100%", minWidth: 220, margin: 0 }}>
-        <li><Link to="/qualifiedpipeline" onClick={() => {setOpen(null); onNavigate?.();}}>Build pipelines</Link></li>
-        <li><Link to="/closemoredeals" onClick={() => {setOpen(null); onNavigate?.();}}>Close deals</Link></li>
-      </ul>}
-    </li> : <li key={item}><Link to={linkFor(item)} onClick={() => {setOpen(null); onNavigate?.();}}>{item}</Link></li>)}</ul>}
-  </div>;
+
+  useEffect(() => {
+    if (open) setActive(isPhone() ? -1 : 0);
+  }, [open]);
+
+  useEffect(() => {
+    const fit = () => {
+      const left = ref.current.closest(".az").getBoundingClientRect().left;
+      const room = document.documentElement.clientWidth - 16 - left - ref.current.offsetWidth;
+      setShift(Math.max(16 - left, Math.min(0, room)));
+    };
+    fit();
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }, [open]);
+
+  return (
+    <div ref={ref} id={id} className={`az-panel${open ? " open" : ""}`} style={{ "--shift": `${shift}px` }}>
+      <div className={`az-grid${items.length <= 6 ? " az-roomy" : ""}`}>
+        {items.map((entry, index) => {
+          const selected = index === active;
+          const optionClass = `az-option${entry.children ? " has-children" : ""}${selected ? " on" : ""}`;
+          const submenuId = `${id}-${index}-submenu`;
+
+          return (
+            <div key={entry.name} className={optionClass}>
+              {entry.children ? (
+                <button
+                  type="button"
+                  data-sym={entry.sym}
+                  className={selected ? "on" : undefined}
+                  aria-expanded={selected}
+                  aria-controls={submenuId}
+                  onPointerEnter={() => pick(index)}
+                  onFocus={() => pick(index)}
+                  onClick={() => pick(index)}
+                >
+                  {entry.name}
+                  <small>{entry.text}</small>
+                </button>
+              ) : (
+                <Link
+                  to={entry.href}
+                  data-sym={entry.sym}
+                  className={selected ? "on" : undefined}
+                  onPointerEnter={() => pick(index)}
+                  onFocus={() => pick(index)}
+                  onClick={onPick}
+                >
+                  {entry.name}
+                  <small>{entry.text}</small>
+                </Link>
+              )}
+              {entry.children && (
+                <div id={submenuId} className="az-submenu">
+                  {entry.children.map((child) => (
+                    <Link key={child.name} to={child.href} onClick={onPick}>{child.name}</Link>
+                  ))}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      <div className="az-card" style={{ "--turn": `${turn}deg` }}>
+        <svg viewBox="0 0 220 190" fill="none" aria-hidden="true">
+          <g className="az-spin">
+            <g stroke="#7da2ff" strokeWidth="2">
+              <ellipse cx="110" cy="95" rx="104" ry="38" />
+              <ellipse cx="110" cy="95" rx="104" ry="38" transform="rotate(60 110 95)" opacity=".5" />
+            </g>
+            <circle cx="214" cy="95" r="8" fill="#fff" />
+            <circle cx="6" cy="95" r="5" fill="#7da2ff" />
+            <circle cx="162" cy="185" r="6" fill="#7da2ff" />
+          </g>
+        </svg>
+        <span className="az-sym">{item.sym}</span>
+        <b>{item.name}</b>
+        <p>{item.text}</p>
+        {item.children && (
+          <div className="az-card-links">
+            {item.children.map((child) => (
+              <Link key={child.name} to={child.href} onClick={onPick}>{child.name}</Link>
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
 }
 
 export default function Navbar({ hideOnScroll = false, hideUtility = false, compact = false }) {
+  const nav = useRef(null);
+  const buttons = useRef({});
+  const hoverAt = useRef(0);
   const [open, setOpen] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [highContrast, setHighContrast] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const closeMenus = () => { setOpen(null); setMenuOpen(false); setSearchOpen(false); };
+
+  const closeMenus = () => {
+    setOpen(null);
+    setMenuOpen(false);
+    setSearchOpen(false);
+  };
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 110);
-    onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-  useEffect(() => { document.documentElement.classList.toggle("hc", highContrast); }, [highContrast]);
+
   useEffect(() => {
-    const close = event => {
-      if (event.key === "Escape") { setOpen(null); setMenuOpen(false); setSearchOpen(false); }
-      if (event.type === "click" && !event.target.closest(".dd")) setOpen(null);
+    document.documentElement.classList.toggle("hc", highContrast);
+  }, [highContrast]);
+
+  useEffect(() => {
+    const close = (event) => {
+      if (event.key === "Escape") {
+        setOpen(null);
+        setMenuOpen(false);
+        setSearchOpen(false);
+      }
+      if (event.type === "click" && !event.target.closest(".dd, .az")) setOpen(null);
     };
-    document.addEventListener("keydown", close); document.addEventListener("click", close);
-    return () => { document.removeEventListener("keydown", close); document.removeEventListener("click", close); };
+    document.addEventListener("keydown", close);
+    document.addEventListener("click", close);
+    return () => {
+      document.removeEventListener("keydown", close);
+      document.removeEventListener("click", close);
+    };
   }, []);
-  return <>
-    {!hideUtility && <div className="util">
-      <div className="wrap">
-        <div className="util-left">
-          <Dropdown name="English" icon={<GlobeIcon />} open={open} setOpen={setOpen} />
-          <label className="hc-toggle"><input type="checkbox" role="switch" checked={highContrast} onChange={event => setHighContrast(event.target.checked)} /><span className="switch" aria-hidden="true" />High Contrast</label>
-          <Link className="util-link" to="/customer-support" onClick={closeMenus}><SupportIcon />Customer Support</Link>
-          <Link className="util-link" to="/contact" onClick={closeMenus}><PersonIcon />Contact Sales</Link>
+
+  const onClick = (label) => {
+    if (open !== label) setOpen(label);
+    else if (Date.now() - hoverAt.current > 500) setOpen(null);
+  };
+
+  const onEnter = (event, label) => {
+    if (!open || open === label || event.pointerType !== "mouse" || isPhone()) return;
+    hoverAt.current = Date.now();
+    setOpen(label);
+  };
+
+  const onKeyDown = (event) => {
+    if (event.key !== "Escape" || !open) return;
+    buttons.current[open]?.focus();
+    setOpen(null);
+  };
+
+  const onBlur = (event) => {
+    if (event.relatedTarget && !nav.current.contains(event.relatedTarget)) setOpen(null);
+  };
+
+  return (
+    <>
+      {!hideUtility && (
+        <div className="util">
+          <div className="wrap">
+            <div className="util-left">
+              <UtilityDropdown
+                name="English"
+                icon={<UtilityIcon><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></UtilityIcon>}
+                items={["English", "Deutsch", "Español", "Français", "日本語", "Português"]}
+                open={open}
+                setOpen={setOpen}
+                onNavigate={closeMenus}
+              />
+              <label className="hc-toggle">
+                <input
+                  type="checkbox"
+                  role="switch"
+                  checked={highContrast}
+                  onChange={(event) => setHighContrast(event.target.checked)}
+                />
+                <span className="switch" aria-hidden="true" />
+                High Contrast
+              </label>
+              <Link className="util-link" to="/customer-support" onClick={closeMenus}>
+                <UtilityIcon><path d="M4 5h16v11H11l-5 4v-4H4z" /></UtilityIcon>
+                Customer Support
+              </Link>
+              <Link className="util-link" to="/contact" onClick={closeMenus}>
+                <UtilityIcon><circle cx="12" cy="8" r="3.5" /><path d="M5 20c0-4 3-6 7-6s7 2 7 6" /></UtilityIcon>
+                Contact Sales
+              </Link>
+            </div>
+            <div className="util-right">
+              <button
+                type="button"
+                className="icon-btn"
+                aria-label="Search"
+                aria-expanded={searchOpen}
+                onClick={() => setSearchOpen((value) => !value)}
+              >
+                <UtilityIcon width={20} height={20}><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></UtilityIcon>
+              </button>
+              <Link to="/login" onClick={closeMenus}>Log in</Link>
+              <UtilityDropdown
+                name="About"
+                items={["About Us", "Careers", "Contact Us", "Investor Relations", "Management Team"]}
+                open={open}
+                setOpen={setOpen}
+                align="right"
+                onNavigate={closeMenus}
+              />
+            </div>
+          </div>
+          {searchOpen && (
+            <div className="wrap search-row">
+              <input type="search" placeholder="Search Alchemize Technologies" aria-label="Search Alchemize Technologies" autoFocus />
+            </div>
+          )}
         </div>
-        <div className="util-right">
-          <button type="button" className="icon-btn" aria-label="Search" aria-expanded={searchOpen} onClick={() => setSearchOpen(value => !value)}><SearchIcon /></button>
-          <Link to="/login" onClick={closeMenus}>Log in</Link>
-          <Dropdown name="About" open={open} setOpen={setOpen} align="right" />
+      )}
+      <header className={`nav${hideOnScroll && scrolled ? " nav-hidden" : ""}${compact ? " nav-compact" : ""}`}>
+        <div className="wrap">
+          <Link className={`logo${scrolled ? " mark" : ""}`} to="/dashboard" aria-label="Alchemize Technologies" onClick={closeMenus}>
+            {scrolled ? <span style={{ color: "#ff5c35", fontWeight: 800 }}>A</span> : <>Alchemize<b> Technologies</b></>}
+          </Link>
+          <nav
+            ref={nav}
+            className={`az nav-links${menuOpen ? " open" : ""}`}
+            aria-label="Main"
+            onKeyDown={onKeyDown}
+            onBlur={onBlur}
+          >
+            <ul className="az-nav">
+              {MENU.map(({ label, href, items }) => {
+                if (!items) {
+                  return (
+                    <li key={label}>
+                      <Link className="az-top" to={href} onClick={closeMenus}>{label}</Link>
+                    </li>
+                  );
+                }
+                const id = `az-${label.toLowerCase()}`;
+                return (
+                  <li key={label}>
+                    <button
+                      ref={(element) => { buttons.current[label] = element; }}
+                      className="az-top"
+                      type="button"
+                      aria-expanded={open === label}
+                      aria-controls={id}
+                      onClick={() => onClick(label)}
+                      onPointerEnter={(event) => onEnter(event, label)}
+                    >
+                      {label}
+                    </button>
+                    <Panel id={id} items={items} open={open === label} onPick={closeMenus} />
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
+          <div className="nav-cta">
+            {!compact && <Link className="btn" to="/demo" onClick={closeMenus}>Get a demo</Link>}
+            <Link className="btn ghost" to="/signup" onClick={closeMenus}>{compact ? "Get started" : "Get started free"}</Link>
+          </div>
+          <button
+            type="button"
+            className="menu-btn"
+            aria-label="Toggle menu"
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((value) => !value)}
+          >
+            {menuOpen ? "✕" : "☰"}
+          </button>
         </div>
-      </div>
-      {searchOpen && <div className="wrap search-row"><input type="search" placeholder="Search Alchemize Technologies" aria-label="Search Alchemize Technologies" autoFocus /></div>}
-    </div>}
-    <header className={`nav${hideOnScroll && scrolled ? " nav-hidden" : ""}${compact ? " nav-compact" : ""}`}>
-      <div className="wrap">
-        <Link className={"logo" + (scrolled ? " mark" : "")} to="/dashboard" aria-label="Alchemize Technologies" onClick={closeMenus}>
-          {scrolled ? <span style={{color:"#ff5c35",fontWeight:800}}>A</span> : <>Alchemize<b> Technologies</b></>}
-        </Link>
-        <nav className={"nav-links" + (menuOpen ? " open" : "")} aria-label="Main">
-          <Dropdown name="Products" open={open} setOpen={setOpen} onNavigate={closeMenus} />
-          <Dropdown name="Solutions" open={open} setOpen={setOpen} onNavigate={closeMenus} />
-          <Link className="plain" to="/pricing" onClick={closeMenus}>Pricing</Link>
-          <Dropdown name="Resources" open={open} setOpen={setOpen} onNavigate={closeMenus} />
-        </nav>
-        <div className="nav-cta">{!compact && <Link className="btn" to="/demo" onClick={closeMenus}>Get a demo</Link>}<Link className="btn ghost" to="/signup" onClick={closeMenus}>{compact ? "Get started" : "Get started free"}</Link></div>
-        <button type="button" className="menu-btn" aria-label="Toggle menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(value => !value)}>{menuOpen ? "✕" : "☰"}</button>
-      </div>
-    </header>
-  </>;
+      </header>
+    </>
+  );
 }

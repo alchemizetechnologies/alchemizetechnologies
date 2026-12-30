@@ -91,8 +91,6 @@ function AEO() {
   return (
     <main className="aeo-page">
       <div className="aeo-promo"><span>Start your free trial of Alchemize Technologies AEO</span><a href={aeoUrl}>Start free trial</a><span>or</span><a href="#pricing">Buy now for $50/month</a></div>
-      <div className="aeo-utility"><button type="button">English <span>⌄</span></button><button type="button">High Contrast</button><a href="#resources">Customer Support</a><a href="#pricing">Contact Sales</a><a href="/">Log in</a></div>
-      <header className="aeo-main-nav"><Link className="aeo-logo" to="/">Alchemize Technologies</Link><nav aria-label="Main navigation"><a href="#why-aeo">About</a><a href="#how-it-works">Products</a><a href="#resources">Solutions</a><a href="#pricing">Pricing</a><a href="#resources">Resources</a></nav></header>
       <div className="aeo-breadcrumb"><div><Link to="/">Home</Link><span>›</span><span>Answer Engine Optimization Software</span></div></div>
       <section className="aeo-hero">
         <div className="aeo-hero-inner">

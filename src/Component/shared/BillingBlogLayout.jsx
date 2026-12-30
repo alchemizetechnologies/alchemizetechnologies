@@ -63,20 +63,7 @@ export default function BillingBlogLayout({ article }) {
   };
   return (
     <div className={`bb-page${contrast ? " bb-contrast" : ""}`}>
-      <header className="bb-header">
-        <div className="bb-container bb-top">
-          <a href="#bb-main">Skip to content</a>
-          <select aria-label="Select a language" defaultValue="English"><option>English</option></select>
-          <label><input type="checkbox" checked={contrast} onChange={(e) => setContrast(e.target.checked)}/> High Contrast</label>
-          <Link to="/subscriptionbilling">Log in</Link>
-        </div>
-        <nav className="bb-container bb-nav" aria-label="Blog navigation">
-          <Link className="bb-logo" to="/">Alchemize Technologies</Link>
-          <div className="bb-navlinks"><Link to="/service">Blogs</Link><a href="#bb-article">Topics</a><a href="#bb-related">Insights</a><Link to="/revenue">Products</Link></div>
-          <form className="bb-search" onSubmit={submitSearch}><input aria-label="Search Alchemize Technologies blog" placeholder="Search Alchemize Technologies' blog" value={search} onChange={(e) => setSearch(e.target.value)}/><button aria-label="Search article" type="submit">⌕</button></form>
-          <Link className="bb-button" to="/signup">Get started free</Link>
-        </nav>
-      </header>
+      <a href="#bb-main">Skip to content</a>
       <main id="bb-main" className="bb-container">
         <div className="bb-breadcrumb"><Link to="/">Home</Link><span>›</span><Link to={article.category === "Service" ? "/service" : "/sales"}>{article.category}</Link><span>›</span><span>{article.title}</span></div>
         <section className="bb-hero">

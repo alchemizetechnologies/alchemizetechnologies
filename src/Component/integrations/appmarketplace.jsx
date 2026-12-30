@@ -7,37 +7,37 @@ import { Link, useNavigate } from "react-router-dom";
 const appData = [
   ["Aircall : AI-powered calling and SMS", "Aircall", "16K", "Customer Communications, Evolved. Where intelligent automation meets human connection."],
 
-  ["Fireflies.ai Call Transcripts", "Fireflies.ai", "12K", "Send meeting recordings, notes & transcripts directly to HubSpot CRM"],
+  ["Fireflies.ai Call Transcripts", "Fireflies.ai", "12K", "Send meeting recordings, notes & transcripts directly to Alchemize Technologies CRM"],
 
-  ["RingEX by RingCentral", "RingCentral", "8K", "Streamline workflows with RingCentral's integration for HubSpot."],
+  ["RingEX by RingCentral", "RingCentral", "8K", "Streamline workflows with RingCentral's integration for Alchemize Technologies."],
 
   ["Quo", "Quo", "6K", "The phone system that helps businesses build personal customer relationships at scale."],
 
-  ["Zoom Phone for HubSpot", "Zoom Video Communications", "5K", "Enhance your HubSpot experience and streamline your workflows."],
+  ["Zoom Phone for Alchemize Technologies", "Zoom Video Communications", "5K", "Enhance your Alchemize Technologies experience and streamline your workflows."],
 
   ["CallRail", "CallRail", "5K", "An analytics platform for those who rely on calls and inbound leads."],
 
-  ["Dialpad", "Dialpad, Inc.", "5K", "Connect your business phone system with HubSpot and automate activity."],
+  ["Dialpad", "Dialpad, Inc.", "5K", "Connect your business phone system with Alchemize Technologies and automate activity."],
 
   ["JustCall", "SaaS Labs", "3K", "AI-Powered Communication Suite to turn Conversations into Conversions."],
 
   ["CloudTalk", "CloudTalk.io Inc.", "3K", "Native cloud phone system with AI Voice Agents, SMS automation, and AI Sales Dialer."],
 
-  ["Salesmsg SMS Texting & Calling", "SalesMessage, Inc.", "3K", "Best-in-class SMS, 2-way texting & calling for your HubSpot contacts."],
+  ["Salesmsg SMS Texting & Calling", "SalesMessage, Inc.", "3K", "Best-in-class SMS, 2-way texting & calling for your Alchemize Technologies contacts."],
 
-  ["Kixie PowerCall & SMS", "Kixie", "3K", "Ultra-reliable, easily automated calling & texting for HubSpot."],
+  ["Kixie PowerCall & SMS", "Kixie", "3K", "Ultra-reliable, easily automated calling & texting for Alchemize Technologies."],
 
   ["Nooks", "Nooks", "2K", "The Agent Workspace for intelligent outbound."],
 
   ["Orum", "Orum", "2K", "Boost Sales Activity & Revenue with Orum's AI Conversation Platform."],
 
-  ["Ringover", "Ringover", "2K", "Calls, Video, SMS, WhatsApp and Conversation Analysis in HubSpot."],
+  ["Ringover", "Ringover", "2K", "Calls, Video, SMS, WhatsApp and Conversation Analysis in Alchemize Technologies."],
 
   ["sipgate App", "sipgate GmbH", "1K", "The better phone for your teams."],
 
   ["Tactiq", "Tactiq", "1K", "Access meeting transcripts from Google Meet, Zoom, MS Teams and Webex."],
 
-  ["Allo", "The Mobile-First Company", "900+", "Dial from HubSpot. AI logs every detail."],
+  ["Allo", "The Mobile-First Company", "900+", "Dial from Alchemize Technologies. AI logs every detail."],
 
   ["Zadarma Calling, SMS, AI", "Zadarma", "900+", "Phone & SMS solutions with call tracking and AI voice analytics."],
 
@@ -45,7 +45,7 @@ const appData = [
 
   ["Vonage Integration Suite", "Vonage", "800+", "Flexibility Without the Complexity."],
 
-  ["8x8 for HubSpot", "8x8", "700+", "Combine 8x8 and HubSpot into one platform."],
+  ["8x8 for Alchemize Technologies", "8x8", "700+", "Combine 8x8 and Alchemize Technologies into one platform."],
 
   ["CTM", "CTM", "600+", "Conversation analytics to drive data-backed advertising strategies."],
 
@@ -53,29 +53,29 @@ const appData = [
 
   ["PhoneBurner", "PhoneBurner", "600+", "Easily dial contacts up to 4x faster from any phone."],
 
-  ["Krisp", "Krisp", "600+", "Boost productivity by sending meeting insights to HubSpot."],
+  ["Krisp", "Krisp", "600+", "Boost productivity by sending meeting insights to Alchemize Technologies."],
 
   ["Synthflow AI Phone Calling", "Synthflow AI", "500+", "Automate inbound and outbound phone calling with Enterprise Voice AI Agents."],
 
-  ["Noota", "Noota", "500+", "Sync customer notes directly to HubSpot CRM."],
+  ["Noota", "Noota", "500+", "Sync customer notes directly to Alchemize Technologies CRM."],
 
-  ["PhoneBurner", "HubSpot", "500+", "Sync data between PhoneBurner and HubSpot."],
+  ["PhoneBurner", "Alchemize Technologies", "500+", "Sync data between PhoneBurner and Alchemize Technologies."],
 
   ["CallHippo for Calling and SMS", "CallHippo", "500+", "AI-Powered Communication Platform for Calls, SMS and Support."],
 
-  ["Meetgeek", "AIVISION PRODUCTS", "400+", "Enrich HubSpot deals with video meeting notes and highlights."],
+  ["Meetgeek", "AIVISION PRODUCTS", "400+", "Enrich Alchemize Technologies deals with video meeting notes and highlights."],
 
-  ["Placetel", "Cisco Systems Inc.", "400+", "Die Placetel Telefonie-Integration für HubSpot."],
+  ["Placetel", "Cisco Systems Inc.", "400+", "Die Placetel Telefonie-Integration für Alchemize Technologies."],
 
   ["Salesfinity", "Salesfinity, Inc.", "400+", "AI-Powered Parallel Dialer for B2B Sales Teams."],
 
-  ["Bubble", "Red Cactus B.V.", "400+", "Connect almost every phone system to HubSpot."],
+  ["Bubble", "Red Cactus B.V.", "400+", "Connect almost every phone system to Alchemize Technologies."],
 
   ["Koncert", "Koncert LLC", "400+", "Accelerate Sales Success with AI-Enhanced Dialing."],
 
   ["RingCentral RingCX", "RingCentral", "400+", "Effortless customer experiences, powered by AI."],
 
-  ["Onoff Business", "Onoff Telecom", "400+", "Log all your mobile interactions automatically in HubSpot."],
+  ["Onoff Business", "Onoff Telecom", "400+", "Log all your mobile interactions automatically in Alchemize Technologies."],
 
   ["ConnectAndSell", "ConnectAndSell", "300+", "The End of Dialing."],
 
@@ -91,19 +91,19 @@ const appData = [
 
   ["PhoneMondo", "Scavix Software", "300+", "How to Make Phone Calls More Effectively."],
 
-  ["KrispCall", "KrispCall", "200+", "Calling & SMS Right Inside HubSpot."],
+  ["KrispCall", "KrispCall", "200+", "Calling & SMS Right Inside Alchemize Technologies."],
 
   ["Salestrail", "Liid Oy", "200+", "Tracking and recording SIM and WhatsApp calls."],
 
-  ["Bluedot AI note taker", "Twiso Inc.", "200+", "Sync custom AI-generated meeting notes with HubSpot records."],
+  ["Bluedot AI note taker", "Twiso Inc.", "200+", "Sync custom AI-generated meeting notes with Alchemize Technologies records."],
 
   ["AnswerConnect", "AnswerConnect", "200+", "24/7 live answering service."],
 
   ["Maqsam", "Maqsam", "200+", "Arabic AI Contact Center Software in MENA."],
 
-  ["MiiTel Phone for HubSpot", "RevComm", "200+", "Cloud-based AI voice analysis and business calling."],
+  ["MiiTel Phone for Alchemize Technologies", "RevComm", "200+", "Cloud-based AI voice analysis and business calling."],
 
-  ["Wildix Calling Assistant", "Wildix", "200+", "Make calls via HubSpot."],
+  ["Wildix Calling Assistant", "Wildix", "200+", "Make calls via Alchemize Technologies."],
 
   ["Ooma Office", "Ooma, Inc.", "200+", "Personalize your business communications."],
 
@@ -113,7 +113,7 @@ const appData = [
 
   ["Toky", "Toky Inc.", "200+", "Use your virtual phone system and CRM as one single tool."],
 
-  ["Sendblue", "Sendblue", "200+", "Send and sync iMessages directly in HubSpot."],
+  ["Sendblue", "Sendblue", "200+", "Send and sync iMessages directly in Alchemize Technologies."],
 
   ["FreJun", "FreJun India Private Limited", "100+", "Call automation platform."],
 
@@ -954,7 +954,7 @@ const AppMarketplace = ({ apps = initialApps }) => {
               style={{
                 textAlign: "center",
                 fontSize: "14px",
-                color: "#526779",
+                color: "var(--muted)",
                 marginTop: "20px"
               }}
             >
@@ -1089,7 +1089,7 @@ const AppMarketplace = ({ apps = initialApps }) => {
                 style={{
                   display: "block",
                   marginBottom: "15px",
-                  color: "#007a8c",
+                  color: "var(--primary)",
                   fontWeight: "600"
                 }}
               >
@@ -1249,7 +1249,7 @@ const AppMarketplace = ({ apps = initialApps }) => {
             <Link
               to="/"
               style={{
-                color: "#ffffff",
+                color: "var(--surface)",
                 textDecoration: "none"
               }}
             >

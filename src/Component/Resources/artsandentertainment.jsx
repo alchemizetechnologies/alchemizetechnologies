@@ -13,7 +13,7 @@ const data = {
       "rating": "",
       "features": [
         "Upgraded version available!",
-        "100% committed to HubSpot CMS Hub standards"
+        "100% committed to Alchemize Technologies CMS Hub standards"
       ]
     },
     {
@@ -150,7 +150,7 @@ const data = {
         "Fully Responsive - Looks Good on Mobile Devices",
         "100% Drag & Drop",
         "Powerful Theme Settings",
-        "HubSpot CMS Hub requirements are fully met"
+        "Alchemize Technologies CMS Hub requirements are fully met"
       ]
     },
     {
@@ -185,7 +185,7 @@ const data = {
       "rating": "",
       "features": [
         "Upgraded version available!",
-        "100% committed to HubSpot CMS Hub standards"
+        "100% committed to Alchemize Technologies CMS Hub standards"
       ]
     },
     {

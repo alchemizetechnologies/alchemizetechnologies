@@ -175,7 +175,7 @@ export default function AutoResponseEmails() {
       <p>
         You may also like:{" "}
         <Link to="/manual-lead-scoring">
-          How to Use Manual Lead Scoring in HubSpot
+          How to Use Manual Lead Scoring in Alchemize Technologies
         </Link>
       </p>
     </CustomerBlogLayout>

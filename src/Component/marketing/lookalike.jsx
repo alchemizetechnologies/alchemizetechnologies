@@ -137,7 +137,7 @@ function LookalikeLists() {
         <section className="ca-proof-strip lookalike-proof">
           <div className="ca-container lookalike-proof-content">
             <strong>311,000+</strong>
-            <p>customers in more than 135 countries grow with HubSpot.</p>
+            <p>customers in more than 135 countries grow with Alchemize Technologies.</p>
           </div>
         </section>
 

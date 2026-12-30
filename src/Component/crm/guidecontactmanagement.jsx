@@ -58,7 +58,7 @@ const GuideContactManagement = () => {
 
   const crmProviders = [
     {
-      name: "HubSpot CRM",
+      name: "Alchemize Technologies CRM",
       text: "A CRM that offers centralized contact management and tools for sales, marketing and customer service.",
     },
     {
@@ -83,8 +83,8 @@ const GuideContactManagement = () => {
       icon: "＋",
     },
     {
-      title: "Exploring the Contacts Database in HubSpot",
-      category: "HubSpot Academy",
+      title: "Exploring the Contacts Database in Alchemize Technologies",
+      category: "Alchemize Technologies Academy",
       link: "/contactdatabase",
       icon: "▤",
     },
@@ -131,50 +131,12 @@ const GuideContactManagement = () => {
 
   return (
     <div className={`gcm-page ${highContrast ? "cm-contrast" : ""}`}>
-      <div className="cm-topbar">
-        <select aria-label="Language">
-          <option>English</option>
-          <option>Deutsch</option>
-          <option>Español</option>
-          <option>Français</option>
-        </select>
 
-        <label>
-          <input
-            type="checkbox"
-            checked={highContrast}
-            onChange={(e) => setHighContrast(e.target.checked)}
-          />
-          High Contrast
-        </label>
-
-        <a href="https://app.hubspot.com/login">Log in</a>
-      </div>
-
-      <header className="gcm-header">
-        <Link to="/contactmanagement" className="cm-logo">
-          Hub<span>Spot</span>
-        </Link>
-
-        <nav>
-          <a href="https://blog.hubspot.com/">Blogs</a>
-          <a href="#organizing">Topics</a>
-          <a href="#gathering-data">Insights</a>
-          <Link to="/contactmanagement">Products</Link>
-        </nav>
-
-        <a
-          className="cm-btn"
-          href="/signup"
-        >
-          Get started free
-        </a>
-      </header>
 
       <div className="gcm-search">
         <input
           type="search"
-          placeholder="Search HubSpot's blog"
+          placeholder="Search Alchemize Technologies's blog"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
         />
@@ -661,9 +623,9 @@ const GuideContactManagement = () => {
           </div>
         </div>
 
-        <h2>HubSpot</h2>
+        <h2>Alchemize Technologies</h2>
 
-        <p>Copyright © 2026 HubSpot, Inc.</p>
+        <p>Copyright © 2026 Alchemize Technologies, Inc.</p>
 
         <a href="https://legal.hubspot.com/legal-stuff">Legal Center</a>
         <a href="https://legal.hubspot.com/privacy-policy">Privacy Policy</a>

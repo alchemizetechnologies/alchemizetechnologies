@@ -184,7 +184,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "In fact, data from HubSpot found that leaders who say their customer service team is aligned with their sales team are 75% more likely to say their customer service strategy was effective."
+    "text": "In fact, data from Alchemize Technologies found that leaders who say their customer service team is aligned with their sales team are 75% more likely to say their customer service strategy was effective."
   },
   {
     "kind": "p",
@@ -285,7 +285,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "HubSpot’s knowledge base software is user-friendly, both for customers and employees. In addition to creating a library of help center articles, you can analyze the performance and engagement of your articles. HubSpot’s knowledge base is also AI-powered and will provide article recommendations based on what customers are looking for."
+    "text": "Alchemize Technologies’s knowledge base software is user-friendly, both for customers and employees. In addition to creating a library of help center articles, you can analyze the performance and engagement of your articles. Alchemize Technologies’s knowledge base is also AI-powered and will provide article recommendations based on what customers are looking for."
   },
   {
     "kind": "visual",
@@ -325,7 +325,7 @@ const blocks = [
   },
   {
     "kind": "visual",
-    "text": "A help center article using HubSpot’s knowledge base software"
+    "text": "A help center article using Alchemize Technologies’s knowledge base software"
   },
   {
     "kind": "h3",
@@ -337,7 +337,7 @@ const blocks = [
   },
   {
     "kind": "visual",
-    "text": "A recently updated help center article in HubSpot’s knowledge base"
+    "text": "A recently updated help center article in Alchemize Technologies’s knowledge base"
   },
   {
     "kind": "p",
@@ -357,7 +357,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "HubSpot’s knowledge base software provides insights and customer feedback on which articles they interact with. The data will also let you know how customers rate each article, indicating the topics, writing style, and solutions they found most effective."
+    "text": "Alchemize Technologies’s knowledge base software provides insights and customer feedback on which articles they interact with. The data will also let you know how customers rate each article, indicating the topics, writing style, and solutions they found most effective."
   },
   {
     "kind": "h2",
@@ -390,8 +390,8 @@ export default function CreateManageKnowledgeBase() {
   };
   return <><div className={`kbr-page kbr-guide${contrast ? " kbr-contrast" : ""}`}>
     <a className="kbr-skip" href="#kbr-guide-content">Skip to content</a>
-    <div className="kbr-top"><div className="kbr-shell kbr-nav"><span>English</span><label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label><Link to="/service">Customer Support</Link><Link to="/service">Contact Sales</Link><a href="https://app.hubspot.com/">Log in</a></div></div>
-    <header className="kbr-header"><div className="kbr-shell kbr-nav"><Link className="kbr-brand" to="/">HubSpot</Link><a href="https://www.hubspot.com/company">About</a><Link to="/service">Products</Link><Link to="/service">Solutions</Link><a href="https://www.hubspot.com/pricing">Pricing</a><Link to="/knowledgebasesoftware">Resources</Link><Link to="/demo" className="kbr-button">Start free or get a demo</Link></div></header>
+
+
     <section className="kbr-guide-hero"><div className="kbr-shell"><h1>Creating &amp; Managing a Knowledge Base</h1><p>How to Create, Manage, and Optimize Your Knowledge Base to Improve Customer Success and Happiness</p><button className="kbr-button" type="button" onClick={downloadTemplate}>Download Now: Free Knowledge Base Article Template</button><small>Locally created editable starter template</small></div></section>
     <nav className="kbr-guide-nav" aria-label="Guide sections"><div className="kbr-shell">{toc.map(([id,label]) => <a key={id} href={`#${id}`}>{label}</a>)}</div></nav>
     <div className="kbr-shell kbr-guide-grid"><aside className="kbr-sidebar"><h3>Share this guide</h3><button className="kbr-outline" type="button" onClick={copyLink}>Copy link</button><p role="status">{copied}</p><a href="mailto:?subject=Creating%20a%20Knowledge%20Base">Email</a><h3>Table of Contents</h3>{toc.map(([id,label]) => <a key={id} href={`#${id}`}>{label}</a>)}</aside><article id="kbr-guide-content">
@@ -403,8 +403,8 @@ export default function CreateManageKnowledgeBase() {
         if (b.kind === "visual") return <figure className="kbr-guide-visual" key={i}><div className="kbr-visual-head">Knowledge Base</div><h3>How can we help you?</h3><div className="kbr-visual-search">⌕ Search for articles</div><div className="kbr-three">{["Getting started","Account settings","Troubleshooting"].map(t => <div className="kbr-callout" key={t}>{t}</div>)}</div><figcaption>{b.text} — illustrative preview, not an original screenshot</figcaption></figure>;
         return <p key={i}>{b.text}</p>;
       })}
-      <div className="kbr-instructor"><div className="kbr-avatar" aria-hidden="true">AB</div><div><small>Created By</small><h3>Alex Birkett</h3><p>Growth Marketing Manager @ HubSpot (source attribution)</p></div></div>
-      <div className="kbr-callout"><h3>Get early access to knowledge base software</h3><p>HubSpot is releasing knowledge base software in 2018. Get notified when it's ready for action.</p><p className="kbr-muted">Historical promotional text from the supplied guide; not a current offer.</p><Link to="/knowledgebasesoftware" className="kbr-button">Explore knowledge base software</Link></div>
+      <div className="kbr-instructor"><div className="kbr-avatar" aria-hidden="true">AB</div><div><small>Created By</small><h3>Alex Birkett</h3><p>Growth Marketing Manager @ Alchemize Technologies (source attribution)</p></div></div>
+      <div className="kbr-callout"><h3>Get early access to knowledge base software</h3><p>Alchemize Technologies is releasing knowledge base software in 2018. Get notified when it's ready for action.</p><p className="kbr-muted">Historical promotional text from the supplied guide; not a current offer.</p><Link to="/knowledgebasesoftware" className="kbr-button">Explore knowledge base software</Link></div>
     </article></div>
   </div><MarketingFooter /></>;
 }

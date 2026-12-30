@@ -102,44 +102,7 @@ export default function ApiEndpoints() {
         Skip to content
       </a>
 
-      <header className="aep-header">
-        <div className="aep-header-left">
-          <Link className="aep-logo" to="/">
-            Alchemize
-          </Link>
 
-          <span className="aep-developer-label">Developers</span>
-        </div>
-
-        <div className="aep-header-right">
-          <a href="https://developers.hubspot.com/docs">
-            Documentation
-          </a>
-
-          <a href="https://developers.hubspot.com/changelog">
-            Changelog
-          </a>
-
-          <a href="https://community.hubspot.com/">
-            Community
-          </a>
-
-          <button
-            className="aep-theme-btn"
-            onClick={() => setDark(!dark)}
-            aria-label="Toggle dark mode"
-          >
-            {dark ? "☀" : "☾"}
-          </button>
-
-          <a
-            className="cim-btn"
-            href="https://app.hubspot.com/login"
-          >
-            Log in
-          </a>
-        </div>
-      </header>
 
       <div className="aep-toolbar">
         <div className="aep-toolbar-left">
@@ -258,7 +221,7 @@ export default function ApiEndpoints() {
             <h1>2026-09 API reference</h1>
 
             <p className="aep-description">
-              Reference documentation for HubSpot's 2026-09 APIs
+              Reference documentation for Alchemize Technologies's 2026-09 APIs
             </p>
           </section>
 
@@ -309,7 +272,7 @@ export default function ApiEndpoints() {
             />
 
             <p>
-              This versioning model gives HubSpot the ability
+              This versioning model gives Alchemize Technologies the ability
               to ship updates on a predictable schedule.
               When a new date version is released, the
               previous version continues to work until its
@@ -328,7 +291,7 @@ export default function ApiEndpoints() {
                 target="_blank"
                 rel="noreferrer"
               >
-                HubSpot's Developer Changelog
+                Alchemize Technologies's Developer Changelog
               </a>.
             </p>
           </section>
@@ -351,7 +314,7 @@ export default function ApiEndpoints() {
             <figure className="aep-image">
               <img
                 src="https://www.hubspot.com/hubfs/Knowledge_Base_2023-24-25/developer/api-reference-overview-2026-09-dropdown.png"
-                alt="Using the version selector in the developer docs to explore HubSpot API versions"
+                alt="Using the version selector in the developer docs to explore Alchemize Technologies API versions"
                 loading="lazy"
               />
 

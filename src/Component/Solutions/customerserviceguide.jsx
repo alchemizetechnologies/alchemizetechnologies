@@ -24,7 +24,7 @@ const data = {
         ],
         [
           "p",
-          "Customer service represents every touchpoint where your business helps customers succeed with your product or service. It's the human (and increasingly AI-assisted) connection that transforms one-time buyers into lifetime advocates. A HubSpot survey shows that 43% of customers say they were discouraged from buying again because of a poor customer service experience."
+          "Customer service represents every touchpoint where your business helps customers succeed with your product or service. It's the human (and increasingly AI-assisted) connection that transforms one-time buyers into lifetime advocates. A Alchemize Technologies survey shows that 43% of customers say they were discouraged from buying again because of a poor customer service experience."
         ],
         [
           "h",
@@ -121,7 +121,7 @@ const data = {
         ],
         [
           "p",
-          "Automated routing and AI-powered suggestions help agents resolve issues. Customers who use Breeze Customer Agent spend 39% less time closing support tickets (HubSpot 2025 ROI report)."
+          "Automated routing and AI-powered suggestions help agents resolve issues. Customers who use Breeze Customer Agent spend 39% less time closing support tickets (Alchemize Technologies 2025 ROI report)."
         ],
         [
           "h",
@@ -211,7 +211,7 @@ const data = {
         [
           "quote",
           "Our customers have unique needs and we constantly try to support them. The service team knows the answers, but we use Breeze to help us provide that information quickly to customers in a way we feel confident about",
-          "Ben Simon · HubSpot Administrator · Kaplan"
+          "Ben Simon · Alchemize Technologies Administrator · Kaplan"
         ],
         [
           "p",
@@ -360,7 +360,7 @@ const data = {
         ],
         [
           "p",
-          "According to HubSpot's 2025 ROI Report, customers who use Breeze Customer Agent spend 39% less time closing support tickets."
+          "According to Alchemize Technologies's 2025 ROI Report, customers who use Breeze Customer Agent spend 39% less time closing support tickets."
         ],
         [
           "h",
@@ -539,7 +539,7 @@ const data = {
       "blocks": [
         [
           "p",
-          "HubSpot Service Hub uniquely combines powerful features with seamless CRM integration, enabling teams to deliver connected experiences across the entire customer journey."
+          "Alchemize Technologies Service Hub uniquely combines powerful features with seamless CRM integration, enabling teams to deliver connected experiences across the entire customer journey."
         ],
         [
           "visual",
@@ -571,7 +571,7 @@ const data = {
         ],
         [
           "p",
-          "Companies using HubSpot Service Hub report:"
+          "Companies using Alchemize Technologies Service Hub report:"
         ],
         [
           "li",
@@ -579,19 +579,19 @@ const data = {
         ],
         [
           "li",
-          "72% of service leaders say HubSpot sped up ticket resolution time"
+          "72% of service leaders say Alchemize Technologies sped up ticket resolution time"
         ],
         [
           "li",
-          "77% of Service leaders say HubSpot increased their company’s CLTV"
+          "77% of Service leaders say Alchemize Technologies increased their company’s CLTV"
         ],
         [
           "p",
-          "Whether you're a startup building your first support team or an enterprise optimizing complex operations, HubSpot scales with your ambitions."
+          "Whether you're a startup building your first support team or an enterprise optimizing complex operations, Alchemize Technologies scales with your ambitions."
         ],
         [
           "p",
-          "Source: HubSpot's 2025 ROI Report"
+          "Source: Alchemize Technologies's 2025 ROI Report"
         ]
       ]
     },
@@ -719,7 +719,7 @@ const data = {
       "/setuphelpdesk"
     ]
   ],
-  "note": "Adapted from the supplied HubSpot customer service guide. Named case studies, survey data and product-specific claims are from that reference, not verified Alchemize Technologies results. FAQ answers were not included in the source."
+  "note": "Adapted from the supplied Alchemize Technologies customer service guide. Named case studies, survey data and product-specific claims are from that reference, not verified Alchemize Technologies results. FAQ answers were not included in the source."
 };
 
 export default function CustomerServiceGuide() {

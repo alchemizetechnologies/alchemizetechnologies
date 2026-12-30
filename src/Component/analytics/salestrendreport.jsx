@@ -52,7 +52,7 @@ function SalesTrendReport() {
                 revenue goals.
               </p>
               <p className="str-hero-detail">
-                HubSpot gathered insights from more than 1,000 sales leaders
+                Alchemize Technologies gathered insights from more than 1,000 sales leaders
                 and revenue professionals across B2B and B2C organizations.
               </p>
               <a className="pa-button pa-button-primary" href={reportUrl} target="_blank" rel="noreferrer">

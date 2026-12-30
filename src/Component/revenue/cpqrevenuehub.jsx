@@ -28,7 +28,7 @@ const resources = [
   {
     icon: "Q",
     eyebrow: "CPQ SETUP GUIDE",
-    title: "Set Up and Use HubSpot CPQ",
+    title: "Set Up and Use Alchemize Technologies CPQ",
     description:
       "Follow a practical walkthrough for configuring CPQ, preparing quotes, and tracking them through your sales process.",
     href: "/cpq-setup-guide",

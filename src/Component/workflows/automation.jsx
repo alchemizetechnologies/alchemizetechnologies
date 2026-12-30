@@ -84,15 +84,7 @@ function Automation() {
 
   return (
     <div className={`automation-page${contrast ? " auto-high-contrast" : ""}`}>
-      <header className="auto-header">
-        <div className="auto-top auto-container"><a href="#automation-main">Skip to content</a><span>English</span><label><input type="checkbox" checked={contrast} onChange={(e) => setContrast(e.target.checked)} /> High Contrast</label><a href="#automation-contact">Customer Support</a><a href="#automation-contact">Contact Sales</a><span>Log in</span></div>
-        <nav className="auto-nav auto-container" aria-label="Main navigation">
-          <Link className="auto-logo" to="/">Alchemize Technologies</Link>
-          <div className="auto-nav-links"><Link to="/customerplatform">About</Link><Link to="/data">Products</Link><Link to="/smallbuisness">Solutions</Link><Link to="/data">Pricing</Link><a href="#automation-resources">Resources</a></div>
-          <a className="auto-btn auto-outline" href="/demo">Get a demo</a>
-          <Link className="auto-btn" to="/14daytrial">Start 14-day free trial</Link>
-        </nav>
-      </header>
+      <a href="#automation-main">Skip to content</a>
       <main id="automation-main">
         <div className="auto-container auto-breadcrumb"><Link to="/data">Data Hub</Link><span>›</span><span>Programmable Automation</span></div>
         <section className="auto-hero">

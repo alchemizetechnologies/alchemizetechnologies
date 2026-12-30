@@ -554,7 +554,9 @@ function AppLayout() {
   return (
     <>
       <Navbar />
-      <Outlet />
+      <Suspense fallback={null}>
+        <Outlet />
+      </Suspense>
     </>
   );
 }
@@ -563,22 +565,7 @@ function App() {
   return (
     <BrowserRouter>
 
-      <Suspense
-        fallback={
-          <div
-            style={{
-              minHeight: "100vh",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: "18px",
-              color: "#213343"
-            }}
-          >
-            Loading page...
-          </div>
-        }
-      >
+      <Suspense fallback={null}>
 
         <Routes>
           <Route path="/demo" element={<DemoPage />} />

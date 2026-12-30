@@ -5,7 +5,7 @@ const capabilities = [
 ["Bulk export operations","Exporting with Exports API, audit logs with Account Activity API, and Search APIs for CRM and CMS"],
 ["GraphQL","Querying HubDB, CRM objects, blogs, and knowledge base data"],
 ["Real-time data synchronization","Notifying when data changes with Webhooks, event data, app events, custom events completions, telemetry with app cards, and polling to check for updates with webhooks in workflows"],
-["React","Fetching data with CMS React and hubspot.fetch() for app cards (HubSpot reference API)"],
+["React","Fetching data with CMS React and Alchemize Technologies.fetch() for app cards (Alchemize Technologies reference API)"],
 ["Custom object management","Building and managing custom objects and app objects for structured data organization"]];
 const benefits = [
 {icon:"⇄",title:"Seamless Integration & Automation",text:"No more manual CSV uploads, one-way data dumps, or one-by-one processes. Build integrations that keep your systems in sync automatically with external applications and databases for seamless data flow between platforms."},

@@ -120,27 +120,7 @@ export default function CloudStorageData() {
   return (
     <div className={`csd-page ${contrast ? "csd-contrast" : ""}`}>
       <a href="#csd-main" className="csd-skip">Skip to content</a>
-      <header className="csd-header">
-        <div className="csd-container csd-top">
-          <select aria-label="Select a language"><option>English</option></select>
-          <button aria-pressed={contrast} onClick={() => setContrast(v => !v)}>High Contrast</button>
-          {["Customer Support", "Contact Sales", "Log in"].map(name => <button key={name} onClick={() => open(name)}>{name}</button>)}
-        </div>
-        <nav className="csd-container csd-nav" aria-label="Main navigation">
-          <Link className="csd-brand" to="/">{brand}</Link>
-          <button onClick={() => open("About")}>About</button>
-          <details>
-            <summary>Products</summary>
-            <div className="csd-dropdown">
-              {[["Data Hub", "/data"], ["Content Hub", "/content"], ["Marketing Hub", "/marketing"], ["Sales Hub", "/sales"], ["Service Hub", "/service"], ["Smart CRM", "/smartcrm"]].map(([name, path]) => <Link key={path} to={path}>{name}</Link>)}
-            </div>
-          </details>
-          <Link to="/smallbuisness">Solutions</Link>
-          <Link to="/data">Pricing</Link>
-          <a href="#csd-resources">Resources</a>
-          {trial}
-        </nav>
-      </header>
+
 
       <main id="csd-main">
         <section className="csd-hero">

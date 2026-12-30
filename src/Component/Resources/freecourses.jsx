@@ -49,7 +49,7 @@ const courses = [
     "inbound-sales"
   ],
   [
-    "HubSpot Sales Hub Software",
+    "Alchemize Technologies Sales Hub Software",
     "Certification",
     "2 hours",
     [
@@ -57,7 +57,7 @@ const courses = [
       "Service",
       "Software"
     ],
-    "hubspot-sales-hub-software"
+    "Alchemize Technologies-sales-hub-software"
   ],
   [
     "Social Media Marketing Certification II",
@@ -78,7 +78,7 @@ const courses = [
     "inbound-marketing-optimization"
   ],
   [
-    "Building an Effective Automation Strategy in HubSpot",
+    "Building an Effective Automation Strategy in Alchemize Technologies",
     "Course",
     "35 minutes",
     [
@@ -88,13 +88,13 @@ const courses = [
     "marketing-automation"
   ],
   [
-    "Integrating With HubSpot I: Foundations",
+    "Integrating With Alchemize Technologies I: Foundations",
     "Certification",
     "3 hours",
     [
       "Software"
     ],
-    "integrating-with-hubspot-foundations"
+    "integrating-with-Alchemize Technologies-foundations"
   ],
   [
     "Email Marketing Software",
@@ -138,8 +138,8 @@ const certs = [
     "Connect with buyers through relevant outreach, discovery, and personalized sales conversations."
   ],
   [
-    "hubspot-sales-hub-software",
-    "HubSpot Sales Hub Software",
+    "Alchemize Technologies-sales-hub-software",
+    "Alchemize Technologies Sales Hub Software",
     "Learn to organize prospects, customer activity, deals, and sales reporting in Sales Hub."
   ],
   [
@@ -154,18 +154,18 @@ const certs = [
   ],
   [
     "marketing-automation",
-    "HubSpot Marketing Automation",
+    "Alchemize Technologies Marketing Automation",
     "Learn to connect business processes and CRM data with practical workflow automation."
   ],
   [
-    "integrating-with-hubspot-foundations",
-    "Integrating With HubSpot I: Foundations",
+    "integrating-with-Alchemize Technologies-foundations",
+    "Integrating With Alchemize Technologies I: Foundations",
     "Study CRM integration basics, authentication, API practices, and connected web apps."
   ],
   [
     "email-marketing-software",
     "Email Marketing Software",
-    "Create, organize, personalize, automate, and analyze email campaigns with HubSpot tools."
+    "Create, organize, personalize, automate, and analyze email campaigns with Alchemize Technologies tools."
   ],
   [
     "linkedin-marketing",
@@ -227,7 +227,7 @@ export default function FreeCourses() {
     </div></section>
     <section className="edu-section edu-wrap edu-center">
       <h2>Globally Recognized Certifications</h2>
-      <p>The supplied HubSpot Academy reference describes a community of 200,000+ certified professionals.</p>
+      <p>The supplied Alchemize Technologies Academy reference describes a community of 200,000+ certified professionals.</p>
       <div className="edu-grid edu-grid-five">{certs.map(([path, title, text], i) => {
         const external = path.startsWith("https://");
         const coursePath = `/freecourses/${path}`;
@@ -248,7 +248,7 @@ export default function FreeCourses() {
         <article className="edu-card edu-card-body"><Art label="Get educated" icon="▤"/><h3>Get educated</h3><p>Get up to speed quickly on popular business topics with our free courses.</p><button className="edu-link" onClick={() => view()}>View all training →</button></article>
         <article className="edu-card edu-card-body"><Art label="Win" icon="★" tone={2}/><h3>Earn recognition</h3><p>Grow your career by completing certifications and adding industry-recognized badges to your LinkedIn profile.</p><button className="edu-link" onClick={() => view(true)}>View all certifications →</button></article>
       </div>
-      <p className="edu-muted">Course titles and durations are from the supplied HubSpot Academy reference. Enrollment, certificates and learning content are not connected.</p>
+      <p className="edu-muted">Course titles and durations are from the supplied Alchemize Technologies Academy reference. Enrollment, certificates and learning content are not connected.</p>
     </div></section>
     <Preview item={preview} onClose={() => setPreview(null)}/>
   </EducationPage>;

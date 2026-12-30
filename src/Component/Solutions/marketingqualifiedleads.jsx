@@ -47,7 +47,7 @@ const article = {
     },
     {
       "type": "offer",
-      "text": "Get Started with HubSpot's Lead Management Software for Free"
+      "text": "Get Started with Alchemize Technologies's Lead Management Software for Free"
     },
     {
       "type": "figure",

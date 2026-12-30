@@ -78,8 +78,8 @@ const aiArticles = [
     "AI fact checking"
   ],
   [
-    "Claude AI for marketing: How teams use it with HubSpot",
-    "HubSpot Staff",
+    "Claude AI for marketing: How teams use it with Alchemize Technologies",
+    "Alchemize Technologies Staff",
     "11/16/26",
     "Claude AI marketing"
   ]
@@ -156,7 +156,7 @@ const videos = [
     "How Khan Academy Broke the Education System",
     "5 min watch",
     "1/12/24",
-    "YT_234_hubspot_v1"
+    "YT_234_Alchemize Technologies_v1"
   ],
   [
     "Tips For Elevating Your Next Go-To-Market Strategy (+ Free Templates)",
@@ -171,7 +171,7 @@ const videos = [
 const podcasts = [
   [
     "Marketing Against the Grain",
-    "AI Built A Free Growth Tool For Zapier In Under 2 Hours with Christopher Miller: VP of Growth and AI at HubSpot",
+    "AI Built A Free Growth Tool For Zapier In Under 2 Hours with Christopher Miller: VP of Growth and AI at Alchemize Technologies",
     "28 min listen",
     "10/31/23"
   ],
@@ -519,103 +519,7 @@ export default function TaskMarketingBlog() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="tmb-header">
-        <div className="tmb-wrap tmb-topbar">
-          <select
-            value={language}
-            aria-label="Select a language"
-            onChange={event => {
-              setLanguage(event.target.value);
 
-              if (event.target.value !== "English") {
-                setModal({
-                  title: "Language",
-                  description:
-                    "Translation is not available yet."
-                });
-              }
-            }}
-          >
-            <option>English</option>
-            <option>Deutsch</option>
-            <option>Español</option>
-            <option>Français</option>
-            <option>Português</option>
-            <option>日本語</option>
-          </select>
-
-          <button
-            type="button"
-            aria-pressed={contrast}
-            onClick={() => setContrast(previous => !previous)}
-          >
-            High Contrast
-          </button>
-
-          <button
-            type="button"
-            onClick={() => openDestination("Log in")}
-          >
-            Log in
-          </button>
-        </div>
-
-        <nav className="tmb-wrap tmb-nav">
-          <Link to="/" className="tmb-logo">
-            Alchemize
-          </Link>
-
-          <div className="tmb-menu">
-            {Object.entries(menus).map(([name, items]) => (
-              <div className="tmb-dropdown" key={name}>
-                <button
-                  type="button"
-                  aria-expanded={activeMenu === name}
-                  onClick={() =>
-                    setActiveMenu(previous =>
-                      previous === name ? null : name
-                    )
-                  }
-                >
-                  {name} <span>⌄</span>
-                </button>
-
-                {activeMenu === name && (
-                  <div className="tmb-dropdown-menu">
-                    {items.map(item => (
-                      <button
-                        type="button"
-                        key={item}
-                        onClick={() => openDestination(item)}
-                      >
-                        {item}
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-
-          <div className="tmb-nav-actions">
-            <input
-              type="search"
-              placeholder="Search HubSpot's blog"
-              aria-label="Search blog articles"
-              value={search}
-              onChange={event => setSearch(event.target.value)}
-            />
-
-            <button
-              type="button"
-              className="tmb-btn tmb-primary"
-              onClick={() => window.location.assign("/signup")}
-            >
-              Get started free
-            </button>
-          </div>
-        </nav>
-      </header>
 
       <main id="tmb-main">
 
@@ -634,7 +538,7 @@ export default function TaskMarketingBlog() {
 
               <p>
                 Subscribe to Marketing Against the Grain —
-                HubSpot’s newsletter for top strategies and
+                Alchemize Technologies’s newsletter for top strategies and
                 practical advice from expert marketers.
               </p>
 
@@ -691,7 +595,7 @@ export default function TaskMarketingBlog() {
                 </button>
 
                 <p>
-                  HubSpot CMO Kipp Bodnar breaks down the
+                  Alchemize Technologies CMO Kipp Bodnar breaks down the
                   new Loop playbook.
                 </p>
 
@@ -797,7 +701,7 @@ export default function TaskMarketingBlog() {
           <div className="tmb-wrap">
             <div className="tmb-section-header">
               <h2 className="tmb-section-title">
-                From HubSpot's video library
+                From Alchemize Technologies's video library
               </h2>
 
               <div className="tmb-controls">
@@ -887,7 +791,7 @@ export default function TaskMarketingBlog() {
           <div className="tmb-wrap">
             <div className="tmb-section-header">
               <h2 className="tmb-section-title">
-                From the HubSpot Podcast Network
+                From the Alchemize Technologies Podcast Network
               </h2>
 
               <div className="tmb-controls">
@@ -1016,7 +920,7 @@ export default function TaskMarketingBlog() {
         <section className="tmb-section tmb-soft">
           <div className="tmb-wrap">
             <h2 className="tmb-section-title tmb-center">
-              Visit the HubSpot blogs
+              Visit the Alchemize Technologies blogs
             </h2>
 
             <div className="tmb-grid tmb-grid-3">
@@ -1041,7 +945,7 @@ export default function TaskMarketingBlog() {
         <section className="tmb-newsletter">
           <div className="tmb-wrap">
             <div className="tmb-newsletter-heading">
-              <h2>Subscribe to HubSpot's Newsletters</h2>
+              <h2>Subscribe to Alchemize Technologies's Newsletters</h2>
 
               <p>
                 Get the best in industry news, delivered to
@@ -1100,7 +1004,7 @@ export default function TaskMarketingBlog() {
                 </div>
 
                 <p className="tmb-privacy">
-                  We're committed to your privacy. HubSpot uses
+                  We're committed to your privacy. Alchemize Technologies uses
                   the information you provide to us to contact
                   you about our relevant content, products,
                   and services. You may unsubscribe from these

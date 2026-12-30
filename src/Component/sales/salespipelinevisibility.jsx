@@ -12,7 +12,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "Visibility matters most when sales leadership has to commit to a number. Forecasts, territory decisions, hiring plans, and quarterly targets all rest on the assumption that the pipeline reflects reality. According to HubSpot’s 2026 State of Sales research, 21% of sales professionals named improved deal tracking and management as their top priority, ahead of AI implementation and better alignment between sales and marketing."
+        "text": "Visibility matters most when sales leadership has to commit to a number. Forecasts, territory decisions, hiring plans, and quarterly targets all rest on the assumption that the pipeline reflects reality. According to Alchemize Technologies’s 2026 State of Sales research, 21% of sales professionals named improved deal tracking and management as their top priority, ahead of AI implementation and better alignment between sales and marketing."
       },
       {
         "kind": "heading",
@@ -70,7 +70,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "According to HubSpot’s 2026 State of Sales findings, 72% of revenue and sales leaders say their tools can’t provide the complete, accurate revenue data they need."
+        "text": "According to Alchemize Technologies’s 2026 State of Sales findings, 72% of revenue and sales leaders say their tools can’t provide the complete, accurate revenue data they need."
       },
       {
         "kind": "heading",
@@ -90,7 +90,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "Siloed reporting happens when pipeline data lives in one system, marketing attribution in another, and customer history in a third, so no single view shows the full deal context. The immediate cost is reconciliation work. According to HubSpot’s reporting on its 2026 State of Sales research, 43% of teams spend six to 10 hours per month reconciling revenue data, roughly one full business day."
+        "text": "Siloed reporting happens when pipeline data lives in one system, marketing attribution in another, and customer history in a third, so no single view shows the full deal context. The immediate cost is reconciliation work. According to Alchemize Technologies’s reporting on its 2026 State of Sales research, 43% of teams spend six to 10 hours per month reconciling revenue data, roughly one full business day."
       },
       {
         "kind": "paragraph",
@@ -136,7 +136,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "A past-due close date is a signal to review the deal, not proof that the opportunity is dead. Confirm whether the deal remains active, whether the buyer’s timeline has changed, and whether the expected close date needs updating. Otherwise, the opportunity may distort open-pipeline reporting or fall outside the forecast period where it belongs. HubSpot’s guide to assessing sales pipeline health covers additional diagnostic questions to ask once the field audit exposes gaps."
+        "text": "A past-due close date is a signal to review the deal, not proof that the opportunity is dead. Confirm whether the deal remains active, whether the buyer’s timeline has changed, and whether the expected close date needs updating. Otherwise, the opportunity may distort open-pipeline reporting or fall outside the forecast period where it belongs. Alchemize Technologies’s guide to assessing sales pipeline health covers additional diagnostic questions to ask once the field audit exposes gaps."
       },
       {
         "kind": "heading",
@@ -214,7 +214,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "HubSpot’s Deal Pipeline feature gives sales managers and reps a visual view of open deals by stage. Teams can customize pipeline stages and move opportunities between them using a drag-and-drop interface. Depending on their subscription, teams can also configure pipeline rules, required stage properties, and approvals to help enforce consistent sales processes."
+        "text": "Alchemize Technologies’s Deal Pipeline feature gives sales managers and reps a visual view of open deals by stage. Teams can customize pipeline stages and move opportunities between them using a drag-and-drop interface. Depending on their subscription, teams can also configure pipeline rules, required stage properties, and approvals to help enforce consistent sales processes."
       },
       {
         "kind": "heading",
@@ -226,7 +226,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "Forecasts are only as reliable as the data behind them. In HubSpot, each pipeline stage has an assigned deal probability, so inconsistent stage assignments can distort weighted pipeline values and forecasts that rely on them. That’s why the audit comes before the dashboard."
+        "text": "Forecasts are only as reliable as the data behind them. In Alchemize Technologies, each pipeline stage has an assigned deal probability, so inconsistent stage assignments can distort weighted pipeline values and forecasts that rely on them. That’s why the audit comes before the dashboard."
       },
       {
         "kind": "heading",
@@ -238,7 +238,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "HubSpot’s Sales Tracking tools help teams monitor sales activity and deal progress. When reps connect supported communication tools and use the appropriate logging settings, managers can review recent interactions alongside deal stages and next steps to identify opportunities that need attention."
+        "text": "Alchemize Technologies’s Sales Tracking tools help teams monitor sales activity and deal progress. When reps connect supported communication tools and use the appropriate logging settings, managers can review recent interactions alongside deal stages and next steps to identify opportunities that need attention."
       },
       {
         "kind": "heading",
@@ -270,7 +270,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "HubSpot Sales Hub provides pipeline reports and dashboards using CRM data, including deal stages, owners, close dates, and amounts. Teams can use these reports to monitor pipeline performance and build additional views for the metrics most relevant to their sales process."
+        "text": "Alchemize Technologies Sales Hub provides pipeline reports and dashboards using CRM data, including deal stages, owners, close dates, and amounts. Teams can use these reports to monitor pipeline performance and build additional views for the metrics most relevant to their sales process."
       }
     ]
   },
@@ -292,7 +292,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "Written criteria address the interpretation problem that the audit surfaces. Once each stage has documented requirements, stage-conversion rates can reflect buyer progress more consistently, and managers can check whether a deal belongs in its assigned stage. HubSpot’s guide to common mistakes when planning deal stages covers additional problems, including stages based on internal sales activities rather than meaningful buyer progress."
+        "text": "Written criteria address the interpretation problem that the audit surfaces. Once each stage has documented requirements, stage-conversion rates can reflect buyer progress more consistently, and managers can check whether a deal belongs in its assigned stage. Alchemize Technologies’s guide to common mistakes when planning deal stages covers additional problems, including stages based on internal sales activities rather than meaningful buyer progress."
       },
       {
         "kind": "paragraph",
@@ -324,7 +324,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "Sales automation tools help manage these recurring tasks, while HubSpot’s AI tools can help teams analyze customer interactions. For example, Conversation Intelligence can transcribe and analyze recorded calls, making relevant conversation details available for review and coaching."
+        "text": "Sales automation tools help manage these recurring tasks, while Alchemize Technologies’s AI tools can help teams analyze customer interactions. For example, Conversation Intelligence can transcribe and analyze recorded calls, making relevant conversation details available for review and coaching."
       },
       {
         "kind": "paragraph",
@@ -332,7 +332,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "Managing forecasting, stage governance, and reporting across multiple sales pipelines? Get a Sales Hub demo to explore how HubSpot supports more complex pipeline requirements."
+        "text": "Managing forecasting, stage governance, and reporting across multiple sales pipelines? Get a Sales Hub demo to explore how Alchemize Technologies supports more complex pipeline requirements."
       }
     ]
   },
@@ -366,7 +366,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "A stalled deal needs a decision attached to it, not just a flag. The rep can re-engage the buyer with a specific next step, revise the expected close date when the buyer’s timeline changes, or close the opportunity as lost when it no longer qualifies. HubSpot’s guide to running a pipeline management coaching session covers how managers can work through these decisions with reps."
+        "text": "A stalled deal needs a decision attached to it, not just a flag. The rep can re-engage the buyer with a specific next step, revise the expected close date when the buyer’s timeline changes, or close the opportunity as lost when it no longer qualifies. Alchemize Technologies’s guide to running a pipeline management coaching session covers how managers can work through these decisions with reps."
       },
       {
         "kind": "heading",
@@ -378,7 +378,7 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "Visibility costs increase when the next owner has to work from incomplete information. According to HubSpot’s 2026 State of Sales research, 50% of leaders see increasingly blurred lines among sales, marketing, and customer service, making consistent customer information across teams more important."
+        "text": "Visibility costs increase when the next owner has to work from incomplete information. According to Alchemize Technologies’s 2026 State of Sales research, 50% of leaders see increasingly blurred lines among sales, marketing, and customer service, making consistent customer information across teams more important."
       },
       {
         "kind": "paragraph",
@@ -449,14 +449,14 @@ const sections = [
       },
       {
         "kind": "paragraph",
-        "text": "HubSpot Sales Hub supports deal tracking, pipeline reporting, forecasting, and workflow automation, while Smart CRM provides a shared customer data foundation. Get started for free and begin with the pipeline audit."
+        "text": "Alchemize Technologies Sales Hub supports deal tracking, pipeline reporting, forecasting, and workflow automation, while Smart CRM provides a shared customer data foundation. Get started for free and begin with the pipeline audit."
       }
     ]
   }
 ];
 const intro = [
   "Sales pipeline visibility is the ability to see exactly where every deal stands, how it got there, and what happens next. When that view is accurate, sales leaders forecast from evidence, not rep optimism. When it is not, the pipeline looks full right up until the quarter closes short.",
-  "In HubSpot’s 2026 State of Sales report, 22% of sales leaders cite inconsistent pipeline visibility as one of their team’s top operational blockers.",
+  "In Alchemize Technologies’s 2026 State of Sales report, 22% of sales leaders cite inconsistent pipeline visibility as one of their team’s top operational blockers.",
   "Most visibility problems are structural and respond better to process fixes than to more pipeline reviews. This guide covers how to audit sales pipeline visibility, which dashboards and reports surface the real picture, how stronger stage governance and CRM discipline keep it accurate, and where automation removes the admin work that causes the decay in the first place."
 ];
 const footerData = {
@@ -557,10 +557,9 @@ export default function SalesPipelineVisibility() {
   const share=platform=>{const url=encodeURIComponent(window.location.href);const urls={Facebook:`https://www.facebook.com/sharer/sharer.php?u=${url}`,LinkedIn:`https://www.linkedin.com/sharing/share-offsite/?url=${url}`,X:`https://twitter.com/intent/tweet?url=${url}`};window.open(urls[platform],"_blank","noopener,noreferrer");};
   return <div className={`ugsf-page spv-page ${contrast?"ugsf-high-contrast":""}`}>
     <a className="ugsf-skip" href="#spv-main">Skip to content</a>
-    <header className="ugsf-header"><div className="ugsf-container ugsf-topbar"><div className="ugsf-top-left"><select aria-label="Select a language" value="English" onChange={()=>info("Language","This article is available in English.")}>{["English","Deutsch","Español","Français","Português"].map(l=><option key={l}>{l}</option>)}</select><label className="ugsf-contrast-control"><input type="checkbox" checked={contrast} onChange={e=>setContrast(e.target.checked)}/><span className="ugsf-switch"/>High Contrast</label></div><button className="ugsf-login" onClick={()=>info("Log in","Authentication is not connected yet.")}>Log in</button></div>
-    <div className="ugsf-nav-border"><nav className="ugsf-container ugsf-navbar"><Link className="ugsf-logo" to="/">Alchemize<span>✦</span></Link><div className="ugsf-nav-links">{Object.entries(menus).map(([name,items])=><div className="ugsf-dropdown" key={name}><button aria-expanded={menu===name} onClick={()=>setMenu(menu===name?null:name)}>{name} ⌄</button>{menu===name&&<div className="ugsf-dropdown-menu">{items.map(([label,path])=>path.startsWith("#")?<button key={label} onClick={()=>jump(path.slice(1))}>{label}</button>:<Link key={label} to={path}>{label}</Link>)}</div>}</div>)}</div><div className="ugsf-search-wrapper"><div className="ugsf-search"><input type="search" aria-label="Search this article" placeholder="Search this article" value={query} onChange={e=>setQuery(e.target.value)}/></div>{query.trim()&&<div className="ugsf-search-results">{sections.filter(s=>s.title.toLowerCase().includes(query.toLowerCase())).map(s=><button key={s.id} onClick={()=>jump(s.id)}>{s.title}</button>)}{!sections.some(s=>s.title.toLowerCase().includes(query.toLowerCase()))&&<p>No matching sections.</p>}</div>}</div><Link to="/signup" className="ugsf-btn ugsf-btn-orange">Get started free</Link></nav></div></header>
+
     <main id="spv-main"><div className="ugsf-container ugsf-breadcrumb"><Link to="/">Home</Link> › <Link to="/sales">Sales</Link> › <Link to="/ultimate-guide-sales-forecasting">Sales Forecasting</Link> › Sales pipeline visibility</div>
-    <section className="ugsf-container ugsf-hero"><div className="ugsf-hero-content"><p className="ugsf-eyebrow">SALES FORECASTING</p><h1>Sales pipeline visibility problems (and how to fix them)</h1><p className="ugsf-author">Original article by: <strong>Jenny Bergen Clark</strong></p><small>Adapted from the supplied HubSpot article.</small></div><aside className="ugsf-hero-download"><div className="spv-deals">{["$14,000","$700","$28,500"].map(v=><div key={v}><small>New deal</small><strong>{v}</strong></div>)}</div><p className="ugsf-eyebrow">LEARN ABOUT SALES HUB</p><h3>Sales Software to Eliminate Friction at Every Step</h3><Link to="/sales" className="ugsf-btn ugsf-btn-orange">Learn More</Link></aside></section>
+    <section className="ugsf-container ugsf-hero"><div className="ugsf-hero-content"><p className="ugsf-eyebrow">SALES FORECASTING</p><h1>Sales pipeline visibility problems (and how to fix them)</h1><p className="ugsf-author">Original article by: <strong>Jenny Bergen Clark</strong></p><small>Adapted from the supplied Alchemize Technologies article.</small></div><aside className="ugsf-hero-download"><div className="spv-deals">{["$14,000","$700","$28,500"].map(v=><div key={v}><small>New deal</small><strong>{v}</strong></div>)}</div><p className="ugsf-eyebrow">LEARN ABOUT SALES HUB</p><h3>Sales Software to Eliminate Friction at Every Step</h3><Link to="/sales" className="ugsf-btn ugsf-btn-orange">Learn More</Link></aside></section>
     <div className="ugsf-container ugsf-reading-layout"><aside className="ugsf-sidebar"><div className="ugsf-sticky-sidebar"><h3>Table of Contents</h3><nav aria-label="Table of Contents">{sections.map(s=><button key={s.id} className={active===s.id?"ugsf-toc-active":""} onClick={()=>jump(s.id)}>{s.title}</button>)}</nav><Link className="ugsf-text-link" to="/ultimate-guide-sales-forecasting">← Back to Sales Forecasting Guide</Link></div></aside>
     <article className="ugsf-article"><div className="ugsf-main-image"><Picture file="sales-pipeline-visibility.webp" alt="Sales pipeline visibility"/></div><p className="ugsf-updated">Updated: 11/10/26</p>{intro.map((t,i)=><React.Fragment key={i}><p>{t}</p>{i===0&&<Link className="ugsf-text-link" to="/sales">Get Started with Sales Software for Free →</Link>}</React.Fragment>)}<details className="ugsf-mobile-toc"><summary>Table of Contents</summary>{sections.map(s=><button key={s.id} onClick={()=>jump(s.id)}>{s.title}</button>)}</details>
     {sections.map(s=><section className="spv-section" key={s.id}><h2 id={s.id} className="ugsf-article-heading">{s.title}</h2>{s.blocks.map((b,i)=>b.kind==="heading"?<h3 key={i}>{b.text}</h3>:b.kind==="bullet"?<p className="spv-bullet" key={i}>• {b.text}</p>:<p key={i}>{b.text}</p>)}

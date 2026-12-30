@@ -42,19 +42,19 @@ const productIcons = [
 
 function BrandName({ b }) {
   if (b.c === "b-ebay")
-    return <><span style={{color:"#e53238"}}>e</span><span style={{color:"#0064d2"}}>b</span><span style={{color:"#f5af02"}}>a</span><span style={{color:"#86b817"}}>y</span></>;
+    return <><span style={{color:"#142B65"}}>e</span><span style={{color:"#2458E6"}}>b</span><span style={{color:"#DCE6F5"}}>a</span><span style={{color:"#142B65"}}>y</span></>;
   if (b.c === "b-el") return <><span className="bars">||</span>ElevenLabs</>;
   return b.n;
 }
 
 function Icon({ d }) {
   return (
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4800" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>
   );
 }
 
 const Check = () => (
-  <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#ff4800" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5L13.5 4.5" /></svg>
+  <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="var(--primary)" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5L13.5 4.5" /></svg>
 );
 const Arrow = () => (
   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" /></svg>
@@ -262,7 +262,7 @@ function ShowCard({ s }) {
 }
 
 const Spark = ({ size = 22 }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="#e8356d" aria-hidden="true"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z" /></svg>
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="#142B65" aria-hidden="true"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z" /></svg>
 );
 
 function AgentMock({ id }) {
@@ -273,7 +273,7 @@ function AgentMock({ id }) {
           <span className="av"><Spark /></span>
           <div><b>HubBot</b><p>Hello! I’m HubBot, an AI customer agent. How can I help you today?</p></div>
         </div>
-        <svg className="cursor" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l16 7-7 2-2 7z" fill="#4a4a4a" stroke="#fff" strokeWidth="1.2" strokeLinejoin="round" /></svg>
+        <svg className="cursor" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l16 7-7 2-2 7z" fill="#142B65" stroke="var(--surface)" strokeWidth="1.2" strokeLinejoin="round" /></svg>
         <div className="who">
           <span className="photo">JD</span>
           <div><b>Jane Doe</b><div className="field" /></div>
@@ -485,7 +485,7 @@ export default function App() {
             <div className="prod-intro">
               <div className="ai-badge">
                 <span className="tag">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#ff4800" aria-hidden="true"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--primary)" aria-hidden="true"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z" /></svg>
                   Powered by AI
                 </span>
                 <i className="dash" />
@@ -516,7 +516,7 @@ export default function App() {
           <div className="wrap">
             <div className="ag-top">
               <span className="ag-icon">
-                <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#ff4800" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M12 3l9 9-9 9-9-9z" /><circle cx="15.5" cy="7.5" r="1.4" fill="#ff4800" stroke="none" /></svg>
+                <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M12 3l9 9-9 9-9-9z" /><circle cx="15.5" cy="7.5" r="1.4" fill="var(--primary)" stroke="none" /></svg>
               </span>
               <i className="dash" />
               <a className="ag-btn" href="#">Explore Agent Hub</a>
@@ -670,7 +670,7 @@ export default function App() {
           </div>
         )}
         <button className="chat-btn" aria-label="Open chat" onClick={() => setChatOpen((c) => !c)}>
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinejoin="round"><path d="M4 5h16v11H11l-5 4v-4H4z" /><path d="M8 10h8" strokeLinecap="round" /></svg>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--surface)" strokeWidth="1.8" strokeLinejoin="round"><path d="M4 5h16v11H11l-5 4v-4H4z" /><path d="M8 10h8" strokeLinecap="round" /></svg>
         </button>
       </div>
     </>

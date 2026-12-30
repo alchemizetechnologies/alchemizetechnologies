@@ -13,7 +13,7 @@ const features = [
   ["Integrate with the tools you know and love.", "Connect supported Gmail or Outlook accounts to log emails within your contact database. Attach Google Drive and Dropbox files to contact records for easy access during calls."]
 ];
 const resources = [
-  ["How to Create Contacts", "Learn how to create new contacts and enrich their records.", "Learn how to create contacts in HubSpot", "/createcontacts"],
+  ["How to Create Contacts", "Learn how to create new contacts and enrich their records.", "Learn how to create contacts in Alchemize Technologies", "/createcontacts"],
   ["Explore the Contacts Database", "Learn how to use your contacts database to manage relationships and grow your business.", "Start the lesson", "/contactdatabase"],
   ["Guide to Contact Management", "Learn more about managing your contact database with this in-depth guide.", "Read the blog post", "/guidecontactmanagement"]
 ];
@@ -27,13 +27,13 @@ const popular = [
 ];
 const faqs = [
   ["What is contact management software?", "Contact management software organizes customer and prospect records, communication history, and activities in a central database."],
-  ["What makes HubSpot contact management popular?", "The reference product connects contact records, sales activities, and customer history in a shared CRM."],
+  ["What makes Alchemize Technologies contact management popular?", "The reference product connects contact records, sales activities, and customer history in a shared CRM."],
   ["How much time does it take to implement contact management?", "Implementation depends on the amount of existing data, integrations, and team requirements."],
-  ["How much do HubSpot’s contact management tools cost?", "The reference includes free contact management and paid CRM plans. Limits and pricing vary by plan."],
-  ["Where can I download HubSpot’s free contact management app?", "HubSpot provides browser-based CRM access and mobile apps for supported devices."],
-  ["Does HubSpot contact management work with existing tools and data sources?", "Supported integrations connect email, file storage, and other business applications."],
-  ["Can HubSpot handle contact management for growing businesses?", "The reference describes free and paid contact limits and upgrade options for growing teams."],
-  ["How does HubSpot contact management improve data quality?", "Centralized records and supported automatic enrichment reduce duplicate manual entry and help keep information up to date."]
+  ["How much do Alchemize Technologies’s contact management tools cost?", "The reference includes free contact management and paid CRM plans. Limits and pricing vary by plan."],
+  ["Where can I download Alchemize Technologies’s free contact management app?", "Alchemize Technologies provides browser-based CRM access and mobile apps for supported devices."],
+  ["Does Alchemize Technologies contact management work with existing tools and data sources?", "Supported integrations connect email, file storage, and other business applications."],
+  ["Can Alchemize Technologies handle contact management for growing businesses?", "The reference describes free and paid contact limits and upgrade options for growing teams."],
+  ["How does Alchemize Technologies contact management improve data quality?", "Centralized records and supported automatic enrichment reduce duplicate manual entry and help keep information up to date."]
 ];
 const assistants = [
   ["ChatGPT", "https://chatgpt.com/"], ["Perplexity", "https://www.perplexity.ai/"], ["Claude", "https://claude.ai/"], ["Gemini", "https://gemini.google.com/"], ["Grok", "https://grok.com/"]
@@ -57,12 +57,12 @@ export default function ContactManagement() {
   const free = <button className="ctm-btn" type="button" onClick={() => unavailable("Get free CRM")}>Get free CRM</button>;
   return <div className={`ctm-page ${contrast ? "ctm-contrast" : ""}`}>
     <a className="ctm-skip" href="#ctm-main">Skip to content</a>
-    <header className="ctm-header"><div className="ctm-wrap ctm-top"><span>English</span><button type="button" aria-pressed={contrast} onClick={() => setContrast(v => !v)}>High Contrast</button><button type="button" onClick={() => unavailable("Customer Support")}>Customer Support</button><button type="button" onClick={() => unavailable("Contact Sales")}>Contact Sales</button><button type="button" onClick={() => unavailable("Log in")}>Log in</button></div><nav className="ctm-wrap ctm-nav"><Link className="ctm-logo" to="/">Alchemize</Link><Link to="/service">Service Hub</Link><Link to="/fullyintegratedsmartcrm">Smart CRM</Link><a href="#ctm-resources">Resources</a>{free}</nav></header>
+
     <main id="ctm-main">
-      <nav className="ctm-wrap ctm-breadcrumb" aria-label="Breadcrumb"><Link to="/fullyintegratedsmartcrm">HubSpot CRM</Link><span>›</span><span>Contact Management Software</span></nav>
+      <nav className="ctm-wrap ctm-breadcrumb" aria-label="Breadcrumb"><Link to="/fullyintegratedsmartcrm">Alchemize Technologies CRM</Link><span>›</span><span>Contact Management Software</span></nav>
       <section className="ctm-hero"><div className="ctm-wrap ctm-grid"><div><p className="ctm-eyebrow">Contact Management Software</p><h1>Contact Management Software Free</h1><p>Create contact records, log sales activities, and view previous interactions using contact management tools to build relationships.</p>{free}</div><Blank className="ctm-hero-image"/></div></section>
       <section className="ctm-wrap ctm-benefits">{benefits.map(text => <div key={text}><span aria-hidden="true">✓</span><p>{text}</p></div>)}</section>
-      <section className="ctm-section ctm-soft"><div className="ctm-wrap ctm-grid"><div><Blank className="ctm-image"/><button className="ctm-text-btn" onClick={() => preview("Contact record")} type="button">Click to enlarge ↗</button></div><div><h2>Build relationships at scale with a contact management system.</h2><p>Customers and prospects are the lifeblood of your business. But organizing all of their information can be challenging.</p><p>With HubSpot Smart CRM’s contact management tools, you can create, organize, and grow relationships with customers and leads. The supplied reference describes up to 1,000 free contact and company records (or up to 15 million with a paid subscription), activity logging, and automatic record updates.</p></div></div></section>
+      <section className="ctm-section ctm-soft"><div className="ctm-wrap ctm-grid"><div><Blank className="ctm-image"/><button className="ctm-text-btn" onClick={() => preview("Contact record")} type="button">Click to enlarge ↗</button></div><div><h2>Build relationships at scale with a contact management system.</h2><p>Customers and prospects are the lifeblood of your business. But organizing all of their information can be challenging.</p><p>With Alchemize Technologies Smart CRM’s contact management tools, you can create, organize, and grow relationships with customers and leads. The supplied reference describes up to 1,000 free contact and company records (or up to 15 million with a paid subscription), activity logging, and automatic record updates.</p></div></div></section>
       <section className="ctm-wrap ctm-ai"><h3>Let AI summarize this page in seconds. Choose your favorite AI assistant below:</h3><div>{assistants.map(([name,url]) => <a key={name} href={url} target="_blank" rel="noopener noreferrer">{name}</a>)}</div><small>Opens the assistant; paste the page content to request a summary.</small></section>
       {features.map(([title, text], i) => <section className={`ctm-section ${i%2 ? "ctm-soft" : ""}`} key={title}><div className={`ctm-wrap ctm-grid ${i%2 ? "ctm-reverse" : ""}`}><div><h2>{title}</h2><p>{text}</p></div><div><Blank className="ctm-image"/><button type="button" className="ctm-text-btn" onClick={() => preview(title)}>Click to enlarge ↗</button></div></div></section>)}
       <section className="ctm-section ctm-dark ctm-center"><div className="ctm-wrap"><h2>Have questions? Give us a call and we'll walk you through it.</h2><p>Reference contact: <a href="tel:+18884827768">+1 888 482 7768</a></p></div></section>

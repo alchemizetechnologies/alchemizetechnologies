@@ -113,18 +113,6 @@ function DataAgent() {
   return (
     <>
       <main className="data-agent-page">
-        <header className="pa-main-nav da-main-nav">
-          <Link className="pa-logo" to="/" aria-label="Alchemize Technologies home">
-            Alchemize Technologies
-          </Link>
-          <nav aria-label="Main navigation">
-            <a href="#overview">Products</a>
-            <a href="#capabilities">Solutions</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#resources">Resources</a>
-          </nav>
-          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
-        </header>
 
         <div className="da-breadcrumb">
           <div className="pa-container">

@@ -4,7 +4,7 @@ import MarketingFooter from "./shared/MarketingFooter.jsx";
 import "./customersupport.css";
 
 const helpGuides = [
-  ["New to HubSpot?", "Find introductory guides to help you get oriented and set up.", "/onboarding", "↗"],
+  ["New to Alchemize Technologies?", "Find introductory guides to help you get oriented and set up.", "/onboarding", "↗"],
   ["Community", "Ask questions, learn from peers, and browse community solutions.", "#support-options", "◎"],
   ["Knowledge Base", "Browse how-to articles and product guidance.", "/knowledgebasearticles", "▤"],
   ["Academy", "Explore video training and certification courses.", "/freecourses", "▶"],
@@ -86,7 +86,7 @@ export default function CustomerSupport() {
             <label htmlFor="cs-country">Select your country</label>
             <select id="cs-country" value={country} onChange={event => setCountry(event.target.value)}>{countries.map(item => <option key={item}>{item}</option>)}</select>
           </div>
-          {country === "United States" ? <div className="cs-phone-card"><h3>United States</h3><p>Standard support</p><a href="tel:18884827768">1-888-HUBSPOT ext. 3</a><small>Toll free in country</small><hr/><p>Premium Support dedicated line</p><a href="tel:18884827768">1-888-482-7768 ext. 4</a><small>Toll free in country</small></div> : <div className="cs-phone-card"><h3>{country}</h3><p>Local phone availability can vary by plan and location.</p><Link to="/login">Sign in to view account support options <span aria-hidden="true">→</span></Link></div>}
+          {country === "United States" ? <div className="cs-phone-card"><h3>United States</h3><p>Standard support</p><a href="tel:18884827768">1-888-Alchemize Technologies ext. 3</a><small>Toll free in country</small><hr/><p>Premium Support dedicated line</p><a href="tel:18884827768">1-888-482-7768 ext. 4</a><small>Toll free in country</small></div> : <div className="cs-phone-card"><h3>{country}</h3><p>Local phone availability can vary by plan and location.</p><Link to="/login">Sign in to view account support options <span aria-hidden="true">→</span></Link></div>}
         </div>
       </section>
 

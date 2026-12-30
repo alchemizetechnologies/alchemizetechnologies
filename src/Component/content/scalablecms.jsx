@@ -114,19 +114,7 @@ export default function ScalableCMS() {
   return (
     <div className={`scm-page ${contrast ? "scm-contrast" : ""}`}>
       <a className="scm-skip" href="#scm-main">Skip to content</a>
-      <header className="scm-header">
-        <div className="scm-top scm-container">
-          <span>English</span>
-          <button type="button" aria-pressed={contrast} onClick={() => setContrast(v => !v)}>High Contrast</button>
-          <PageLink>Customer Support</PageLink><PageLink>Contact Sales</PageLink><PageLink>Log in</PageLink>
-        </div>
-        <nav className="scm-nav scm-container" aria-label="Main navigation">
-          <Link className="scm-brand" to="/">Alchemize Technologies</Link>
-          <PageLink>About</PageLink><Link to="/customerplatform">Products</Link>
-          <Link to="/smallbuisness">Solutions</Link><Link to="/content">Pricing</Link><PageLink>Resources</PageLink>
-          {buttons}
-        </nav>
-      </header>
+
       <main id="scm-main">
         <section className="scm-hero">
           <div className="scm-container">

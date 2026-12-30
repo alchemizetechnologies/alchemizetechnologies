@@ -15,7 +15,7 @@ const data = {
         "Upgraded version available!",
         "Detailed documentation",
         "Free premium support",
-        "100% committed to HubSpot Content Hub standards"
+        "100% committed to Alchemize Technologies Content Hub standards"
       ]
     },
     {
@@ -121,7 +121,7 @@ const data = {
       "features": [
         "Detailed documentation",
         "Fast & free premium support",
-        "100% committed to HubSpot Content Hub standards"
+        "100% committed to Alchemize Technologies Content Hub standards"
       ]
     },
     {
@@ -144,7 +144,7 @@ const data = {
       "rating": "",
       "features": [
         "Upgraded version available!",
-        "100% committed to HubSpot CMS Hub standards"
+        "100% committed to Alchemize Technologies CMS Hub standards"
       ]
     },
     {
@@ -166,7 +166,7 @@ const data = {
       "rating": "",
       "features": [
         "Upgraded version available!",
-        "100% committed to HubSpot CMS Hub standards"
+        "100% committed to Alchemize Technologies CMS Hub standards"
       ]
     },
     {
@@ -227,7 +227,7 @@ const data = {
       "installs": "100+",
       "rating": "",
       "features": [
-        "100% committed to HubSpot CMS Hub standards",
+        "100% committed to Alchemize Technologies CMS Hub standards",
         "Fully Responsive Theme - Looks Good on Mobile Devices",
         "Super Awesome Sidebar"
       ]

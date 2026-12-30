@@ -325,66 +325,9 @@ function CpqSoftware() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="cpqs-header">
-        <div className="cpqs-container cpqs-topbar">
-          <a href="#cpqs-main">
+      <a href="#cpqs-main">
             Skip to content
           </a>
-
-          <label>
-            <select
-              aria-label="Select a language"
-              defaultValue="English"
-            >
-              <option>English</option>
-            </select>
-          </label>
-
-          <label>
-            <input
-              type="checkbox"
-              checked={contrast}
-              onChange={(e) =>
-                setContrast(e.target.checked)
-              }
-            />
-
-            High Contrast
-          </label>
-
-          <a href="#cpqs-contact">
-            Customer Support
-          </a>
-
-          <a href="#cpqs-contact">
-            Contact Sales
-          </a>
-
-          <span>Log in</span>
-        </div>
-
-        <nav
-          className="cpqs-container cpqs-nav"
-          aria-label="Main navigation"
-        >
-          <Link className="cpqs-logo" to="/">
-            Alchemize Technologies
-          </Link>
-
-          <div className="cpqs-navlinks">
-            <Link to="/customerplatform">About</Link>
-            <Link to="/revenue">Products</Link>
-            <Link to="/smallbuisness">Solutions</Link>
-            <Link to="/revenue">Pricing</Link>
-
-            <a href="#cpqs-resources">
-              Resources
-            </a>
-          </div>
-
-          <CTAButtons />
-        </nav>
-      </header>
 
       <main id="cpqs-main">
 

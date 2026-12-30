@@ -77,7 +77,7 @@ export default function PartnerDirectoryLayout({ data }) {
           <p className="pdl-kicker">Alchemize Technologies Marketplace</p>
           <h1>{data.service}</h1>
           <p className="pdl-source-note">
-            Reference directory preview. Names, descriptions, tiers and ratings are from the supplied HubSpot directory snapshot; they are not verified Alchemize Technologies partnerships or ratings.
+            Reference directory preview. Names, descriptions, tiers and ratings are from the supplied Alchemize Technologies directory snapshot; they are not verified Alchemize Technologies partnerships or ratings.
           </p>
           {data.sourceNote && <p className="pdl-source-note">{data.sourceNote}</p>}
           <div className="pdl-layout">

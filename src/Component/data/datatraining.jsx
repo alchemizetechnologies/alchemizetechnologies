@@ -152,7 +152,7 @@ export default function DataTraining() {
           <div className="dtr-demo">
 
             <p>
-              See how HubSpot can help you achieve
+              See how Alchemize Technologies can help you achieve
               your growth goals.
             </p>
 

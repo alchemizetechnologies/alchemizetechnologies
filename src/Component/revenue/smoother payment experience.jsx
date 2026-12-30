@@ -18,7 +18,7 @@ function SmootherPaymentExperience() {
         <header className="dl-article-header">
           <div className="pa-container">
             <p className="pa-eyebrow">CUSTOMER STORY · REVENUE HUB</p>
-            <h1>Instrumental Group created a seamless, scalable billing process with HubSpot payments</h1>
+            <h1>Instrumental Group created a seamless, scalable billing process with Alchemize Technologies payments</h1>
             <p className="dl-article-deck">
               See how the international agency simplified subscription billing
               and ad-hoc quotes, collected payments sooner, and made more time
@@ -42,7 +42,7 @@ function SmootherPaymentExperience() {
 
             <p className="dl-article-lead">
               Instrumental Group is a certified international agency that helps
-              businesses scale with HubSpot implementations, integrations, and
+              businesses scale with Alchemize Technologies implementations, integrations, and
               specialized apps. As its service model expanded to include more
               customized projects and subscription products, billing became
               increasingly manual and difficult to scale.
@@ -55,7 +55,7 @@ function SmootherPaymentExperience() {
                 With head offices in Colorado and Mexico, Instrumental Group
                 delivers inbound marketing, technical implementation, and
                 integration services across the Americas. Its business grew
-                from strategic HubSpot implementations into customized,
+                from strategic Alchemize Technologies implementations into customized,
                 ad-hoc projects and apps that fit into clients’ broader CRM
                 strategies.
               </p>
@@ -66,7 +66,7 @@ function SmootherPaymentExperience() {
                 that some work was being completed without charge.
               </p>
               <blockquote className="smoother-payment-story-quote">
-                “We did not have a good way to collect fees for our built-for-HubSpot apps. And the process of quoting for ad-hoc projects took much longer than it should have.”
+                “We did not have a good way to collect fees for our built-for-Alchemize Technologies apps. And the process of quoting for ad-hoc projects took much longer than it should have.”
                 <cite>Amanda Althaus, Chief Technology Officer</cite>
               </blockquote>
             </section>
@@ -77,7 +77,7 @@ function SmootherPaymentExperience() {
               <p>
                 Instrumental Group relied on a Shopify add-on to manage recurring
                 subscriptions for its apps. The process felt cumbersome and
-                wasn’t well integrated with HubSpot. Subscription activity and
+                wasn’t well integrated with Alchemize Technologies. Subscription activity and
                 customer data were disconnected, making it harder to see when
                 someone signed up and slowing account activation.
               </p>
@@ -103,20 +103,20 @@ function SmootherPaymentExperience() {
               </p>
             </section>
 
-            <section id="refining-with-hubspot-payments">
+            <section id="refining-with-Alchemize Technologies-payments">
               <p className="pa-eyebrow">THE SOLUTION</p>
-              <h2>Refining the process with HubSpot payments</h2>
+              <h2>Refining the process with Alchemize Technologies payments</h2>
               <p>
-                When Instrumental Group learned about HubSpot payments, the
+                When Instrumental Group learned about Alchemize Technologies payments, the
                 team saw an opportunity to connect billing with the CRM it
                 already used. The agency joined the alpha release, building on
                 its existing work with Marketing Hub, Sales Hub, CMS Hub, and
                 Operations Hub.
               </p>
               <p>
-                Amanda described the native connection with HubSpot CRM as a
+                Amanda described the native connection with Alchemize Technologies CRM as a
                 natural fit. The agency also wanted firsthand experience with
-                evolving HubSpot technology so it could better support clients.
+                evolving Alchemize Technologies technology so it could better support clients.
               </p>
             </section>
 
@@ -124,9 +124,9 @@ function SmootherPaymentExperience() {
               <p className="pa-eyebrow">PAYMENT LINKS AND QUOTES</p>
               <h2>Effortless billing for diverse offerings</h2>
               <p>
-                With HubSpot payments, the administrative team could collect
+                With Alchemize Technologies payments, the administrative team could collect
                 payment for transactional services more quickly. Instrumental
-                Group combined HubSpot Quotes and payment links to turn more
+                Group combined Alchemize Technologies Quotes and payment links to turn more
                 than 200 one-off quotes a year into a repeatable process.
               </p>
               <p>
@@ -168,7 +168,7 @@ function SmootherPaymentExperience() {
               <h2>Evolving the business strategy</h2>
               <p>
                 The team is continuing to refine how it defines the scope of
-                support blocks. Instrumental Group plans to use HubSpot Quotes
+                support blocks. Instrumental Group plans to use Alchemize Technologies Quotes
                 to formalize addendums, helping clients approve work and
                 helping project managers set clear expectations.
               </p>
@@ -178,7 +178,7 @@ function SmootherPaymentExperience() {
               <p className="pa-eyebrow">CONNECTED CUSTOMER DATA</p>
               <h2>Seamlessly connected marketing</h2>
               <p>
-                With payment and subscription activity connected to HubSpot,
+                With payment and subscription activity connected to Alchemize Technologies,
                 Instrumental Group can use customer information to support
                 relevant follow-up. The team sends nurture emails to users of
                 its paid app and uses workflows for post-purchase NPS surveys
@@ -208,7 +208,7 @@ function SmootherPaymentExperience() {
                 SaaS subscriptions through the process.
               </p>
               <blockquote className="smoother-payment-story-quote">
-                “With everything right in HubSpot, you’ve got a single pane of glass. That visibility into what that customer has done is just amazing from a reporting standpoint and for understanding how people are engaging with your company.”
+                “With everything right in Alchemize Technologies, you’ve got a single pane of glass. That visibility into what that customer has done is just amazing from a reporting standpoint and for understanding how people are engaging with your company.”
                 <cite>Amanda Althaus, Chief Technology Officer, Instrumental Group</cite>
               </blockquote>
               <p>

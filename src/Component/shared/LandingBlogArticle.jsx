@@ -48,11 +48,7 @@ export default function LandingBlogArticle({ article }) {
   async function copyLink(){try{await navigator.clipboard.writeText(window.location.href);setCopied("Link copied");}catch{setCopied("Copy the address from your browser.");}}
   return <div className={`lpa-page lpb-page${contrast ? " lpa-contrast" : ""}`}>
     <a className="lpa-skip" href="#lpa-main">Skip to content</a>
-    <header className="lpa-header">
-      <div className="lpa-shell lpa-top"><div className="lpa-language"><button type="button" aria-expanded={language} onClick={()=>setLanguage(v=>!v)}>◎ English : Select a language ▾</button>{language&&<span>English ✓</span>}</div><label><input type="checkbox" checked={contrast} onChange={e=>setContrast(e.target.checked)}/> High Contrast</label><Link to="/">Log in</Link></div>
-      <nav className="lpa-shell lpa-nav" aria-label="Blog navigation"><Link to="/" className="lpa-brand">Alchemize Technologies</Link><Link to="/marketing">Blogs</Link><a href="#lpa-topics">Topics</a><a href="#lpa-toc">Insights</a><Link to="/content">Products</Link><form onSubmit={e=>{e.preventDefault();setSearched(true);}}><input type="search" aria-label="Search Alchemize Technologies blog" placeholder="Search Alchemize Technologies' blog" value={query} onChange={e=>{setQuery(e.target.value);setSearched(false);}}/><button type="submit" aria-label="Search">⌕</button></form><Link className="lpa-button" to="/signup">Get started free</Link></nav>
-      {searched&&<div className="lpa-shell lpa-results" role="region" aria-label="Local search results">{searchResults.length?searchResults.map(([title,path])=>path.startsWith("#")?<a key={path} href={path} onClick={()=>setSearched(false)}>{title}</a>:<Link key={path} to={path}>{title}</Link>):<p>No matching local articles.</p>}</div>}
-    </header>
+
     <main id="lpa-main" className="lpa-shell">
       <div className="lpa-crumb"><Link to="/">Home</Link><span>›</span><Link to="/marketing">Marketing</Link><span>›</span><span>{article.title}</span></div>
       <div className="lpa-title"><h1>{article.title}</h1><p>Written by: <strong>{article.author}</strong></p><small>Reference article supplied for this website demo; original author retained. Branding adapted. Product claims and research are not verified for Alchemize Technologies.</small></div>

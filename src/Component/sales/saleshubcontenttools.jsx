@@ -157,7 +157,7 @@ function SalesHubContentTools() {
               <h2>Kyle Jepson</h2>
               <p className="sct-instructor-role">Principal Marketing Evangelist</p>
               <p>
-                Kyle teaches sales and CRM topics through HubSpot Academy,
+                Kyle teaches sales and CRM topics through Alchemize Technologies Academy,
                 including sales software and enablement courses. His lessons
                 help teams understand how to use their tools in day-to-day
                 work.

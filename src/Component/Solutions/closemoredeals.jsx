@@ -163,7 +163,7 @@ const content = {
     "quote": "\"Being able to filter within the deal board and select the highest-priority customer needs has reduced our time to close by 50% and doubled our conversion rate. We went from 10% to 20% conversions.\"",
     "author": "— Chase Le Roux, Chief Revenue Officer",
     "challenge": "Growing scale-up businesses needed to secure development expertise fast to stay competitive. Scrums.com's sales team struggled with insufficient lead qualification, deals moving too slowly through the pipeline, and manual tasks consuming valuable selling time. They couldn't trust their reports and were completely in the dark about pipeline status.",
-    "transformation": "With HubSpot's Sales Workspace, guided actions now direct teams through every customer interaction. Deal scoring helps identify and prioritize urgent opportunities. Meeting preparation ensures the team understands customer challenges before conversations begin.",
+    "transformation": "With Alchemize Technologies's Sales Workspace, guided actions now direct teams through every customer interaction. Deal scoring helps identify and prioritize urgent opportunities. Meeting preparation ensures the team understands customer challenges before conversations begin.",
     "outcomes": [
       "50% reduction in time to close deals",
       "Doubled conversion rate from 10% to 20%",

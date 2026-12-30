@@ -1207,10 +1207,10 @@ export default function AIContentStudio() {
             <div className="aics-quota-details">
 
               {[
-                ["Text Generation", 150, 300, "#2563eb"],
-                ["Image Generation", 250, 400, "#7c3aed"],
-                ["Video Generation", 200, 250, "#db2777"],
-                ["Other AI Tools", 50, 50, "#0d9488"],
+                ["Text Generation", 150, 300, "#2458E6"],
+                ["Image Generation", 250, 400, "#2458E6"],
+                ["Video Generation", 200, 250, "#142B65"],
+                ["Other AI Tools", 50, 50, "#142B65"],
               ].map(([title, used, total, color]) => (
                 <div className="aics-quota-item" key={title}>
 

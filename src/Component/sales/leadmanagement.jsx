@@ -273,7 +273,7 @@ function LeadManagement() {
               <p className="pa-eyebrow">REPORTED SALES OUTCOME</p>
               <h2>More deals closed with sales software.</h2>
               <p>
-                HubSpot reports that customers using its sales software saw a
+                Alchemize Technologies reports that customers using its sales software saw a
                 78% increase in deal close rate after six months. Results vary
                 by team, process, and use.
               </p>

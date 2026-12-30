@@ -84,28 +84,7 @@ export default function McpConnectors() {
 
   return (
     <div className="mcp-kb-page">
-      <header className="mcp-kb-header">
-        <div className="mcp-kb-container mcp-kb-topbar">
-          <a href="#mcp-kb-main">Skip to content</a>
-          <label><span className="mcp-kb-sr">Select a language</span><select defaultValue="English"><option>English</option></select></label>
-          <form className="mcp-kb-header-search" onSubmit={showMatch}>
-            <input type="search" aria-label="Search the Knowledge Base (this article)" placeholder="Search the Knowledge Base" value={query} onChange={e => setQuery(e.target.value)} />
-          </form>
-          <Link to="/revenue">Go to my account</Link>
-          <Link className="mcp-kb-btn mcp-kb-outline" to="/demo">Get a demo</Link>
-          <Link className="mcp-kb-btn" to="/signup">Get started free</Link>
-        </div>
-        <div className="mcp-kb-container mcp-kb-brandbar">
-          <Link to="/knowledgebasebeta" className="mcp-kb-brand">Alchemize Technologies <span>Knowledge Base</span></Link>
-          <nav aria-label="Knowledge Base navigation">
-            <Link to="/service">Help Center</Link>
-            <Link to="/knowledgebasebeta">Documentation</Link>
-            <Link to="/knowledgebasetutorials">Training</Link>
-            <Link to="/knowledgebasearticles">Community</Link>
-            <Link to="/billingmodel">Blogs</Link>
-          </nav>
-        </div>
-      </header>
+      <a href="#mcp-kb-main">Skip to content</a>
 
       <main className="mcp-kb-container" id="mcp-kb-main">
         <div className="mcp-kb-breadcrumb">

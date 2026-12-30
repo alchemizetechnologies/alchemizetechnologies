@@ -9,7 +9,7 @@ const sections = [
     title: "How data sync works",
     content: [
       "When you turn on a sync, data sync creates an internal index of all records in an object. It then uses that index to compare and monitor record changes to see how their state (syncing, failing, or excluded) should change as the record properties are updated.",
-      "The internal data sync index continually compares its database (either HubSpot or the connected app) and can recover any dropped or errored API call or endpoint.",
+      "The internal data sync index continually compares its database (either Alchemize Technologies or the connected app) and can recover any dropped or errored API call or endpoint.",
       "When a record is updated, the sync engine examines the entire record against the copy it has and updates its copy to match the real record. This allows it to recover any missed or failed updates.",
       "Data sync might take some time to index all records when initiated, but will ensure a smoother and healthier sync experience.",
       "Data sync uses normalization for matching in supported data sync apps when records are matched on non-unique name fields (for example, company or product names). Capitalization, special characters, and punctuation are ignored when those name values are compared."
@@ -18,7 +18,7 @@ const sections = [
       {
         title: "Sync principles",
         content: [
-          "A data sync will always be between two apps, one being HubSpot. Every sync has two main phases, independent of the object syncing:"
+          "A data sync will always be between two apps, one being Alchemize Technologies. Every sync has two main phases, independent of the object syncing:"
         ],
         bullets: [
           "The initial sync: starts when a sync is activated or saved. All existing records in both apps are passed through the sync engine to index and, if applicable, sync them.",
@@ -31,22 +31,22 @@ const sections = [
           "For a two-way sync, the initial sync consists of:"
         ],
         steps: [
-          "Index HubSpot: the HubSpot records are scanned, and the ID of the record and its matching identifiers are stored. By default, this is the email for contacts, and name or domain for companies.",
-          "Index the other app, and sync: the records from the other app are scanned and synced. Matching identifiers are compared against the HubSpot index. Matching records are passed through the sync engine together.",
-          "Sync HubSpot: the HubSpot records are scanned again to check if they need to be synced. This results in the syncing of existing records in HubSpot that are not in the other app."
+          "Index Alchemize Technologies: the Alchemize Technologies records are scanned, and the ID of the record and its matching identifiers are stored. By default, this is the email for contacts, and name or domain for companies.",
+          "Index the other app, and sync: the records from the other app are scanned and synced. Matching identifiers are compared against the Alchemize Technologies index. Matching records are passed through the sync engine together.",
+          "Sync Alchemize Technologies: the Alchemize Technologies records are scanned again to check if they need to be synced. This results in the syncing of existing records in Alchemize Technologies that are not in the other app."
         ],
         note: [
           "The first record returned by the app's API will be syncable; the next matching record will be considered a duplicate.",
           "Initial syncs for large databases may take some time. Syncs with millions of records may take several days to complete.",
           "Saving the sync will restart the initial sync.",
-          "HubSpot will send an email when the initial sync completes."
+          "Alchemize Technologies will send an email when the initial sync completes."
         ]
       },
       {
         title: "Incremental sync",
         content: [
-          "The incremental sync constantly scans for updates in HubSpot and the other app based on the sync direction.",
-          "HubSpot checks if there are changes every five minutes. The other app, or its API, uses webhooks to alert of any changes."
+          "The incremental sync constantly scans for updates in Alchemize Technologies and the other app based on the sync direction.",
+          "Alchemize Technologies checks if there are changes every five minutes. The other app, or its API, uses webhooks to alert of any changes."
         ]
       }
     ]
@@ -55,7 +55,7 @@ const sections = [
     id: "connect-an-app",
     title: "Connect an app",
     note: [
-      "Permissions required: You must be a Super Admin or have App Marketplace permissions to connect an app in HubSpot. Depending on the app, additional permissions may be required."
+      "Permissions required: You must be a Super Admin or have App Marketplace permissions to connect an app in Alchemize Technologies. Depending on the app, additional permissions may be required."
     ],
     content: [
       "You can search for and connect to an app in two ways: from the App Marketplace or the imports page."
@@ -64,18 +64,18 @@ const sections = [
       {
         title: "Connect an app from the App Marketplace",
         steps: [
-          "In your HubSpot account, click the Marketplace icon in the top navigation bar, then select HubSpot Marketplace.",
+          "In your Alchemize Technologies account, click the Marketplace icon in the top navigation bar, then select Alchemize Technologies Marketplace.",
           "In the search bar, search for and click the app name.",
           "Click Install.",
           "In the dialog box, click Next, then log in to your app account.",
-          "Review the requested access permissions, then click Allow. You'll be redirected back to the app page in your HubSpot settings."
+          "Review the requested access permissions, then click Allow. You'll be redirected back to the app page in your Alchemize Technologies settings."
         ]
       },
       {
         title: "Connect an app from the imports page",
         steps: [
           "Click Import in the top right of any object home page, or access your import settings.",
-          "In your HubSpot account, click the settings icon in the top navigation bar.",
+          "In your Alchemize Technologies account, click the settings icon in the top navigation bar.",
           "In the left sidebar menu, navigate to Import & Export.",
           "Click Go to import.",
           "Click Connect an app.",
@@ -88,14 +88,14 @@ const sections = [
       {
         title: "Connect another account",
         content: [
-          "It's possible to connect more than one instance of the same third-party app to HubSpot. For example, if you're managing two Microsoft Dynamics accounts, you can connect and sync data from both accounts with one HubSpot account."
+          "It's possible to connect more than one instance of the same third-party app to Alchemize Technologies. For example, if you're managing two Microsoft Dynamics accounts, you can connect and sync data from both accounts with one Alchemize Technologies account."
         ],
         steps: [
           "Navigate to Settings > Integrations > Connected Apps.",
           "Click the name of the app.",
           "In the top right, click Account actions > Manage accounts.",
           "In the right panel, click Connect another account.",
-          "Proceed with the steps to connect the app to HubSpot."
+          "Proceed with the steps to connect the app to Alchemize Technologies."
         ]
       },
       {
@@ -107,9 +107,9 @@ const sections = [
           "Navigate to Settings > Integrations > Connected Apps.",
           "Click the app.",
           "Click Set up your sync.",
-          "On the Select the data you want to sync page, select the object to sync in the app and the corresponding HubSpot object.",
-          "If you're connecting a spreadsheet app such as Airtable, Smartsheet, Kintone, Monday.com, or Notion, review the recommended HubSpot object mapping.",
-          "Review and confirm any recommended object changes, or manually select a different HubSpot object.",
+          "On the Select the data you want to sync page, select the object to sync in the app and the corresponding Alchemize Technologies object.",
+          "If you're connecting a spreadsheet app such as Airtable, Smartsheet, Kintone, Monday.com, or Notion, review the recommended Alchemize Technologies object mapping.",
+          "Review and confirm any recommended object changes, or manually select a different Alchemize Technologies object.",
           "Click the arrows dropdown menu and select whether the sync is bi-directional or one-way."
         ],
         image: "Data sync setup — Recommended objects"
@@ -117,29 +117,29 @@ const sections = [
       {
         title: "Configure your sync direction",
         content: [
-          "On the Configure page, choose the sync direction and map the third-party app’s fields to HubSpot properties.",
+          "On the Configure page, choose the sync direction and map the third-party app’s fields to Alchemize Technologies properties.",
           "In the Sync direction section, there are three options:"
         ],
         bullets: [
           "Data syncs between apps: all new and updated object information will be synced between the two apps. Properties will be merged for records that already exist in both systems.",
-          "Data syncs only to HubSpot: data will sync only from your third-party app to HubSpot.",
-          "Data syncs only to your third-party app: data will sync only from HubSpot to your third-party app."
+          "Data syncs only to Alchemize Technologies: data will sync only from your third-party app to Alchemize Technologies.",
+          "Data syncs only to your third-party app: data will sync only from Alchemize Technologies to your third-party app."
         ],
         image: "Select data sync direction"
       },
       {
         title: "Configure event sync",
         content: [
-          "If the third-party app you're connecting supports event sync, you'll have the ability to sync supported events, like email opens and clicks, from the third-party app to HubSpot."
+          "If the third-party app you're connecting supports event sync, you'll have the ability to sync supported events, like email opens and clicks, from the third-party app to Alchemize Technologies."
         ],
         bullets: [
-          "Event sync is one-way, from the third-party app to HubSpot.",
+          "Event sync is one-way, from the third-party app to Alchemize Technologies.",
           "Event sync only syncs events associated with contact records.",
-          "If a contact record fails to sync, any associated event can still sync to HubSpot.",
-          "Events will only sync if they are associated with contacts that are already in HubSpot."
+          "If a contact record fails to sync, any associated event can still sync to Alchemize Technologies.",
+          "Events will only sync if they are associated with contacts that are already in Alchemize Technologies."
         ],
         after: [
-          "To turn on event sync, select the checkbox One way sync [your third-party app] event to HubSpot.",
+          "To turn on event sync, select the checkbox One way sync [your third-party app] event to Alchemize Technologies.",
           "In the Data conflict resolution section, select the default app that'll overwrite the other when there are data discrepancies.",
           "If there’s no field value in the default app, no data will be changed in the third-party app. This setting doesn't overrule the selected sync direction."
         ],
@@ -148,12 +148,12 @@ const sections = [
       {
         title: "Review your field mappings",
         content: [
-          "Review and update how fields are mapped between HubSpot and your other app. Required fields will show in the field mappings table with an asterisk (*)."
+          "Review and update how fields are mapped between Alchemize Technologies and your other app. Required fields will show in the field mappings table with an asterisk (*)."
         ],
         steps: [
           "In the Mapped fields section, review how fields are currently mapped.",
           "To generate suggested mappings for your fields, click Generate mappings.",
-          "HubSpot analyzes the names and field types in both systems to suggest matches, including custom properties.",
+          "Alchemize Technologies analyzes the names and field types in both systems to suggest matches, including custom properties.",
           "Review the suggested mappings, then accept all or clear any mappings you don’t want to use.",
           "To turn off a mapping, click to turn the toggle off."
         ],
@@ -167,7 +167,7 @@ const sections = [
         title: "Set up a custom field mapping",
         steps: [
           "Click Add a mapping.",
-          "Use the dropdown menus to select the third-party app and the HubSpot property you want to map.",
+          "Use the dropdown menus to select the third-party app and the Alchemize Technologies property you want to map.",
           "Click Update.",
           "To turn off custom mappings, click to toggle the switch off."
         ],
@@ -176,51 +176,51 @@ const sections = [
       {
         title: "Set up your sync rules",
         content: [
-          "On the Limit page, configure how you want to sync records from HubSpot to your third-party app, and vice versa.",
-          "If you're configuring a deal sync, you'll be prompted to map your deal pipelines and stages between HubSpot and your third-party app. Only deals in the mapped deal stages will sync."
+          "On the Limit page, configure how you want to sync records from Alchemize Technologies to your third-party app, and vice versa.",
+          "If you're configuring a deal sync, you'll be prompted to map your deal pipelines and stages between Alchemize Technologies and your third-party app. Only deals in the mapped deal stages will sync."
         ],
         steps: [
-          "In the Map your deal pipelines and stages section, choose the HubSpot deal pipeline you want to sync.",
-          "Click Auto-map to automatically map HubSpot deal stages with your third-party app’s deal stages.",
+          "In the Map your deal pipelines and stages section, choose the Alchemize Technologies deal pipeline you want to sync.",
+          "Click Auto-map to automatically map Alchemize Technologies deal stages with your third-party app’s deal stages.",
           "To map an additional pipeline, click Map another pipeline."
         ],
         image: "Deal pipeline and stage mappings",
         note: [
-          "If you’re unable to view deal stages from your other app in HubSpot, the connected user account may not have the correct permissions.",
-          "If your sales process doesn't rely on deal or opportunity stages, you may not be able to sync deal data using HubSpot data sync."
+          "If you’re unable to view deal stages from your other app in Alchemize Technologies, the connected user account may not have the correct permissions.",
+          "If your sales process doesn't rely on deal or opportunity stages, you may not be able to sync deal data using Alchemize Technologies data sync."
         ]
       },
       {
         title: "Configure product sync",
         content: [
-          "If you're configuring a product sync and your third-party app has multiple product libraries, you must specify which product type items will be assigned to when they sync to HubSpot, and vice versa."
+          "If you're configuring a product sync and your third-party app has multiple product libraries, you must specify which product type items will be assigned to when they sync to Alchemize Technologies, and vice versa."
         ],
         steps: [
-          "On the Limit page, click the Product type dropdown menu and select which product types will sync from HubSpot to your third-party app.",
+          "On the Limit page, click the Product type dropdown menu and select which product types will sync from Alchemize Technologies to your third-party app.",
           "Click Next.",
-          "On the Organize page, select the product type the third-party app's products will be assigned to when they first sync to HubSpot."
+          "On the Organize page, select the product type the third-party app's products will be assigned to when they first sync to Alchemize Technologies."
         ]
       },
       {
         title: "Configure contact and lead sync",
         content: [
-          "If you're syncing data between HubSpot and a third-party app that has both contact and lead syncing available, you can specify which leads and contacts should sync based on their lifecycle stage."
+          "If you're syncing data between Alchemize Technologies and a third-party app that has both contact and lead syncing available, you can specify which leads and contacts should sync based on their lifecycle stage."
         ],
         steps: [
-          "If syncing leads, on the Limit page, click Edit in the Contacts syncing from HubSpot section.",
+          "If syncing leads, on the Limit page, click Edit in the Contacts syncing from Alchemize Technologies section.",
           "Select which lifecycle stages contacts must be in to sync to the third-party app as leads.",
           "If syncing contacts, select which lifecycle stages should sync as contacts.",
           "To sync contacts without an email address, clear the Only sync contacts with an email address checkbox in the Duplicate reduction section."
         ],
         note: [
           "If you're setting up both a contact and lead sync for the same app, lifecycle stages selected for one sync will not be available for the other.",
-          "When an app has both a company name and company domain field, HubSpot can match records with the same company name but a different domain, and vice versa."
+          "When an app has both a company name and company domain field, Alchemize Technologies can match records with the same company name but a different domain, and vice versa."
         ]
       },
       {
         title: "Configure record filters",
         content: [
-          "In the Filters section, choose criteria to limit which records will sync from HubSpot to your third-party app, and vice versa."
+          "In the Filters section, choose criteria to limit which records will sync from Alchemize Technologies to your third-party app, and vice versa."
         ],
         steps: [
           "Click Edit.",
@@ -231,16 +231,16 @@ const sections = [
         ],
         image: "Describe your filter",
         note: [
-          "The Filters section only limits which records initially sync between HubSpot and the third-party app. Once records sync, they will continue to sync based on the property mapping set up."
+          "The Filters section only limits which records initially sync between Alchemize Technologies and the third-party app. Once records sync, they will continue to sync based on the property mapping set up."
         ]
       },
       {
         title: "Associate records",
         content: [
-          "HubSpot attempts to maintain the same associations between records, such as companies associated with contacts or deals associated with companies, when syncing with the original app you connected, whenever possible."
+          "Alchemize Technologies attempts to maintain the same associations between records, such as companies associated with contacts or deals associated with companies, when syncing with the original app you connected, whenever possible."
         ],
         note: [
-          "In most cases, data sync can only automatically associate invoices to contacts. Invoices must be manually associated to company records in HubSpot."
+          "In most cases, data sync can only automatically associate invoices to contacts. Invoices must be manually associated to company records in Alchemize Technologies."
         ]
       },
       {
@@ -256,7 +256,7 @@ const sections = [
     id: "resync-deleted-records",
     title: "Resync deleted records",
     content: [
-      "If you've deleted records in either HubSpot or your third-party app, you can resync deleted records to recreate them in either app."
+      "If you've deleted records in either Alchemize Technologies or your third-party app, you can resync deleted records to recreate them in either app."
     ],
     steps: [
       "Navigate to Settings > Integrations > Connected Apps.",
@@ -264,7 +264,7 @@ const sections = [
       "Navigate to the CRM syncs tab.",
       "On the Object view tab, in the Failing column, click the number of records that are failing to sync.",
       "In the right panel, click Actions.",
-      "Select either Resync deleted records in HubSpot or Resync deleted records in the third-party app.",
+      "Select either Resync deleted records in Alchemize Technologies or Resync deleted records in the third-party app.",
       "Click Resync all."
     ],
     children: [
@@ -284,7 +284,7 @@ const sections = [
     id: "turn-off-data-sync",
     title: "Turn off data sync",
     content: [
-      "You can turn off data sync to prevent records from the app from syncing from HubSpot, and vice versa."
+      "You can turn off data sync to prevent records from the app from syncing from Alchemize Technologies, and vice versa."
     ],
     steps: [
       "Navigate to Settings > Integrations > Connected Apps.",
@@ -301,7 +301,7 @@ const sections = [
     id: "review-sync-health",
     title: "Review your sync health",
     content: [
-      "After connecting an app, view an overview of the records syncing between HubSpot and your third-party app."
+      "After connecting an app, view an overview of the records syncing between Alchemize Technologies and your third-party app."
     ],
     steps: [
       "Navigate to Settings > Integrations > Connected Apps.",
@@ -311,7 +311,7 @@ const sections = [
       "Records being processed as part of an initial sync will have spinning circles next to them.",
       "A record will have a status of In queue if another sync is in process.",
       "Hover your mouse over each object's sync status to find out more details about its sync progress.",
-      "In the In sync column, click the number of records to review all records syncing between HubSpot and the app.",
+      "In the In sync column, click the number of records to review all records syncing between Alchemize Technologies and the app.",
       "In the Failing column, click the number of records to view all records failing to sync.",
       "In the Sync Activity column, click the right arrow next to an error to view more information.",
       "Click Troubleshoot to open Breeze Assistant and receive troubleshooting guidance.",
@@ -506,104 +506,7 @@ export default function WhatDataSync() {
 
       {/* ================= HEADER ================= */}
 
-      <header className="wds-header">
 
-        <div className="wds-wrap wds-topbar">
-
-          <select
-            value={language}
-            aria-label="Select a language"
-            onChange={event => {
-              setLanguage(event.target.value);
-
-              if (event.target.value !== "English") {
-                setModal("Translation is not available yet.");
-              }
-            }}
-          >
-            <option>English</option>
-            <option>Deutsch</option>
-            <option>Español</option>
-            <option>Français</option>
-            <option>Português</option>
-            <option>日本語</option>
-          </select>
-
-          <form
-            className="wds-header-search"
-            onSubmit={searchKnowledgeBase}
-          >
-            <input
-              type="search"
-              placeholder="Search the Knowledge Base"
-              aria-label="Search the Knowledge Base"
-              value={knowledgeSearch}
-              onChange={event =>
-                setKnowledgeSearch(event.target.value)
-              }
-              required
-            />
-
-            <button type="submit">Search</button>
-          </form>
-
-          <Link to="/datatraining">
-            Go to my account
-          </Link>
-
-          <button
-            type="button"
-            className="wds-btn wds-outline"
-            onClick={() => window.location.assign("/demo")}
-          >
-            Get a demo
-          </button>
-
-          <button
-            type="button"
-            className="wds-btn wds-primary"
-            onClick={() => window.location.assign("/signup")}
-          >
-            Get started free
-          </button>
-
-        </div>
-
-        <nav className="wds-wrap wds-nav">
-
-          <Link to="/" className="wds-logo">
-            Alchemize
-          </Link>
-
-          <strong>Knowledge Base</strong>
-
-          <div className="wds-nav-links">
-
-            <button
-              type="button"
-              onClick={() => unavailable("Help Center")}
-            >
-              Help Center
-            </button>
-
-            <a href="#wds-main">Documentation</a>
-
-            <Link to="/datatraining">Training</Link>
-
-            <button
-              type="button"
-              onClick={() => unavailable("Community")}
-            >
-              Community
-            </button>
-
-            <Link to="/increaseproductivity">Blogs</Link>
-
-          </div>
-
-        </nav>
-
-      </header>
 
       {/* ================= SUPPORT NOTICE ================= */}
 
@@ -633,7 +536,7 @@ export default function WhatDataSync() {
         <span>›</span>
         <span>Integrations</span>
         <span>›</span>
-        <span>Connect and use HubSpot data sync</span>
+        <span>Connect and use Alchemize Technologies data sync</span>
       </nav>
 
       {/* ================= MAIN ARTICLE ================= */}
@@ -645,7 +548,7 @@ export default function WhatDataSync() {
 
         <article className="wds-article">
 
-          <h1>Connect and use HubSpot data sync</h1>
+          <h1>Connect and use Alchemize Technologies data sync</h1>
 
           <p className="wds-updated">
             Last updated: October 2, 2026
@@ -671,8 +574,8 @@ export default function WhatDataSync() {
           {/* ================= INTRODUCTION ================= */}
 
           <p>
-            Use HubSpot data sync to keep data consistent
-            between HubSpot and your other apps. After
+            Use Alchemize Technologies data sync to keep data consistent
+            between Alchemize Technologies and your other apps. After
             connecting a supported app, you can configure
             a one-way or two-way sync to automatically
             update records across both systems, reducing
@@ -687,7 +590,7 @@ export default function WhatDataSync() {
           <p>
             For example, you can sync contacts, companies,
             deals, and other supported objects between
-            HubSpot and your connected app so updates made
+            Alchemize Technologies and your connected app so updates made
             in one system are reflected in the other based
             on your sync settings.
           </p>
@@ -757,7 +660,7 @@ export default function WhatDataSync() {
 
             <small>
               This form is used for documentation feedback only.
-              Learn how to get help with HubSpot.
+              Learn how to get help with Alchemize Technologies.
             </small>
 
           </section>
@@ -856,7 +759,7 @@ export default function WhatDataSync() {
           <h2>Related content</h2>
 
           <p>
-            New to HubSpot? Use these guides to get started.
+            New to Alchemize Technologies? Use these guides to get started.
           </p>
 
           <div className="wds-related-grid">

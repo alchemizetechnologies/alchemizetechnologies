@@ -45,8 +45,8 @@ export default function ServiceResource({data}) {
   const matchCount=matching.length;
   async function share(){try{await navigator.clipboard.writeText(window.location.href);setCopied(true);}catch{setCopied(false);}}
   return <div className={`sr-page ${contrast?"sr-contrast":""} sr-${data.kind}`}>
-    {!hideResourceNav&&<div className="sr-utility"><div className="sr-wrap sr-utility-row"><a href="#sr-content">Skip to content</a><select aria-label="Language"><option>English</option></select><label><input type="checkbox" checked={contrast} onChange={e=>setContrast(e.target.checked)}/> High Contrast</label><Link to="/service">Customer Support</Link></div></div>}
-    {!hideResourceNav&&<header className="sr-header"><div className="sr-wrap sr-header-row"><Link className="sr-brand" to="/">Alchemize Technologies {docs?"Knowledge Base":""}</Link><nav aria-label="Resource navigation"><Link to="/service">{docs?"Help Center":"Service Hub"}</Link><Link to="/setuphelpdesk">{docs?"Documentation":"Resources"}</Link><Link to="/customerserviceguide">{blog?"Insights":"Guide"}</Link><Link to="/aihelpdesk">Blogs</Link></nav><Actions/></div></header>}
+    {!hideResourceNav&&<a href="#sr-content">Skip to content</a>}
+
     <main id="sr-content"><section className="sr-hero"><div className={`sr-wrap sr-hero-grid ${docs?"sr-doc-hero":""}`}><div><div className="sr-crumb"><Link to="/">Home</Link> / <Link to="/service">Service</Link> / <Link to="/scalesupport">Scale Support</Link></div><p className="sr-eyebrow">{data.eyebrow}</p><h1>{data.title}</h1>{data.meta && <p className="sr-meta">{data.meta}</p>}{!docs&&!blog&&data.intro.map(t=><p key={t}>{t}</p>)}{!docs&&!blog&&<Actions/>}</div>{data.heroVisual&&<Visual title={data.heroVisual}/>}</div></section>
     {!hideResourceNav&&!docs&&!blog&&<nav className="sr-tabs" aria-label="Guide sections"><div className="sr-wrap">{data.sections.map((s,i)=><a key={s.title} href={`#sr-section-${i}`}>{data.navLabels[i]}</a>)}</div></nav>}
     <div className="sr-wrap sr-reading-layout"><article className="sr-article">

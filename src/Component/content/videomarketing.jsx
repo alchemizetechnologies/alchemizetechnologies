@@ -75,17 +75,7 @@ export default function VideoMarketing() {
   return (
     <div className={`vm-page ${contrast ? "vm-contrast" : ""}`}>
       <a className="vm-skip" href="#vm-main">Skip to content</a>
-      <header className="vm-header">
-        <div className="vm-container vm-top">
-          <label><select aria-label="Select a language" defaultValue="English"><option>English</option></select></label>
-          <button type="button" aria-pressed={contrast} onClick={() => setContrast(v => !v)}>High Contrast</button>
-          <NavLink>Customer Support</NavLink><NavLink>Contact Sales</NavLink><NavLink>Log in</NavLink>
-        </div>
-        <nav className="vm-container vm-nav" aria-label="Main navigation">
-          <Link className="vm-brand" to="/">{brand}</Link>
-          <NavLink>About</NavLink><NavLink to="/customerplatform">Products</NavLink><NavLink to="/smallbuisness">Solutions</NavLink><NavLink to="/content">Pricing</NavLink><a href="#vm-resources">Resources</a>{actions}
-        </nav>
-      </header>
+
       <main id="vm-main">
         <section className="vm-hero">
           <div className="vm-container">

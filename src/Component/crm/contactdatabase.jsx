@@ -16,7 +16,7 @@ const ContactDatabase = () => {
       image:
         "https://hubspot-academy.s3.amazonaws.com/prod/content/professors/images/226-1578940595782.png",
       description:
-        "Juanita was born in Medellin, Colombia. She has experience implementing HubSpot CRM, developing marketing and sales strategies, and teaching inbound marketing. She is passionate about creating education for Latin America and Iberia.",
+        "Juanita was born in Medellin, Colombia. She has experience implementing Alchemize Technologies CRM, developing marketing and sales strategies, and teaching inbound marketing. She is passionate about creating education for Latin America and Iberia.",
     },
     {
       name: "Christine Lee",
@@ -24,7 +24,7 @@ const ContactDatabase = () => {
       image:
         "https://hubspot-academy.s3.amazonaws.com/prod/content/professors/images/1024284-1713363998027.png",
       description:
-        "Christine was born in Hong Kong and lives in New Hampshire. She is passionate about empowering others to develop their potential and helping learners grow through HubSpot Academy.",
+        "Christine was born in Hong Kong and lives in New Hampshire. She is passionate about empowering others to develop their potential and helping learners grow through Alchemize Technologies Academy.",
     },
   ];
 
@@ -33,7 +33,7 @@ const ContactDatabase = () => {
       title: "It's Free",
       image: "HS_Pictograms_Video_Player.svg",
       description:
-        "Creating a HubSpot Academy account is 100% free and gets you unlimited access to our complete library of education and free software tools.",
+        "Creating a Alchemize Technologies Academy account is 100% free and gets you unlimited access to our complete library of education and free software tools.",
     },
     {
       title: "It's personalized",
@@ -51,66 +51,24 @@ const ContactDatabase = () => {
 
   return (
     <div className={`cdb-page ${highContrast ? "cm-contrast" : ""}`}>
-      <div className="cm-topbar">
-        <select aria-label="Language">
-          <option>English</option>
-          <option>Deutsch</option>
-          <option>Español</option>
-          <option>Français</option>
-        </select>
 
-        <label>
-          <input
-            type="checkbox"
-            checked={highContrast}
-            onChange={(e) => setHighContrast(e.target.checked)}
-          />
-          High Contrast
-        </label>
-
-        <a href="https://app.hubspot.com/login">Log in</a>
-
-        <a className="cm-btn" href={signupUrl}>
-          Sign up for free courses
-        </a>
-      </div>
-
-      <header className="cdb-header">
-        <Link to="/contactmanagement">
-          <img
-            className="cdb-logo"
-            src="https://static.hsappstatic.net/academy-public-ui/static-1.13161/images/HubSpotAcademyOrange.svg"
-            alt="HubSpot Academy"
-          />
-        </Link>
-
-        <nav>
-          <a href="https://academy.hubspot.com/courses">
-            Explore Academy
-          </a>
-
-          <a href="https://academy.hubspot.com/what-is-hubspot-academy">
-            About
-          </a>
-        </nav>
-      </header>
 
       <div className="cdb-breadcrumb">
         <Link to="/contactmanagement">Home</Link>
         <span>›</span>
         <a href="https://academy.hubspot.com/courses">Library</a>
         <span>›</span>
-        <span>Exploring the Contacts Database in HubSpot</span>
+        <span>Exploring the Contacts Database in Alchemize Technologies</span>
       </div>
 
       <section className="cdb-hero">
         <div className="cdb-hero-inner">
           <div>
             <p className="cdb-eyebrow">
-              HubSpot Marketing Software Certification:
+              Alchemize Technologies Marketing Software Certification:
             </p>
 
-            <h1>Exploring the Contacts Database in HubSpot</h1>
+            <h1>Exploring the Contacts Database in Alchemize Technologies</h1>
 
             <p>
               Use your contacts database to manage relationships
@@ -125,7 +83,7 @@ const ContactDatabase = () => {
           <div className="cdb-course-visual">
             <div className="cdb-visual-icon">▤</div>
             <h2>Contacts Database</h2>
-            <p>HubSpot Academy Lesson</p>
+            <p>Alchemize Technologies Academy Lesson</p>
             <div className="cdb-visual-lines">
               <span></span>
               <span></span>
@@ -182,7 +140,7 @@ const ContactDatabase = () => {
           <h3>Why is a Contacts Database Important</h3>
 
           <a href={lessonUrl} target="_blank" rel="noreferrer">
-            Watch lesson on HubSpot Academy
+            Watch lesson on Alchemize Technologies Academy
           </a>
         </section>
 
@@ -256,8 +214,8 @@ const ContactDatabase = () => {
       </section>
 
       <footer className="cm-footer">
-        <h2>HubSpot Academy</h2>
-        <p>Copyright © 2026 HubSpot, Inc.</p>
+        <h2>Alchemize Technologies Academy</h2>
+        <p>Copyright © 2026 Alchemize Technologies, Inc.</p>
 
         <a href="https://legal.hubspot.com/legal-stuff">
           Legal Stuff

@@ -43,15 +43,15 @@ const data = {
   stats: [
     ["66%", "of users feel more connected to their customers", "Source: original reference; source URL not supplied."],
     ["30%", "of users experienced customer churn reduction", "Source: original reference; source URL not supplied."],
-    ["15 hours saved", "per week for each rep using AI", "Original HubSpot global survey of 1,401 service leaders in October 2023."]
+    ["15 hours saved", "per week for each rep using AI", "Original Alchemize Technologies global survey of 1,401 service leaders in October 2023."]
   ],
   bannerTitle: "Service Hub — improve customer success with AI-powered insights.",
   bannerText: "With Alchemize Technologies’ customer service software, your customer success team can offer high-quality and efficient service that improves customer satisfaction. Automate time-consuming tasks, uncover opportunities to upsell or cross-sell, and apply unified customer insights to drive customer retention.",
   storiesTitle: "Discover how businesses like yours are driving retention:",
   stories: [
-    { name: "Kahoot!", title: "Kahoot! Uses HubSpot for Faster, Streamlined Communication", description: "With HubSpot, Kahoot! streamlined communication across departments and used automations to save time on manual processes.", action: "Read Kahoot! story" },
-    { name: "Functionly", title: "How Functionly Increased Site Performance by 400% With HubSpot", description: "Functionly used HubSpot to focus on consolidation and centralization to power growth. As a result, it saw a 400% increase in site performance.", action: "Read Functionly story" },
-    { name: "Swapfiets", title: "Swapfiets Drastically Improves Customer Response Time With Service Hub", description: "Swapfiets shortened ticket response time and improved member experience using HubSpot.", action: "Read Swapfiets story" }
+    { name: "Kahoot!", title: "Kahoot! Uses Alchemize Technologies for Faster, Streamlined Communication", description: "With Alchemize Technologies, Kahoot! streamlined communication across departments and used automations to save time on manual processes.", action: "Read Kahoot! story" },
+    { name: "Functionly", title: "How Functionly Increased Site Performance by 400% With Alchemize Technologies", description: "Functionly used Alchemize Technologies to focus on consolidation and centralization to power growth. As a result, it saw a 400% increase in site performance.", action: "Read Functionly story" },
+    { name: "Swapfiets", title: "Swapfiets Drastically Improves Customer Response Time With Service Hub", description: "Swapfiets shortened ticket response time and improved member experience using Alchemize Technologies.", action: "Read Swapfiets story" }
   ],
   resources: [
     { title: "Alchemize Technologies’ Guide to Customer Service Software", description: "Understand how customer service drives retention, and learn how Service Hub software empowers teams to deliver delightful customer experiences.", action: "Check out the guide", path: "/customerserviceguide", related: "/service", relatedLabel: "Explore Service Hub" },

@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 const sections = [
   {
     "id": "sfc-report",
-    "title": "How to review your forecast report in HubSpot",
+    "title": "How to review your forecast report in Alchemize Technologies",
     "blocks": [
       {
         "kind": "paragraph",
@@ -155,13 +155,13 @@ const related = [
     "/auto-response-emails"
   ],
   [
-    "How to Use Manual Lead Scoring in HubSpot",
+    "How to Use Manual Lead Scoring in Alchemize Technologies",
     "Apr 04, 2025",
     "lead-scoring.webp",
     "/manual-lead-scoring"
   ],
   [
-    "Granting User Permissions to HubSpot Using Roles",
+    "Granting User Permissions to Alchemize Technologies Using Roles",
     "Apr 04, 2025",
     "user-permissions.webp",
     "/user-permissions"
@@ -197,10 +197,9 @@ export default function SalesForecastingCrm() {
   const share=platform=>{const url=encodeURIComponent(window.location.href);const urls={Facebook:`https://www.facebook.com/sharer/sharer.php?u=${url}`,LinkedIn:`https://www.linkedin.com/sharing/share-offsite/?url=${url}`,X:`https://twitter.com/intent/tweet?url=${url}`};window.open(urls[platform],"_blank","noopener,noreferrer");};
   return <div className={`ugsf-page sfc-page ${contrast?"ugsf-high-contrast":""}`}>
     <a className="ugsf-skip" href="#sfc-main">Skip to content</a>
-    <header className="ugsf-header"><div className="ugsf-container ugsf-topbar"><div className="ugsf-top-left"><select aria-label="Select a language" value="English" onChange={()=>info("Language","This article is available in English.")}>{["English","Deutsch","Español","Français","Português"].map(l=><option key={l}>{l}</option>)}</select><label className="ugsf-contrast-control"><input type="checkbox" checked={contrast} onChange={e=>setContrast(e.target.checked)}/><span className="ugsf-switch"/>High Contrast</label></div><button className="ugsf-login" onClick={()=>info("Log in","Authentication is not connected yet.")}>Log in</button></div>
-    <div className="ugsf-nav-border"><nav className="ugsf-container ugsf-navbar"><Link className="ugsf-logo" to="/">Alchemize<span>✦</span></Link><div className="ugsf-nav-links">{Object.entries(menus).map(([name,items])=><div className="ugsf-dropdown" key={name}><button aria-expanded={menu===name} onClick={()=>setMenu(menu===name?null:name)}>{name} ⌄</button>{menu===name&&<div className="ugsf-dropdown-menu">{items.map(([label,path])=>path.startsWith("#")?<button key={label} onClick={()=>jump(path.slice(1))}>{label}</button>:<Link key={label} to={path}>{label}</Link>)}</div>}</div>)}</div><div className="ugsf-search-wrapper"><div className="ugsf-search"><input type="search" aria-label="Search this article" placeholder="Search this article" value={query} onChange={e=>setQuery(e.target.value)}/></div>{query.trim()&&<div className="ugsf-search-results">{sections.filter(s=>s.title.toLowerCase().includes(query.toLowerCase())).map(s=><button key={s.id} onClick={()=>jump(s.id)}>{s.title}</button>)}{!sections.some(s=>s.title.toLowerCase().includes(query.toLowerCase()))&&<p>No matching sections.</p>}</div>}</div><Link to="/signup" className="ugsf-btn ugsf-btn-orange">Get started free</Link></nav></div></header>
+
     <main id="sfc-main"><div className="ugsf-container ugsf-breadcrumb"><Link to="/">Home</Link> › <Link to="/sales">Customers</Link> › <Link to="/forecasting-software">Forecasting Software</Link> › Sales Forecasting in Smart CRM</div>
-    <section className="ugsf-container ugsf-hero"><div className="ugsf-hero-content"><p className="ugsf-eyebrow">TOOL OVERVIEW</p><h1>How to Do Sales Forecasting in HubSpot CRM</h1><p className="ugsf-author">Original article by: <strong>Kyle Jepson</strong></p><small>Adapted from the supplied 2020 HubSpot article. Product screens and features may have changed.</small></div><aside className="ugsf-hero-download"><div className="sfc-deals">{["$14,000","$700","$28,500"].map(v=><div key={v}><small>New deal</small><strong>{v}</strong></div>)}</div><p className="ugsf-eyebrow">FREE MARKETING PLAN TEMPLATE</p><h3>Plan your marketing goals and campaigns</h3><button type="button" onClick={downloadMarketingPlan} className="ugsf-btn ugsf-btn-orange">Download Now</button></aside></section>
+    <section className="ugsf-container ugsf-hero"><div className="ugsf-hero-content"><p className="ugsf-eyebrow">TOOL OVERVIEW</p><h1>How to Do Sales Forecasting in Alchemize Technologies CRM</h1><p className="ugsf-author">Original article by: <strong>Kyle Jepson</strong></p><small>Adapted from the supplied 2020 Alchemize Technologies article. Product screens and features may have changed.</small></div><aside className="ugsf-hero-download"><div className="sfc-deals">{["$14,000","$700","$28,500"].map(v=><div key={v}><small>New deal</small><strong>{v}</strong></div>)}</div><p className="ugsf-eyebrow">FREE MARKETING PLAN TEMPLATE</p><h3>Plan your marketing goals and campaigns</h3><button type="button" onClick={downloadMarketingPlan} className="ugsf-btn ugsf-btn-orange">Download Now</button></aside></section>
     <div className="ugsf-container ugsf-reading-layout"><aside className="ugsf-sidebar"><div className="ugsf-sticky-sidebar"><h3>Table of Contents</h3><nav aria-label="Table of Contents">{sections.map(s=><button key={s.id} className={active===s.id?"ugsf-toc-active":""} onClick={()=>jump(s.id)}>{s.title}</button>)}</nav><Link className="ugsf-text-link" to="/forecasting-software">← Back to Forecasting Software</Link></div></aside>
     <article className="ugsf-article"><div className="ugsf-main-image"><Picture file="sales-forecasting-crm.webp" alt="Sales Forecasting in Smart CRM"/></div><p className="ugsf-updated">Updated: November 18, 2020</p>{intro.map((t,i)=><React.Fragment key={i}><p>{t}</p>{i===0&&<Link className="ugsf-text-link" to="/sales">Get Started with Sales Software for Free →</Link>}</React.Fragment>)}<details className="ugsf-mobile-toc"><summary>Table of Contents</summary>{sections.map(s=><button key={s.id} onClick={()=>jump(s.id)}>{s.title}</button>)}</details>
     {sections.map(s=><section className="sfc-section" key={s.id}><h2 id={s.id} className="ugsf-article-heading">{s.title}</h2>{s.blocks.map((b,i)=>b.kind==="heading"?<h3 key={i}>{b.text}</h3>:b.kind==="bullet"?<p className="sfc-bullet" key={i}>• {b.text}</p>:<p key={i}>{b.text}</p>)}

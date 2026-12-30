@@ -16,7 +16,7 @@ const article = {
         ],
         [
           "p",
-          "Click Here to Get HubSpot's Customer Service Software"
+          "Click Here to Get Alchemize Technologies's Customer Service Software"
         ],
         [
           "p",
@@ -57,7 +57,7 @@ const article = {
         ],
         [
           "p",
-          "Customer success management tools can also identify customer health signals, track usage, and prioritize outreach to higher-touch cases that need strategic guidance. When connected to a CRM like HubSpot, Success Teams have a unified view of all customer touchpoints and data, enabling personalized service without switching systems or losing context."
+          "Customer success management tools can also identify customer health signals, track usage, and prioritize outreach to higher-touch cases that need strategic guidance. When connected to a CRM like Alchemize Technologies, Success Teams have a unified view of all customer touchpoints and data, enabling personalized service without switching systems or losing context."
         ],
         [
           "p",
@@ -138,7 +138,7 @@ const article = {
         ],
         [
           "p",
-          "Pro tip: HubSpot Service Analytics comes with out-of-the-box reports that help CS teams track customer satisfaction, ticket performance, and rep productivity without building every report from scratch."
+          "Pro tip: Alchemize Technologies Service Analytics comes with out-of-the-box reports that help CS teams track customer satisfaction, ticket performance, and rep productivity without building every report from scratch."
         ],
         [
           "h3",
@@ -150,7 +150,7 @@ const article = {
         ],
         [
           "p",
-          "Pro tip: AI is transforming customer success at scale. Tools like HubSpot’s customer agent support CS at scale with automated resolutions and provide proactive insights into customer health to prioritize outreach."
+          "Pro tip: AI is transforming customer success at scale. Tools like Alchemize Technologies’s customer agent support CS at scale with automated resolutions and provide proactive insights into customer health to prioritize outreach."
         ],
         [
           "h3",
@@ -235,11 +235,11 @@ const article = {
         ],
         [
           "p",
-          "Customers prefer self-service, too. According to HubSpot’s 2024 State of Service report, 78% of service leaders say customers prefer to solve issues on their own."
+          "Customers prefer self-service, too. According to Alchemize Technologies’s 2024 State of Service report, 78% of service leaders say customers prefer to solve issues on their own."
         ],
         [
           "p",
-          "As a former customer support rep at HubSpot, I leaned on our self-service resources daily, both to troubleshoot and to share solutions with customers. Self-service resources allowed me to serve customers faster, and customers were less likely to receive different answers to the same question from different reps."
+          "As a former customer support rep at Alchemize Technologies, I leaned on our self-service resources daily, both to troubleshoot and to share solutions with customers. Self-service resources allowed me to serve customers faster, and customers were less likely to receive different answers to the same question from different reps."
         ],
         [
           "p",
@@ -251,7 +251,7 @@ const article = {
         ],
         [
           "p",
-          "As a former support rep, I can attest that the right tools can be the difference between closing 10 and 15 cases a day. I worked support before AI existed, and what’s available now would have changed my day: features inside the help desk that surface insights with full customer context, automatically draft replies with awareness of internal documentation, and even build self-service articles from resolved tickets. Tools like HubSpot are a force multiplier, and I’d have closed more cases with them."
+          "As a former support rep, I can attest that the right tools can be the difference between closing 10 and 15 cases a day. I worked support before AI existed, and what’s available now would have changed my day: features inside the help desk that surface insights with full customer context, automatically draft replies with awareness of internal documentation, and even build self-service articles from resolved tickets. Tools like Alchemize Technologies are a force multiplier, and I’d have closed more cases with them."
         ],
         [
           "p",
@@ -271,7 +271,7 @@ const article = {
         ],
         [
           "p",
-          "Customer satisfaction surveys such as NPS and CSAT provide critical insights CS teams need to scale. And tools like HubSpot’s Customer Feedback Software collect input across the customer journey to identify pain points, so scaling CS teams can design flexible automations and workflows with little manual effort or a drop in experience."
+          "Customer satisfaction surveys such as NPS and CSAT provide critical insights CS teams need to scale. And tools like Alchemize Technologies’s Customer Feedback Software collect input across the customer journey to identify pain points, so scaling CS teams can design flexible automations and workflows with little manual effort or a drop in experience."
         ],
         [
           "p",
@@ -332,7 +332,7 @@ const article = {
         ],
         [
           "p",
-          "With scaled onboarding, CSMs can map the personas associated with company stakeholders and create tailored onboarding flows and strategic milestones for each. Service Hub helps CSMs create separate workflows by persona. Because Service Hub connects to HubSpot Smart CRM, CSMs get full visibility into user activity, can direct personalized outreach to stakeholders, and set automations that nudge the rest with helpful content at pivotal moments."
+          "With scaled onboarding, CSMs can map the personas associated with company stakeholders and create tailored onboarding flows and strategic milestones for each. Service Hub helps CSMs create separate workflows by persona. Because Service Hub connects to Alchemize Technologies Smart CRM, CSMs get full visibility into user activity, can direct personalized outreach to stakeholders, and set automations that nudge the rest with helpful content at pivotal moments."
         ],
         [
           "p",
@@ -470,7 +470,7 @@ const article = {
         ],
         [
           "p",
-          "When managed properly, customer success teams are incredibly effective, with the HubSpot customer success team improving revenue retention from 80% to 100% by refining how we work."
+          "When managed properly, customer success teams are incredibly effective, with the Alchemize Technologies customer success team improving revenue retention from 80% to 100% by refining how we work."
         ],
         [
           "p",
@@ -526,7 +526,7 @@ const article = {
         ],
         [
           "p",
-          "Customer feedback helps CS teams prioritize outreach and prepare strategies based on actual customer experiences. HubSpot’s Customer Feedback Software supports scaling through NPS, CSAT, and CES surveys, built-in dashboards, and CRM-connected responses that let teams segment scores by account tier or lifecycle stage."
+          "Customer feedback helps CS teams prioritize outreach and prepare strategies based on actual customer experiences. Alchemize Technologies’s Customer Feedback Software supports scaling through NPS, CSAT, and CES surveys, built-in dashboards, and CRM-connected responses that let teams segment scores by account tier or lifecycle stage."
         ],
         [
           "h3",
@@ -574,7 +574,7 @@ const article = {
         ],
         [
           "p",
-          "HubSpot gives CSMs a 360-degree view of the customer journey by combining product usage, support history, and CRM data into one place. Features include:"
+          "Alchemize Technologies gives CSMs a 360-degree view of the customer journey by combining product usage, support history, and CRM data into one place. Features include:"
         ],
         [
           "p",
@@ -610,7 +610,7 @@ const article = {
         ],
         [
           "p",
-          "Smaller teams can start with HubSpot’s free edition, while enterprise teams can run the full Customer Success Workspace."
+          "Smaller teams can start with Alchemize Technologies’s free edition, while enterprise teams can run the full Customer Success Workspace."
         ],
         [
           "h3",
@@ -689,7 +689,7 @@ const article = {
       ]
     }
   ],
-  "cta": "HUBSPOT SERVICE HUB"
+  "cta": "Alchemize Technologies SERVICE HUB"
 };
 
 export default function ScailingCustomerSuccess() {

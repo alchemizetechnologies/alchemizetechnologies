@@ -79,20 +79,7 @@ export default function DataStudio() {
   return (
     <div className={`dst-page ${contrast ? "dst-contrast" : ""}`}>
       <a className="dst-skip" href="#dst-main">Skip to content</a>
-      <header className="dst-header">
-        <div className="dst-container dst-top">
-          <select aria-label="Select a language"><option>English</option></select>
-          <button aria-pressed={contrast} onClick={() => setContrast(!contrast)}>High Contrast</button>
-          {["Customer Support", "Contact Sales", "Log in"].map(label => <button key={label} onClick={() => setModal(label)}>{label}</button>)}
-        </div>
-        <nav className="dst-container dst-nav" aria-label="Main navigation">
-          <Link className="dst-brand" to="/">{brand}</Link>
-          <button onClick={() => setModal("About")}>About</button>
-          <details><summary>Products</summary><div className="dst-dropdown">{[["Data Hub", "/data"], ["Content Hub", "/content"], ["Marketing Hub", "/marketing"], ["Sales Hub", "/sales"], ["Service Hub", "/service"], ["Smart CRM", "/smartcrm"]].map(([label, url]) => <Link key={url} to={url}>{label}</Link>)}</div></details>
-          <Link to="/smallbuisness">Solutions</Link><Link to="/data">Pricing</Link><a href="#dst-resources">Resources</a>
-          {actions}
-        </nav>
-      </header>
+
       <main id="dst-main">
         <section className="dst-hero"><div className="dst-container">
           <div className="dst-breadcrumb"><Link to="/">Home</Link> › <Link to="/data">Data Hub</Link> › Data Studio</div>

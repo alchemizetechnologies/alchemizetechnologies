@@ -119,19 +119,7 @@ export default function CustomerPortal() {
 
   return <div className={`cp-page${contrast ? " cp-contrast" : ""}`}>
     <a className="cp-skip" href="#cp-main">Skip to content</a>
-    <header className="cp-header">
-      <div className="cp-wrap cp-topbar">
-        <button type="button" className="cp-text-btn" onClick={() => setLanguage(!language)} aria-expanded={language}>◎ English ▾</button>
-        {language && <span className="cp-language">Select a language: English</span>}
-        <label className="cp-contrast-control"><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label>
-        <div className="cp-toplinks"><Link to="/service">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/">Log in</Link><Link to="/">About</Link></div>
-      </div>
-      <nav className="cp-wrap cp-nav" aria-label="Main navigation">
-        <Link className="cp-logo" to="/">Alchemize Technologies<span>●</span></Link>
-        <div className="cp-navlinks"><Link to="/">Products ▾</Link><Link to="/service">Solutions ▾</Link><Link to="/service#pricing">Pricing</Link><Link to="/knowledgebasesoftware">Resources ▾</Link></div>
-        <Buttons />
-      </nav>
-    </header>
+
     <main id="cp-main">
       <div className="cp-wrap cp-breadcrumb"><Link to="/service">Service Hub</Link><span>›</span><span>Customer Portal</span></div>
       <section className="cp-hero">

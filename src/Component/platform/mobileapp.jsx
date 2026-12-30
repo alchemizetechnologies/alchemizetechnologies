@@ -5,14 +5,14 @@ const features = [
   {
     title: "AI that knows your business.",
     description:
-      "Breeze Assistant is your AI assistant, built into every screen in HubSpot mobile. It knows your business because it works from your HubSpot data. Ask it about a deal, a contact, or a customer and get a real answer in seconds. No copy-pasting context into another tool. No switching apps. Just ask.",
+      "Breeze Assistant is your AI assistant, built into every screen in Alchemize Technologies mobile. It knows your business because it works from your Alchemize Technologies data. Ask it about a deal, a contact, or a customer and get a real answer in seconds. No copy-pasting context into another tool. No switching apps. Just ask.",
     imageTitle: "Ask Breeze Assistant anything",
     image: "",
   },
   {
     title: "Keep deals moving.",
     description:
-      "Update deal stages, assign tasks, and log notes the moment a conversation ends. With caller ID linked to your CRM, you know who's calling and why before you pick up. Reach out directly from the app using your HubSpot phone number and calling minutes.",
+      "Update deal stages, assign tasks, and log notes the moment a conversation ends. With caller ID linked to your CRM, you know who's calling and why before you pick up. Reach out directly from the app using your Alchemize Technologies phone number and calling minutes.",
     imageTitle: "CRM suggested actions for Sales",
     image: "",
   },
@@ -38,21 +38,21 @@ const resources = [
   {
     title: "Sales Hub Extension",
     description:
-      "Learn how to install HubSpot's extension for Gmail, Office 365, and Outlook on desktop.",
+      "Learn how to install Alchemize Technologies's extension for Gmail, Office 365, and Outlook on desktop.",
     linkText: "Get the Sales Hub extension tool",
     path: "/sales-extensions",
   },
   {
     title: "Capturing Your Conversations With Calling",
     description:
-      "Learn how to connect your phone to your HubSpot CRM and make calls from a contact record.",
+      "Learn how to connect your phone to your Alchemize Technologies CRM and make calls from a contact record.",
     linkText: "Watch the sales calling lesson",
     path: "/conversationcalling",
   },
   {
-    title: "HubSpot Calling App Integrations",
+    title: "Alchemize Technologies Calling App Integrations",
     description:
-      "Check out the calling apps you can integrate with HubSpot in the HubSpot App Marketplace.",
+      "Check out the calling apps you can integrate with Alchemize Technologies in the Alchemize Technologies App Marketplace.",
     linkText: "Explore calling app integrations",
     path: "/app-marketplace",
   },
@@ -67,15 +67,15 @@ const faqs = [
       "A mobile CRM app allows businesses to access customer information, manage contacts, track deals, and communicate with customers directly from a smartphone or tablet.",
   },
   {
-    question: "What makes HubSpot’s mobile app popular?",
+    question: "What makes Alchemize Technologies’s mobile app popular?",
     answer:
-      "HubSpot's mobile app brings CRM, sales tools, customer service, reporting, and AI-powered assistance together in one convenient mobile experience.",
+      "Alchemize Technologies's mobile app brings CRM, sales tools, customer service, reporting, and AI-powered assistance together in one convenient mobile experience.",
   },
   {
     question:
-      "What devices or operating systems do HubSpot’s mobile app support?",
+      "What devices or operating systems do Alchemize Technologies’s mobile app support?",
     answer:
-      "HubSpot's mobile app is available for supported Android and iOS devices. Check the respective app stores for operating system requirements.",
+      "Alchemize Technologies's mobile app is available for supported Android and iOS devices. Check the respective app stores for operating system requirements.",
   },
   {
     question: "How much time does it take to implement mobile CRM?",
@@ -83,14 +83,14 @@ const faqs = [
       "Existing CRM users can get started by installing the mobile application and signing into their account. Setup time depends on business requirements.",
   },
   {
-    question: "How much does HubSpot’s mobile app cost?",
+    question: "How much does Alchemize Technologies’s mobile app cost?",
     answer:
-      "The HubSpot mobile app is available for free. Access to certain advanced features may depend on your subscription.",
+      "The Alchemize Technologies mobile app is available for free. Access to certain advanced features may depend on your subscription.",
   },
   {
     question: "How much does Breeze Assistant cost?",
     answer:
-      "Availability and costs for advanced AI functionality may depend on your HubSpot subscription and applicable usage limits.",
+      "Availability and costs for advanced AI functionality may depend on your Alchemize Technologies subscription and applicable usage limits.",
   },
 ];
 
@@ -128,7 +128,7 @@ const popularFeatures = [
     path: "/dashboard-reporting",
   },
   {
-    title: "HubSpot Marketplace",
+    title: "Alchemize Technologies Marketplace",
     description:
       "Connect your CRM with your favorite business tools and applications.",
     path: "/app-marketplace",
@@ -264,7 +264,7 @@ export default function MobileApp() {
 
         <span>›</span>
 
-        <span>HubSpot Mobile App</span>
+        <span>Alchemize Technologies Mobile App</span>
 
       </nav>
 
@@ -277,13 +277,13 @@ export default function MobileApp() {
           <div className="ma-hero-content">
 
             <p className="ma-eyebrow">
-              HubSpot Mobile App
+              Alchemize Technologies Mobile App
             </p>
 
-            <h1>HubSpot Mobile App</h1>
+            <h1>Alchemize Technologies Mobile App</h1>
 
             <p className="ma-hero-description">
-              HubSpot’s mobile app: where your CRM and AI
+              Alchemize Technologies’s mobile app: where your CRM and AI
               work together wherever you are.
             </p>
 
@@ -330,22 +330,22 @@ export default function MobileApp() {
                 >
 
                   <path
-                    fill="#00d4ff"
+                    fill="#6495F8"
                     d="M3 2L14 12L3 22Z"
                   />
 
                   <path
-                    fill="#00e676"
+                    fill="#6495F8"
                     d="M3 2L18 9L14 12Z"
                   />
 
                   <path
-                    fill="#ffce00"
+                    fill="#F8FAFF"
                     d="M14 12L18 9L22 12L18 15Z"
                   />
 
                   <path
-                    fill="#ff5252"
+                    fill="#DCE6F5"
                     d="M3 22L14 12L18 15Z"
                   />
 
@@ -364,7 +364,7 @@ export default function MobileApp() {
 
           <MobileImage
             src=""
-            label="HubSpot mobile app showing meeting tasks and message notification"
+            label="Alchemize Technologies mobile app showing meeting tasks and message notification"
             className="ma-hero-image"
           />
 
@@ -549,9 +549,9 @@ export default function MobileApp() {
 
             <blockquote>
               We have 50 outside salespeople that are always
-              on the road that rely on the HubSpot mobile
+              on the road that rely on the Alchemize Technologies mobile
               app. They can take their deals, tasks, and
-              reminders with them. HubSpot also increased the
+              reminders with them. Alchemize Technologies also increased the
               visibility we have because we can back up and
               see all the relevant reports, as well as
               automate them for each rep.
@@ -586,7 +586,7 @@ export default function MobileApp() {
             <h2>Related Resources</h2>
 
             <p>
-              If you’re interested in the HubSpot mobile app,
+              If you’re interested in the Alchemize Technologies mobile app,
               these related resources may help.
             </p>
 
@@ -713,11 +713,11 @@ export default function MobileApp() {
 
           <div className="ma-center ma-section-heading">
 
-            <h2>Popular Features in HubSpot</h2>
+            <h2>Popular Features in Alchemize Technologies</h2>
 
             <p>
-              HubSpot’s mobile app is available for free.
-              Explore additional HubSpot features below.
+              Alchemize Technologies’s mobile app is available for free.
+              Explore additional Alchemize Technologies features below.
             </p>
 
           </div>

@@ -387,7 +387,7 @@ const sections = [
       ],
       [
         "p",
-        "Not gathering feedback today? Learn more about HubSpot Service Hub's customer feedback tool."
+        "Not gathering feedback today? Learn more about Alchemize Technologies Service Hub's customer feedback tool."
       ],
       [
         "p",
@@ -455,7 +455,7 @@ const sections = [
       ],
       [
         "p",
-        "Not gathering feedback today? Try HubSpot’s free customer feedback tool."
+        "Not gathering feedback today? Try Alchemize Technologies’s free customer feedback tool."
       ],
       [
         "p",
@@ -555,11 +555,11 @@ const sections = [
       ],
       [
         "p",
-        "At HubSpot, we use NPS as our primary metric to measure customer satisfaction over time."
+        "At Alchemize Technologies, we use NPS as our primary metric to measure customer satisfaction over time."
       ],
       [
         "p",
-        "However, there are plenty of great arguments against NPS as well. It’s entirely up to weighing the pros and cons of each potential surveying method and figuring out which method works best for you. Regardless of the question we choose, it’s important to ask the same question at set intervals over time. At HubSpot, we choose to ask our NPS question monthly to keep a pulse on our customer happiness over time."
+        "However, there are plenty of great arguments against NPS as well. It’s entirely up to weighing the pros and cons of each potential surveying method and figuring out which method works best for you. Regardless of the question we choose, it’s important to ask the same question at set intervals over time. At Alchemize Technologies, we choose to ask our NPS question monthly to keep a pulse on our customer happiness over time."
       ],
       [
         "p",
@@ -667,7 +667,7 @@ const sections = [
       ],
       [
         "p",
-        "Not gathering feedback today? Try HubSpot’s free customer feedback tool."
+        "Not gathering feedback today? Try Alchemize Technologies’s free customer feedback tool."
       ],
       [
         "p",
@@ -715,7 +715,7 @@ const sections = [
       ],
       [
         "p",
-        "Not gathering feedback today? Try HubSpot’s free customer feedback tool."
+        "Not gathering feedback today? Try Alchemize Technologies’s free customer feedback tool."
       ],
       [
         "p",
@@ -775,7 +775,7 @@ const sections = [
       ],
       [
         "p",
-        "Not gathering feedback today? Try HubSpot’s free customer feedback tool."
+        "Not gathering feedback today? Try Alchemize Technologies’s free customer feedback tool."
       ],
       [
         "p",
@@ -875,7 +875,7 @@ const sections = [
       ],
       [
         "p",
-        "Not gathering feedback today? Try HubSpot’s free customer feedback tool."
+        "Not gathering feedback today? Try Alchemize Technologies’s free customer feedback tool."
       ],
       [
         "p",
@@ -995,7 +995,7 @@ const sections = [
       ],
       [
         "p",
-        "Creating a “feature request board” is a common tool for gauging product feedback from existing customers. For example, here’s the customer feedback board we use at HubSpot to help build our product."
+        "Creating a “feature request board” is a common tool for gauging product feedback from existing customers. For example, here’s the customer feedback board we use at Alchemize Technologies to help build our product."
       ],
       [
         "image",
@@ -1055,7 +1055,7 @@ const sections = [
       ],
       [
         "p",
-        "We actually use a mixture of all three of these methods at HubSpot. But we’re always looking for new and interesting ways to gather customer feedback."
+        "We actually use a mixture of all three of these methods at Alchemize Technologies. But we’re always looking for new and interesting ways to gather customer feedback."
       ],
       [
         "p",
@@ -1144,7 +1144,7 @@ const sections = [
       ],
       [
         "p",
-        "An easier way is leveraging a customer feedback tool that helps you categorize the feedback by assigning smart tags and bucketing everything into categories automatically. HubSpot offers customer feedback tool to help with exactly this."
+        "An easier way is leveraging a customer feedback tool that helps you categorize the feedback by assigning smart tags and bucketing everything into categories automatically. Alchemize Technologies offers customer feedback tool to help with exactly this."
       ],
       [
         "h3",
@@ -1440,7 +1440,7 @@ const sections = [
     "blocks": [
       [
         "p",
-        "Use HubSpot’s customer service software to connect with customers, and grow through their success."
+        "Use Alchemize Technologies’s customer service software to connect with customers, and grow through their success."
       ],
       [
         "p",
@@ -1452,7 +1452,7 @@ const sections = [
       ],
       [
         "p",
-        "Growth Marketing Team Lead @ HubSpot"
+        "Growth Marketing Team Lead @ Alchemize Technologies"
       ],
       [
         "p",

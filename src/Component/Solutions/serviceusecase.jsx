@@ -69,12 +69,7 @@ export default function ServiceUseCase({ data }) {
   useEffect(() => { window.scrollTo(0, 0); }, [data.id]);
   return <div className={`svc-page ${contrast ? "svc-high-contrast" : ""}`}>
     {/* Global Navbar is rendered by AppLayout in App.jsx. */}
-    <div className="svc-utility"><div className="svc-wrap svc-utility-inner">
-      <a href={`#${prefix}-main`}>Skip to content</a>
-      <select aria-label="Select a language" defaultValue="English"><option>English</option></select>
-      <label><input type="checkbox" checked={contrast} onChange={e => setContrast(e.target.checked)} /> High Contrast</label>
-      <div className="svc-utility-right"><Link to="/service">Customer Support</Link><Link to="/sales">Contact Sales</Link><Link to="/">Log in</Link></div>
-    </div></div>
+    <a href={`#${prefix}-main`}>Skip to content</a>
     <main id={`${prefix}-main`}>
       <section className="svc-hero"><div className="svc-wrap svc-split">
         <div><Link className="svc-eyebrow" to="/service">Service Hub</Link><h1>{data.title}</h1><p>{data.description}</p><Actions /></div>
@@ -93,13 +88,13 @@ export default function ServiceUseCase({ data }) {
       <section className="svc-section svc-results"><div className="svc-wrap">
         <h2 className="svc-heading">{data.statsTitle}</h2>
         <div className="svc-three">{data.stats.map(([value, text, source]) => <article className="svc-stat" key={value}><strong>{value}</strong><p>{text}</p><Preview label="Source"><p>{source}</p></Preview></article>)}</div>
-        <p className="svc-source-note">Figures reproduced from the supplied HubSpot Service Hub reference. They are not independently verified Alchemize Technologies customer outcomes.</p>
+        <p className="svc-source-note">Figures reproduced from the supplied Alchemize Technologies Service Hub reference. They are not independently verified Alchemize Technologies customer outcomes.</p>
       </div></section>
       <section className="svc-section svc-banner"><div className="svc-wrap svc-heading"><h2>{data.bannerTitle}</h2><p>{data.bannerText}</p><Actions learn /></div></section>
       <section className="svc-section svc-stories"><div className="svc-wrap">
         <h2 className="svc-heading">{data.storiesTitle}</h2>
-        <div className="svc-three">{data.stories.map(story => <article className="svc-card" key={story.name}><div className="svc-card-art svc-brand-art">{story.name}</div><div className="svc-card-body"><h3>{story.title}</h3><p>{story.description}</p><Preview label={story.action}><p>Original HubSpot customer story. The full case study URL was not supplied.</p></Preview></div></article>)}</div>
-        <p className="svc-source-note">Customer stories refer to the original HubSpot reference, not Alchemize Technologies customers.</p>
+        <div className="svc-three">{data.stories.map(story => <article className="svc-card" key={story.name}><div className="svc-card-art svc-brand-art">{story.name}</div><div className="svc-card-body"><h3>{story.title}</h3><p>{story.description}</p><Preview label={story.action}><p>Original Alchemize Technologies customer story. The full case study URL was not supplied.</p></Preview></div></article>)}</div>
+        <p className="svc-source-note">Customer stories refer to the original Alchemize Technologies reference, not Alchemize Technologies customers.</p>
       </div></section>
       <section className="svc-section svc-resources" id={`${prefix}-resources`}><div className="svc-wrap">
         <h2 className="svc-heading">Related Resources</h2>

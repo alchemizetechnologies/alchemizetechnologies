@@ -95,18 +95,6 @@ function BuyingIntent() {
   return (
     <>
       <main className="buyer-intent-page">
-        <header className="pa-main-nav bi-main-nav">
-          <Link className="pa-logo" to="/" aria-label="Alchemize Technologies home">
-            Alchemize Technologies
-          </Link>
-          <nav aria-label="Main navigation">
-            <a href="#overview">Products</a>
-            <a href="#how-it-works">Solutions</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#resources">Resources</a>
-          </nav>
-          <Link className="pa-nav-cta" to="/demo">Get a demo</Link>
-        </header>
 
         <div className="bi-breadcrumb">
           <div className="pa-container">

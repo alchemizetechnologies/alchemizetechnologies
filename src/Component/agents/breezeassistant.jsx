@@ -95,18 +95,6 @@ function BreezeAssistant() {
   return (
     <>
       <main className="breeze-assistant-page">
-        <header className="pa-main-nav ba-main-nav">
-          <Link className="pa-logo" to="/" aria-label="Alchemize Technologies home">
-            Alchemize Technologies
-          </Link>
-          <nav aria-label="Main navigation">
-            <a href="#features">Products</a>
-            <a href="#use-cases">Solutions</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#resources">Resources</a>
-          </nav>
-          <Link className="pa-nav-cta" to="/service">Get started</Link>
-        </header>
 
         <div className="ba-breadcrumb">
           <div className="pa-container">

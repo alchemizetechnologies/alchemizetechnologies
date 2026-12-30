@@ -197,25 +197,7 @@ export default function LeadGenerationResources() {
   return (
     <div className={`vab-page ${contrast ? "vab-contrast" : ""}`}>
       <a className="vab-skip" href="#vab-main">Skip to content</a>
-      <header className="vab-header">
-        <div className="vab-container vab-top">
-          <select aria-label="Select a language"><option>English</option></select>
-          <button onClick={() => setContrast(v => !v)} aria-pressed={contrast}>High Contrast</button>
-          <button onClick={() => setModal("login")}>Log in</button>
-        </div>
-        <nav className="vab-container vab-nav">
-          <Link to="/" className="vab-brand">{brand}<small>Blogs</small></Link>
-          <details><summary>Blogs</summary>{articles.map(a => <Link key={a.route} to={a.route}>{a.title}</Link>)}</details>
-          <details><summary>Topics</summary><Link to="/videomarketing">Video Marketing</Link><Link to="/marketing">Marketing</Link></details>
-          <details><summary>Insights</summary><Link to="/leadgenerationresources">Consumer data</Link></details>
-          <details><summary>Products</summary><Link to="/content">Content Hub</Link><Link to="/scalablecms">Scalable CMS</Link></details>
-          <div className="vab-search">
-            <input type="search" aria-label="Search blog" placeholder={`Search ${brand}’ blog`} value={query} onChange={e => setQuery(e.target.value)} />
-            {query.trim() && <div className="vab-results">{matches.length ? matches.map(a => <Link key={a.route} to={a.route} onClick={() => setQuery("")}>{a.title}</Link>) : <p>No matching articles.</p>}</div>}
-          </div>
-          <button className="vab-button" onClick={() => window.location.assign("/signup")}>Get started free</button>
-        </nav>
-      </header>
+
 
       <main id="vab-main" className="vab-container">
         <div className="vab-breadcrumb"><Link to="/">Home</Link> › <Link to="/marketing">Marketing</Link> › {article.title}</div>

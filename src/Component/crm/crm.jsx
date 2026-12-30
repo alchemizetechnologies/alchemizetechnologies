@@ -61,11 +61,11 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "HubSpot for Growing Teams"
+    "text": "Alchemize Technologies for Growing Teams"
   },
   {
     "kind": "p",
-    "text": "Find out how HubSpot helps growing teams close more deals, keep data clean, and get more out of every customer interaction."
+    "text": "Find out how Alchemize Technologies helps growing teams close more deals, keep data clean, and get more out of every customer interaction."
   },
   {
     "kind": "p",
@@ -144,7 +144,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "We needed a system that would help us see opportunities sooner and nurture them consistently. HubSpot gave us that — and more."
+    "text": "We needed a system that would help us see opportunities sooner and nurture them consistently. Alchemize Technologies gave us that — and more."
   },
   {
     "kind": "p",
@@ -281,7 +281,7 @@ const blocks = [
   },
   {
     "kind": "image",
-    "text": "HUBSPOT_shot_34-2"
+    "text": "Alchemize Technologies_shot_34-2"
   },
   {
     "kind": "h3",
@@ -448,7 +448,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Other CRMs simply store data. HubSpot's Smart CRM understands it. Get the intelligent data foundation your teams need to take the best next action, every time."
+    "text": "Other CRMs simply store data. Alchemize Technologies's Smart CRM understands it. Get the intelligent data foundation your teams need to take the best next action, every time."
   },
   {
     "kind": "p",
@@ -635,7 +635,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "HubSpot"
+    "text": "Alchemize Technologies"
   },
   {
     "kind": "p",
@@ -643,7 +643,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "HubSpot's CRM checks every box on this list and more. With an integrated CRM that connects your essential business tools together, you can unlock more growth. Try it for free, no credit card required."
+    "text": "Alchemize Technologies's CRM checks every box on this list and more. With an integrated CRM that connects your essential business tools together, you can unlock more growth. Try it for free, no credit card required."
   },
   {
     "kind": "p",
@@ -655,21 +655,21 @@ const blocks = [
   },
   {
     "kind": "h2",
-    "text": "Why HubSpot CRM?",
+    "text": "Why Alchemize Technologies CRM?",
     "id": "section-150"
   },
   {
     "kind": "image",
-    "text": "HUBSPOT_shot_35_0183"
+    "text": "Alchemize Technologies_shot_35_0183"
   },
   {
     "kind": "h3",
-    "text": "The HubSpot Difference",
+    "text": "The Alchemize Technologies Difference",
     "id": "section-152"
   },
   {
     "kind": "p",
-    "text": "HubSpot CRM stands apart with a unique philosophy: powerful doesn't mean complicated, and business growth shouldn't be held back by software limitations."
+    "text": "Alchemize Technologies CRM stands apart with a unique philosophy: powerful doesn't mean complicated, and business growth shouldn't be held back by software limitations."
   },
   {
     "kind": "p",
@@ -697,7 +697,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Unlike cobbled-together solutions requiring multiple vendors, HubSpot provides native integration between marketing, sales, and service hubs. Unified customer data flows across all tools automatically. The consistent user experience reduces training time while maintaining a single source of truth for all customer data."
+    "text": "Unlike cobbled-together solutions requiring multiple vendors, Alchemize Technologies provides native integration between marketing, sales, and service hubs. Unified customer data flows across all tools automatically. The consistent user experience reduces training time while maintaining a single source of truth for all customer data."
   },
   {
     "kind": "p",
@@ -726,11 +726,11 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Real results from real businesses demonstrate HubSpot's impact:"
+    "text": "Real results from real businesses demonstrate Alchemize Technologies's impact:"
   },
   {
     "kind": "p",
-    "text": "\"Unifying our data in HubSpot transformed how we operate. What used to take multiple systems and spreadsheets is now a single, shared view"
+    "text": "\"Unifying our data in Alchemize Technologies transformed how we operate. What used to take multiple systems and spreadsheets is now a single, shared view"
   },
   {
     "kind": "p",
@@ -738,7 +738,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "After 6 months, HubSpot customers:"
+    "text": "After 6 months, Alchemize Technologies customers:"
   },
   {
     "kind": "p",
@@ -754,7 +754,7 @@ const blocks = [
   },
   {
     "kind": "p",
-    "text": "Source: HubSpot's 2025 ROI Report"
+    "text": "Source: Alchemize Technologies's 2025 ROI Report"
   },
   {
     "kind": "h3",
@@ -819,7 +819,7 @@ const faqs = [
 const knowledge = false;
 const product = true;
 const related = [];
-const footer = [["Popular Features", ["All Products and Features", "HubSpot AEO", "Free Meeting Scheduler App", "Email Tracking Software", "AI Content Writer", "AI Website Generator", "Email Marketing Software", "Lead Management Software", "AI Prospecting Agent", "Free Website Builder", "Free Landing Page Builder", "Free Online Form Builder", "Free Chatbot Builder", "Free Live Chat Software", "Marketing Analytics", "Breeze Assistant", "Free Web Hosting"]], ["Free Tools", ["See All Free Business Tools", "AI Search Grader", "AI Search Sensor", "Make My Persona", "Email Signature Generator", "Free Business Templates", "Software Comparisons Library", "Website Templates", "Connector for Claude"]], ["Company", ["About Us", "Careers", "Management Team", "Board of Directors", "Investor Relations", "Blog", "Sustainability", "Contact Us"]], ["Customers", ["Customer Support", "Join a Local User Group"]], ["Partners", ["All Partner Programs", "Solutions Partner Program", "Technology Partner Program", "HubSpot for Startups", "Affiliate Program"]]];
+const footer = [["Popular Features", ["All Products and Features", "Alchemize Technologies AEO", "Free Meeting Scheduler App", "Email Tracking Software", "AI Content Writer", "AI Website Generator", "Email Marketing Software", "Lead Management Software", "AI Prospecting Agent", "Free Website Builder", "Free Landing Page Builder", "Free Online Form Builder", "Free Chatbot Builder", "Free Live Chat Software", "Marketing Analytics", "Breeze Assistant", "Free Web Hosting"]], ["Free Tools", ["See All Free Business Tools", "AI Search Grader", "AI Search Sensor", "Make My Persona", "Email Signature Generator", "Free Business Templates", "Software Comparisons Library", "Website Templates", "Connector for Claude"]], ["Company", ["About Us", "Careers", "Management Team", "Board of Directors", "Investor Relations", "Blog", "Sustainability", "Contact Us"]], ["Customers", ["Customer Support", "Join a Local User Group"]], ["Partners", ["All Partner Programs", "Solutions Partner Program", "Technology Partner Program", "Alchemize Technologies for Startups", "Affiliate Program"]]];
 
 export default function Crm() {
  const [contrast,setContrast]=useState(false), [query,setQuery]=useState(""), [position,setPosition]=useState(0), [feedback,setFeedback]=useState(""), [notice,setNotice]=useState(""), [expanded,setExpanded]=useState(false);
@@ -828,14 +828,14 @@ export default function Crm() {
  const toc=blocks.filter(b=>b.kind==='h2');
  const hits=query.trim()?blocks.map((b,i)=>b.text.toLowerCase().includes(query.trim().toLowerCase())?i:-1).filter(i=>i>=0):[];
  const jump=delta=>{if(!hits.length)return;const n=(position+delta+hits.length)%hits.length;setPosition(n);document.getElementById('crr-block-'+hits[n])?.scrollIntoView({behavior:'smooth',block:'center'});};
- const linkMap={"Manually create records":"/contactmanagement","Understand the import tool":"/crmimport","Connect and use HubSpot data sync":"/datasync"};
+ const linkMap={"Manually create records":"/contactmanagement","Understand the import tool":"/crmimport","Connect and use Alchemize Technologies data sync":"/datasync"};
  const cta=<Link className="crr-btn" to="/signup">Get started free</Link>;
  return <main className={`crr-page ${contrast?'crr-contrast':''}`}>
  <a className="crr-skip" href="#crr-article">Skip to content</a>
- <header className="crr-header"><div className="crr-wrap crr-top"><label>Language <select aria-label="Language"><option>English</option></select></label><label><input type="checkbox" checked={contrast} onChange={e=>setContrast(e.target.checked)}/> High Contrast</label>{knowledge?<a href="https://app.hubspot.com/login">Go to my account</a>:<><a href="https://help.hubspot.com/">Customer Support</a><a href="https://app.hubspot.com/login">Log in</a></>}<a href="/demo">Get a demo</a></div><div className="crr-wrap crr-nav"><Link className="crr-brand" to="/">HubSpot {knowledge?'Knowledge Base':product?'':'Blogs'}</Link><nav>{(knowledge?['Help Center','Documentation','Training','Community','Blogs']:product?['About','Products','Solutions','Pricing','Resources']:['Blogs','Topics','Insights','Products']).map(t=><button type="button" key={t} onClick={()=>setNotice(t+': destination not connected in this demo.')}>{t} ▾</button>)}</nav>{cta}</div></header>
+
  {knowledge&&<div className="crr-banner">Upcoming support closure (ET): On Tuesday, December 8th, our phone support will be closed from 7:00 AM to 7:00 PM in observance of a regional holiday. However, our Chat and Email will remain available. Premium Support subscribers will continue to have 24/7 access to all support channels.</div>}
- <div className="crr-wrap crr-crumb"><Link to="/">Home</Link> › <Link to="/fullyintegratedsmartcrm">{knowledge?'Knowledge Base / Get Started':product?'HubSpot Free CRM':'Sales'}</Link> › {title}</div>
- <section className={product?'crr-hero':'crr-wrap crr-title'}>{product?<div className="crr-wrap crr-hero-grid"><div><p>HubSpot Free CRM</p><h1>{title}</h1><p>Discover how CRM software transforms customer relationships into business growth. From understanding core features to choosing the right platform, get everything you need to make an informed decision.</p>{cta} <a className="crr-outline" href="/demo">Get a demo</a></div><div className="crr-image" role="img" aria-label="Customer journey illustration placeholder"/></div>:<><h1>{title}</h1><p>{meta}</p></>}</section>
+ <div className="crr-wrap crr-crumb"><Link to="/">Home</Link> › <Link to="/fullyintegratedsmartcrm">{knowledge?'Knowledge Base / Get Started':product?'Alchemize Technologies Free CRM':'Sales'}</Link> › {title}</div>
+ <section className={product?'crr-hero':'crr-wrap crr-title'}>{product?<div className="crr-wrap crr-hero-grid"><div><p>Alchemize Technologies Free CRM</p><h1>{title}</h1><p>Discover how CRM software transforms customer relationships into business growth. From understanding core features to choosing the right platform, get everything you need to make an informed decision.</p>{cta} <a className="crr-outline" href="/demo">Get a demo</a></div><div className="crr-image" role="img" aria-label="Customer journey illustration placeholder"/></div>:<><h1>{title}</h1><p>{meta}</p></>}</section>
  {product&&<nav className="crr-tabs crr-wrap">{toc.map(b=><a key={b.id} href={'#'+b.id}>{b.text}</a>)}<a href="#crr-related">Related Resources</a><a href="#crr-faq">FAQs</a></nav>}
  {!knowledge&&!product&&<section className="crr-wrap crr-promo"><div className="crr-image" role="img" aria-label="CRM software screenshot placeholder"/><div><h2>FREE CRM SOFTWARE</h2><p>CRM software from startup to enterprise.</p>{cta}</div></section>}
  <div className={`crr-wrap crr-layout ${product?'crr-product-layout':''} ${knowledge?'crr-kb-layout':''}`}>
@@ -843,11 +843,11 @@ export default function Crm() {
  <article id="crr-article" className="crr-article">
  {knowledge&&<div className="crr-search"><label htmlFor="crr-search-input">Search this article</label><input id="crr-search-input" value={query} onChange={e=>{setQuery(e.target.value);setPosition(0);}} placeholder="Search this article"/><small>{hits.length?`${position+1} / ${hits.length}`:'0 / 0'}</small><button disabled={!hits.length} onClick={()=>jump(-1)}>Previous</button><button disabled={!hits.length} onClick={()=>jump(1)}>Next</button></div>}
  {blocks.map((b,i)=>{const cls=hits.includes(i)?'crr-hit':'';const id='crr-block-'+i;return <div key={i} id={id} className={cls}>{b.kind==='h2'?<h2 id={b.id}>{b.text}</h2>:b.kind==='h3'?<h3 id={b.id}>{b.text}</h3>:b.kind==='image'?<figure><div className="crr-image" role="img" aria-label={b.text}/><figcaption>{b.text}</figcaption></figure>:b.kind==='table'?<div className="crr-table-wrap"><table><thead><tr>{b.headers.map(t=><th key={t}>{t}</th>)}</tr></thead><tbody>{b.rows.slice(0,expanded?b.rows.length:5).map((r,j)=><tr key={j}>{r.map((c,k)=><td key={k}>{c}</td>)}</tr>)}</tbody></table>{b.rows.length>5&&<button className="crr-btn" onClick={()=>setExpanded(v=>!v)}>{expanded?'Show fewer rows':'View all rows'}</button>}</div>:<p>{linkMap[b.text]?<Link to={linkMap[b.text]}>{b.text}</Link>:b.text}</p>}{knowledge&&b.text.startsWith('Check my import file')&&<Link className="crr-btn" to="/alchemize-assistant">Try it in Breeze</Link>}</div>})}
- {product&&<section id="crr-related"><h2>Related Resources</h2><div className="crr-cards">{[['Free CRM Software','Unify your customer data on one platform.','/fullyintegratedsmartcrm'],['Integrate Your Tech Stack','Connect your essential business tools.','/app-marketplace'],['Set Up Your HubSpot CRM Database','Learn about the main components of CRM.','/crmdatabase']].map(([t,d,path])=><article key={t}><div className="crr-image" role="img" aria-label={t}/><h3><Link to={path}>{t}</Link></h3><p>{d}</p><Link to={path}>Learn more →</Link></article>)}</div><h2>Maximize Value With HubSpot’s Free CRM</h2><p>HubSpot's platform combines CRM, marketing, sales, and service tools in one powerful solution.</p>{cta}</section>}
+ {product&&<section id="crr-related"><h2>Related Resources</h2><div className="crr-cards">{[['Free CRM Software','Unify your customer data on one platform.','/fullyintegratedsmartcrm'],['Integrate Your Tech Stack','Connect your essential business tools.','/app-marketplace'],['Set Up Your Alchemize Technologies CRM Database','Learn about the main components of CRM.','/crmdatabase']].map(([t,d,path])=><article key={t}><div className="crr-image" role="img" aria-label={t}/><h3><Link to={path}>{t}</Link></h3><p>{d}</p><Link to={path}>Learn more →</Link></article>)}</div><h2>Maximize Value With Alchemize Technologies’s Free CRM</h2><p>Alchemize Technologies's platform combines CRM, marketing, sales, and service tools in one powerful solution.</p>{cta}</section>}
  {faqs.length>0&&<section id="crr-faq"><h2>{product?'Frequently Asked Questions':'Frequently Asked Questions About CRM Integration Tools'}</h2>{faqs.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>}
  {knowledge?<section className="crr-feedback"><h3>Was this article helpful?</h3>{['Yes','No'].map(v=><button key={v} onClick={()=>setFeedback(v)}>{v}</button>)}{feedback&&<p>Feedback selected: {feedback}. This demo does not submit feedback.</p>}<p>This form is used for documentation feedback only.</p></section>:!product&&<section className="crr-feedback"><h3>Don't forget to share this post!</h3><button onClick={async()=>{try{await navigator.clipboard.writeText(window.location.href);setNotice('Link copied');}catch{setNotice('Copy the address from your browser.');}}}>Copy article link</button><a href={'https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(window.location.href)} target="_blank" rel="noreferrer">LinkedIn</a></section>}
  {!product&&<div className="crr-related"><h2>Related content</h2><Link to="/crm">What is CRM?</Link><Link to="/crmdatabase">Manage your CRM database</Link><Link to="/crmintegration">What is CRM integration?</Link></div>}</article></div>
- <footer className="crr-footer"><div className="crr-wrap crr-footer-grid">{!knowledge&&footer.map(([heading,items])=><section key={heading}><h3>{heading}</h3>{items.map((t,i)=><button key={i} onClick={()=>setNotice(t+': destination not connected in this demo.')}>{t}</button>)}</section>)}</div><div className="crr-wrap crr-footer-bottom"><Link to="/">HubSpot</Link><p>Copyright © 2026 HubSpot, Inc.</p><a href="https://legal.hubspot.com/legal-stuff">Legal Stuff</a> · <a href="https://legal.hubspot.com/privacy-policy">Privacy Policy</a> · <button onClick={()=>setNotice('Cookie settings are not connected in this demo.')}>Manage Cookies</button></div></footer>
+ <footer className="crr-footer"><div className="crr-wrap crr-footer-grid">{!knowledge&&footer.map(([heading,items])=><section key={heading}><h3>{heading}</h3>{items.map((t,i)=><button key={i} onClick={()=>setNotice(t+': destination not connected in this demo.')}>{t}</button>)}</section>)}</div><div className="crr-wrap crr-footer-bottom"><Link to="/">Alchemize Technologies</Link><p>Copyright © 2026 Alchemize Technologies, Inc.</p><a href="https://legal.hubspot.com/legal-stuff">Legal Stuff</a> · <a href="https://legal.hubspot.com/privacy-policy">Privacy Policy</a> · <button onClick={()=>setNotice('Cookie settings are not connected in this demo.')}>Manage Cookies</button></div></footer>
  {notice&&<div className="crr-overlay" onClick={()=>setNotice('')}><section role="dialog" aria-modal="true" aria-label="Information" onClick={e=>e.stopPropagation()}><p>{notice}</p><button autoFocus onClick={()=>setNotice('')}>Close</button></section></div>}
  </main>;
 }
