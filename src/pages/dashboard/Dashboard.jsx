@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import "./styles/dashboard.css";
 
 import card1 from "/images/img1.webp";
@@ -89,6 +90,19 @@ const products = [
   ["Agent Hub™", "Deploy and manage AI agents across the platform.", "Build new agents tailored to your business, powered by your data."],
   ["Small Business Bundle", "The Starter edition of each product, at one low price.", "Everything a growing team needs to get started."],
   ["AEO (Beta)", "See where your brand shows up in AI results.", "Get recommendations to improve your visibility."],
+];
+
+const productRoutes = [
+  "/marketing",
+  "/sales",
+  "/service",
+  "/content",
+  "/data",
+  "/revenue",
+  "/smartcrm",
+  "/agent",
+  "/smallbuisness",
+  "/aeo",
 ];
 
 const agentCards = [
@@ -505,7 +519,7 @@ export default function App() {
                     <li><Check />{sub}</li>
                     <li><Check />{text}</li>
                   </ul>
-                  <a className="pc-more" href="#">Learn more <Arrow /></a>
+                  <Link className="pc-more" to={productRoutes[i]}>Learn more <Arrow /></Link>
                 </article>
               ))}
             </div>
@@ -519,7 +533,7 @@ export default function App() {
                 <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M12 3l9 9-9 9-9-9z" /><circle cx="15.5" cy="7.5" r="1.4" fill="var(--primary)" stroke="none" /></svg>
               </span>
               <i className="dash" />
-              <a className="ag-btn" href="#">Explore Agent Hub</a>
+              <Link className="ag-btn" to="/agent">Explore Agent Hub</Link>
             </div>
             <div className="ag-head">
               <h2>Built-in AI agents that work for you 24/7.</h2>

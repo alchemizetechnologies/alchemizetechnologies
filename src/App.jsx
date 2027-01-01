@@ -12,6 +12,8 @@ import SalesForecastingCrm from "./Component/crm/salesforecastingcrm.jsx";
 import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
 import Navbar from "./shared/Navbar.jsx";
+import AlchemizeIntro from "./AlchemizeIntro.jsx";
+import MarketingFooter from "./Component/shared/MarketingFooter.jsx";
 
 const Onboarding = lazy(() => import("./Component/Resources/onboarding.jsx"));
 const CustomerPlatformOnboarding = lazy(() => import("./Component/Resources/customerplatformonboarding.jsx"));
@@ -561,9 +563,15 @@ function AppLayout() {
   );
 }
 
+function RouteFooter() {
+  return <MarketingFooter isFallback />;
+}
+
 function App() {
   return (
-    <BrowserRouter>
+    <>
+      <AlchemizeIntro />
+      <BrowserRouter>
 
       <Suspense fallback={null}>
 
@@ -1281,10 +1289,12 @@ function App() {
         <Route path="/crmintegration" element={<CrmIntegration />} />
                   </Route>
       </Routes>
+      <RouteFooter />
 
       </Suspense>
 
-    </BrowserRouter>
+      </BrowserRouter>
+    </>
   );
 }
 

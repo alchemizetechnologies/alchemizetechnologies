@@ -106,7 +106,7 @@ export default function ContactSales() {
         <div className="cs-container cs-header-inner">
 
           <Link to="/dashboard" className="cs-brand">
-            Alchemize Technologies
+            <img src="/AT.png" alt="Alchemize Technologies" />
           </Link>
 
           {phoneHref ? (

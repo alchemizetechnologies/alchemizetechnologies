@@ -88,9 +88,9 @@ const legalLinks = [
   "Manage Cookies"
 ];
 
-function MarketingFooter() {
+function MarketingFooter({ isFallback = false }) {
   return (
-    <footer className="shared-marketing-footer">
+    <footer className={isFallback ? "shared-marketing-footer app-route-footer" : "shared-marketing-footer"}>
       <div className="shared-footer-container">
         <div className="shared-footer-grid">
           {footerColumns.map(({ title, links }) => (

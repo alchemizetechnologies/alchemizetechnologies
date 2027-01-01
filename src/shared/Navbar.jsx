@@ -378,7 +378,7 @@ export default function Navbar({ hideOnScroll = false, hideUtility = false, comp
       <header className={`nav${hideOnScroll && scrolled ? " nav-hidden" : ""}${compact ? " nav-compact" : ""}`}>
         <div className="wrap">
           <Link className={`logo${scrolled ? " mark" : ""}`} to="/dashboard" aria-label="Alchemize Technologies" onClick={closeMenus}>
-            {scrolled ? <span style={{ color: "#ff5c35", fontWeight: 800 }}>A</span> : <>Alchemize<b> Technologies</b></>}
+            <img className="logo-image" src="/AT.png" alt="Alchemize Technologies" />
           </Link>
           <nav
             ref={nav}
